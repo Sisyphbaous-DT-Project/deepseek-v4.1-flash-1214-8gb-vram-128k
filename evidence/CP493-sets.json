@@ -1,0 +1,579 @@
+{
+  "reference": "spec-copy-exact2048-draft-dspark-20261219T004854Z-fFeWap",
+  "runs": [
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003151Z-dTaZ4f",
+      "layers": 880,
+      "unique": 20156,
+      "vram": 4182,
+      "ram": 5326,
+      "selected_bytes": 151864864768,
+      "vram_bytes": 30989119488,
+      "ram_bytes": 40260161536,
+      "demand_bytes": 80615583744,
+      "difference": {
+        "selected": {
+          "count": 783,
+          "different_slots": 5295,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 702,
+          "different_slots": 2273,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 877,
+          "different_slots": 5326,
+          "first_pass_layer": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003306Z-LiEeZ1",
+      "layers": 880,
+      "unique": 20237,
+      "vram": 4162,
+      "ram": 7041,
+      "selected_bytes": 152451612672,
+      "vram_bytes": 30989115392,
+      "ram_bytes": 52797149184,
+      "demand_bytes": 68665348096,
+      "difference": {
+        "selected": {
+          "count": 778,
+          "different_slots": 5050,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 703,
+          "different_slots": 2521,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 871,
+          "different_slots": 7041,
+          "first_pass_layer": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003418Z-PfQ062",
+      "layers": 880,
+      "unique": 20198,
+      "vram": 4097,
+      "ram": 2241,
+      "selected_bytes": 152151621632,
+      "vram_bytes": 30510411776,
+      "ram_bytes": 16838537216,
+      "demand_bytes": 104802672640,
+      "difference": {
+        "selected": {
+          "count": 787,
+          "different_slots": 5057,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 728,
+          "different_slots": 3008,
+          "first_pass_layer": [
+            2,
+            3
+          ]
+        },
+        "ram": {
+          "count": 841,
+          "different_slots": 2241,
+          "first_pass_layer": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003540Z-bERw3u",
+      "layers": 880,
+      "unique": 20189,
+      "vram": 4689,
+      "ram": 0,
+      "selected_bytes": 152113532928,
+      "vram_bytes": 35014311936,
+      "ram_bytes": 0,
+      "demand_bytes": 117099220992,
+      "difference": {
+        "selected": {
+          "count": 790,
+          "different_slots": 5104,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 560,
+          "different_slots": 1288,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 0,
+          "different_slots": 0,
+          "first_pass_layer": null
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003706Z-WkVlNg",
+      "layers": 880,
+      "unique": 20280,
+      "vram": 4203,
+      "ram": 2940,
+      "selected_bytes": 152829890560,
+      "vram_bytes": 31254945792,
+      "ram_bytes": 22165528576,
+      "demand_bytes": 99409416192,
+      "difference": {
+        "selected": {
+          "count": 779,
+          "different_slots": 5107,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 690,
+          "different_slots": 2368,
+          "first_pass_layer": [
+            2,
+            3
+          ]
+        },
+        "ram": {
+          "count": 872,
+          "different_slots": 2940,
+          "first_pass_layer": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003834Z-Vb1Y6v",
+      "layers": 880,
+      "unique": 20241,
+      "vram": 4287,
+      "ram": 4106,
+      "selected_bytes": 152512163840,
+      "vram_bytes": 31902203904,
+      "ram_bytes": 30796238848,
+      "demand_bytes": 89813721088,
+      "difference": {
+        "selected": {
+          "count": 785,
+          "different_slots": 4974,
+          "first_pass_layer": [
+            0,
+            4
+          ]
+        },
+        "vram": {
+          "count": 704,
+          "different_slots": 2282,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 853,
+          "different_slots": 4106,
+          "first_pass_layer": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003950Z-Q3PVUr",
+      "layers": 880,
+      "unique": 20138,
+      "vram": 4636,
+      "ram": 0,
+      "selected_bytes": 151698415616,
+      "vram_bytes": 34608943104,
+      "ram_bytes": 0,
+      "demand_bytes": 117089472512,
+      "difference": {
+        "selected": {
+          "count": 792,
+          "different_slots": 5043,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 556,
+          "different_slots": 1291,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 0,
+          "different_slots": 0,
+          "first_pass_layer": null
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004116Z-3BzHXA",
+      "layers": 880,
+      "unique": 20262,
+      "vram": 4175,
+      "ram": 7827,
+      "selected_bytes": 152709718016,
+      "vram_bytes": 31020224512,
+      "ram_bytes": 58983284736,
+      "demand_bytes": 62706208768,
+      "difference": {
+        "selected": {
+          "count": 783,
+          "different_slots": 5027,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 699,
+          "different_slots": 2366,
+          "first_pass_layer": [
+            2,
+            3
+          ]
+        },
+        "ram": {
+          "count": 879,
+          "different_slots": 7827,
+          "first_pass_layer": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004226Z-2dFKq1",
+      "layers": 880,
+      "unique": 20243,
+      "vram": 4630,
+      "ram": 0,
+      "selected_bytes": 152474054656,
+      "vram_bytes": 34559508480,
+      "ram_bytes": 0,
+      "demand_bytes": 117914546176,
+      "difference": {
+        "selected": {
+          "count": 782,
+          "different_slots": 5112,
+          "first_pass_layer": [
+            0,
+            4
+          ]
+        },
+        "vram": {
+          "count": 552,
+          "different_slots": 1229,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 0,
+          "different_slots": 0,
+          "first_pass_layer": null
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004352Z-xCn5CX",
+      "layers": 880,
+      "unique": 20203,
+      "vram": 4208,
+      "ram": 1455,
+      "selected_bytes": 152218099712,
+      "vram_bytes": 31232045056,
+      "ram_bytes": 10867503104,
+      "demand_bytes": 110118551552,
+      "difference": {
+        "selected": {
+          "count": 776,
+          "different_slots": 4790,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 673,
+          "different_slots": 2125,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 696,
+          "different_slots": 1455,
+          "first_pass_layer": [
+            0,
+            6
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004516Z-vVks5a",
+      "layers": 880,
+      "unique": 20233,
+      "vram": 4230,
+      "ram": 9562,
+      "selected_bytes": 152465203200,
+      "vram_bytes": 31475572736,
+      "ram_bytes": 72502939648,
+      "demand_bytes": 48486690816,
+      "difference": {
+        "selected": {
+          "count": 780,
+          "different_slots": 5204,
+          "first_pass_layer": [
+            0,
+            3
+          ]
+        },
+        "vram": {
+          "count": 702,
+          "different_slots": 2403,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 879,
+          "different_slots": 9562,
+          "first_pass_layer": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004629Z-ERwW4e",
+      "layers": 880,
+      "unique": 20170,
+      "vram": 4229,
+      "ram": 4808,
+      "selected_bytes": 151951024128,
+      "vram_bytes": 31338606592,
+      "ram_bytes": 36264349696,
+      "demand_bytes": 84348067840,
+      "difference": {
+        "selected": {
+          "count": 780,
+          "different_slots": 5145,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 664,
+          "different_slots": 2108,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 875,
+          "different_slots": 4808,
+          "first_pass_layer": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004744Z-RBs7Aa",
+      "layers": 880,
+      "unique": 20153,
+      "vram": 4252,
+      "ram": 7509,
+      "selected_bytes": 151820910592,
+      "vram_bytes": 31583760384,
+      "ram_bytes": 56529768448,
+      "demand_bytes": 63707381760,
+      "difference": {
+        "selected": {
+          "count": 794,
+          "different_slots": 5062,
+          "first_pass_layer": [
+            0,
+            4
+          ]
+        },
+        "vram": {
+          "count": 674,
+          "different_slots": 2103,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 878,
+          "different_slots": 7509,
+          "first_pass_layer": [
+            0,
+            0
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004854Z-fFeWap",
+      "layers": 880,
+      "unique": 20223,
+      "vram": 4703,
+      "ram": 0,
+      "selected_bytes": 152376479744,
+      "vram_bytes": 35076603904,
+      "ram_bytes": 0,
+      "demand_bytes": 117299875840,
+      "difference": {
+        "selected": {
+          "count": 0,
+          "different_slots": 0,
+          "first_pass_layer": null
+        },
+        "vram": {
+          "count": 0,
+          "different_slots": 0,
+          "first_pass_layer": null
+        },
+        "ram": {
+          "count": 0,
+          "different_slots": 0,
+          "first_pass_layer": null
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T005020Z-54zhd5",
+      "layers": 880,
+      "unique": 20327,
+      "vram": 4327,
+      "ram": 7386,
+      "selected_bytes": 153173270528,
+      "vram_bytes": 32124166144,
+      "ram_bytes": 56315965440,
+      "demand_bytes": 64733138944,
+      "difference": {
+        "selected": {
+          "count": 789,
+          "different_slots": 5024,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 677,
+          "different_slots": 2134,
+          "first_pass_layer": [
+            2,
+            0
+          ]
+        },
+        "ram": {
+          "count": 879,
+          "different_slots": 7386,
+          "first_pass_layer": [
+            0,
+            1
+          ]
+        }
+      }
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T005133Z-rafOYz",
+      "layers": 880,
+      "unique": 20166,
+      "vram": 4330,
+      "ram": 2656,
+      "selected_bytes": 151940116480,
+      "vram_bytes": 32177418240,
+      "ram_bytes": 20048764928,
+      "demand_bytes": 99713933312,
+      "difference": {
+        "selected": {
+          "count": 775,
+          "different_slots": 5117,
+          "first_pass_layer": [
+            0,
+            2
+          ]
+        },
+        "vram": {
+          "count": 663,
+          "different_slots": 2171,
+          "first_pass_layer": [
+            2,
+            3
+          ]
+        },
+        "ram": {
+          "count": 866,
+          "different_slots": 2656,
+          "first_pass_layer": [
+            0,
+            1
+          ]
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "synthetic_disk": [
+    {
+      "file": "p01-v25-horizon-20261218T230038Z.log",
+      "tests": [
+        "1/9 Test  #38: ssd_runtime_policy ...............   Passed    0.00 sec",
+        "2/9 Test  #39: ssd_prefill_cost .................   Passed    0.50 sec",
+        "3/9 Test #200: ssd_cpu_prefill_graph ............   Passed    0.28 sec",
+        "4/9 Test #201: ssd_cpu_prefill ..................   Passed    0.86 sec",
+        "5/9 Test #259: dsv41_delta ......................   Passed    0.16 sec",
+        "6/9 Test #260: dsv41_delta_disabled .............   Passed    0.13 sec",
+        "7/9 Test #313: test-dsv41-candidate .............   Passed    0.41 sec",
+        "8/9 Test #314: test-dsv41-tail-plan .............   Passed    0.08 sec",
+        "9/9 Test #315: test-dsv41-query-view ............   Passed    0.08 sec",
+        "1/9 Test  #49: ssd_host_arbiter .................   Passed    0.27 sec",
+        "2/9 Test  #50: ssd_host_prefault ................   Passed    0.00 sec",
+        "3/9 Test  #70: ssd_cpu_api ......................   Passed    0.00 sec",
+        "4/9 Test  #72: test-ssd-cache-lease .............   Passed    0.00 sec",
+        "5/9 Test  #79: ssd_cpu_sink .....................   Passed    1.08 sec",
+        "6/9 Test  #80: dsv41_q2_cpu_sink_decode .........   Passed    1.33 sec",
+        "7/9 Test  #81: dsv41_mixed_iq_cpu_sink_decode ...   Passed    5.76 sec",
+        "8/9 Test #295: test-spec-adapt ..................   Passed    0.31 sec",
+        "9/9 Test #296: speculative_suffix ...............   Passed    0.00 sec",
+        "1/3 Test  #38: ssd_runtime_policy ...............   Passed    0.00 sec",
+        "2/3 Test #200: ssd_cpu_prefill_graph ............   Passed    0.07 sec",
+        "3/3 Test #201: ssd_cpu_prefill ..................   Passed    0.81 sec"
+      ],
+      "observations": [
+        {
+          "ssd_selected": 0.0,
+          "cpu_backlog_before_us": 26025.0,
+          "drive_us": 75517.3,
+          "makespan_before_us": 82651.2,
+          "makespan_after_us": 82651.2
+        }
+      ],
+      "outputs": [
+        204800,
+        92160,
+        92160
+      ],
+      "gpu": [
+        "CUDA 0"
+      ],
+      "errors": [
+        "SSD_VRAM_GROUP_FAIL: no transient moved at a cheap GPU"
+      ]
+    },
+    {
+      "file": "p01-v25-groupcheck-20261218T231842Z.log",
+      "tests": [],
+      "observations": [
+        {
+          "ssd_selected": 0.0,
+          "cpu_backlog_before_us": 26025.0,
+          "drive_us": 85307.1,
+          "makespan_before_us": 93557.8,
+          "makespan_after_us": 93557.8
+        }
+      ],
+      "outputs": [],
+      "gpu": [],
+      "errors": [
+        "SSD_VRAM_GROUP_FAIL: no transient moved at a cheap GPU"
+      ]
+    }
+  ],
+  "synthetic_tmpfs": {
+    "file": "p01-v26-rejoin-20261218T234040Z.log",
+    "tests": [
+      "1/9 Test  #38: ssd_runtime_policy ...............   Passed    0.00 sec",
+      "2/9 Test  #39: ssd_prefill_cost .................   Passed    0.51 sec",
+      "3/9 Test #200: ssd_cpu_prefill_graph ............   Passed    0.06 sec",
+      "4/9 Test #201: ssd_cpu_prefill ..................   Passed    0.82 sec",
+      "5/9 Test #259: dsv41_delta ......................   Passed    0.12 sec",
+      "6/9 Test #260: dsv41_delta_disabled .............   Passed    0.13 sec",
+      "7/9 Test #313: test-dsv41-candidate .............   Passed    0.36 sec",
+      "8/9 Test #314: test-dsv41-tail-plan .............   Passed    0.08 sec",
+      "9/9 Test #315: test-dsv41-query-view ............   Passed    0.08 sec",
+      "1/10 Test  #49: ssd_host_arbiter .................   Passed    0.27 sec",
+      "2/10 Test  #50: ssd_host_prefault ................   Passed    0.00 sec",
+      "3/10 Test  #62: ssd_precompute_memory ............   Passed    0.07 sec",
+      "4/10 Test  #70: ssd_cpu_api ......................   Passed    0.00 sec",
+      "5/10 Test  #72: test-ssd-cache-lease .............   Passed    0.00 sec",
+      "6/10 Test  #79: ssd_cpu_sink .....................   Passed    1.03 sec",
+      "7/10 Test  #80: dsv41_q2_cpu_sink_decode .........   Passed    1.36 sec",
+      "8/10 Test  #81: dsv41_mixed_iq_cpu_sink_decode ...   Passed    5.79 sec",
+      "9/10 Test #295: test-spec-adapt ..................   Passed    0.30 sec",
+      "10/10 Test #296: speculative_suffix ...............   Passed    0.00 sec",
+      "1/3 Test  #38: ssd_runtime_policy ...............   Passed    0.00 sec",
+      "2/3 Test #200: ssd_cpu_prefill_graph ............   Passed    0.06 sec",
+      "3/3 Test #201: ssd_cpu_prefill ..................   Passed    0.82 sec"
+    ],
+    "observations": [
+      {
+        "ssd_selected": 11.0,
+        "cpu_backlog_before_us": 26025.0,
+        "drive_us": 3444.6,
+        "makespan_before_us": 26451.6,
+        "makespan_after_us": 4602.5
+      },
+      {
+        "ssd_selected": 11.0,
+        "cpu_backlog_before_us": 26025.0,
+        "drive_us": 3680.7,
+        "makespan_before_us": 26473.5,
+        "makespan_after_us": 4786.7
+      }
+    ],
+    "outputs": [
+      204800,
+      92160,
+      92160
+    ],
+    "gpu": [
+      "CUDA 0 fixtures /dev/shm",
+      "SSD_VRAM_GROUP_PASS checks=190 worst_token_nmse_against_exact=0.000403 lane_against_cpu=0.0005",
+      "CUDA 7 fixtures /dev/shm",
+      "SSD_VRAM_GROUP_PASS checks=190 worst_token_nmse_against_exact=0.000403 lane_against_cpu=0.0005"
+    ],
+    "errors": []
+  },
+  "binaries": {
+    "inferssd-server": "0fcde52f14cc8bbd44a877d3ae9387533cc2c1639c667ac856a6faed2eb3fe1d",
+    "test-ssd-vram-group": "f23875fc4c8384fa429ab2c63abd9c725156fa693f8f4566839522adae92a677",
+    "test-ssd-iq1s-gemm": "167f6da8e0d25f16ce818bfa9a77c1777f949a0083d4584d1ab3c8c7b377f7b1",
+    "libllama.so": "d9bf1db2f974eb75cf3c268817fbab97680618c7d5f3372c623ee785fe324e7b",
+    "libggml-cpu.so": "81717807f495fb3095d91018a4e3e18b97bf7ed3995dbff9938432484fa0c011",
+    "libggml-cuda.so": "8e23021327ae8faf62758a2b30d9539e3d9c4d898095b5e5eea6c33d2f466539",
+    "libllama-common.so": "75d029a52ac0c08e4fa8e555ca2ff1db5e73c092cff3a54267461b5ebac3cda2"
+  },
+  "policy": {
+    "trials": 5760,
+    "different": 0,
+    "widths": [
+      3301,
+      310,
+      502,
+      557,
+      567,
+      523
+    ],
+    "header": "25188514c30bec8ae6e3f6444f014729a32979fd6510614b43572ad147f8efa3",
+    "inputs": "3a1543f85163cc71281de58bd92dc85e2c64ddff1b86ecf8872fcc7627841ffc",
+    "outputs": "c805c62d992f4617613cded3d399747ae027bd337a26fce1f46cd1450be8f18f"
+  },
+  "patch": "2401a7cbd6da9507c78ca89046abd75d31eac00270c2cca9d7b7bb3b8f6f241c"
+}

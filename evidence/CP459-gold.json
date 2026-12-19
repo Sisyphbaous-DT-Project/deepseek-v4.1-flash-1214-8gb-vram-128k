@@ -1,0 +1,213 @@
+[
+  {
+    "run": "spec-lookup131072-none-20261218T200728Z-UyVQ6F",
+    "rows": 7044,
+    "indices": [
+      587,
+      2348,
+      4696,
+      7042
+    ],
+    "source_sha256": "a25290b7a053b92fda153ade90e9a3ca7958e26e27176eb24a3e4d3ee4f84156",
+    "prompt_n": 131072,
+    "expected": "2364|1700|2087|5003",
+    "output": "2364|1700|2087|5003",
+    "shape": true,
+    "exact": true,
+    "ids": [
+      16259,
+      22,
+      94,
+      8778,
+      18,
+      94,
+      13489,
+      25,
+      94,
+      3712,
+      21,
+      1
+    ],
+    "per_item": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "matching_rows": [
+      [
+        587
+      ],
+      [
+        423,
+        2348
+      ],
+      [
+        4696
+      ],
+      [
+        7042
+      ]
+    ]
+  },
+  {
+    "run": "spec-lookup131072-none-20261218T212701Z-ZP5K0Z",
+    "rows": 7044,
+    "indices": [
+      587,
+      2348,
+      4696,
+      7042
+    ],
+    "source_sha256": "a25290b7a053b92fda153ade90e9a3ca7958e26e27176eb24a3e4d3ee4f84156",
+    "prompt_n": 131072,
+    "expected": "2364|1700|2087|5003",
+    "output": "2364|1700|2087|5003",
+    "shape": true,
+    "exact": true,
+    "ids": [
+      16259,
+      22,
+      94,
+      8778,
+      18,
+      94,
+      13489,
+      25,
+      94,
+      3712,
+      21,
+      1
+    ],
+    "per_item": [
+      true,
+      true,
+      true,
+      true
+    ],
+    "matching_rows": [
+      [
+        587
+      ],
+      [
+        423,
+        2348
+      ],
+      [
+        4696
+      ],
+      [
+        7042
+      ]
+    ],
+    "gold_ids": [
+      16259,
+      22,
+      94,
+      8778,
+      18,
+      94,
+      13489,
+      25,
+      94,
+      3712,
+      21
+    ],
+    "first_miss": null,
+    "logits": [
+      {
+        "i": 0,
+        "top": 16259,
+        "sha256": "309f5910992b3fc5b4fb593a7fd3b2fd4033342ae1c009fb679d56c0ef6e3dee",
+        "gold": 16259,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 1,
+        "top": 22,
+        "sha256": "4ba2a05d5d1838c08bfdf68d34b7026105a3af07c1210f033e3b662407195899",
+        "gold": 22,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 2,
+        "top": 94,
+        "sha256": "2fea54b021f95674f3018ff300d26f4d521231da2d5e10e00bcf2608564562c2",
+        "gold": 94,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 3,
+        "top": 8778,
+        "sha256": "cf42f8fdda493354a35f72c345d2501fd21beee50c965f18c8771766935e5bbb",
+        "gold": 8778,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 4,
+        "top": 18,
+        "sha256": "26d52db47a1ba0cc5a41bb62a2c21975131e4abe9be64962758b884822fdafb7",
+        "gold": 18,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 5,
+        "top": 94,
+        "sha256": "7dc0f74fec36204918e931bc9a8301fc227b2abd328180ae9ef2b705c3aa14df",
+        "gold": 94,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 6,
+        "top": 13489,
+        "sha256": "b101cafc7b0a452f3ba310ec427ba33c645b5c2c73ae2554b95951f172464f36",
+        "gold": 13489,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 7,
+        "top": 25,
+        "sha256": "aad178e26ad96c09b75f996dc9ea865a4eccd16ef39cf1afc9ddef9658d3724d",
+        "gold": 25,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 8,
+        "top": 94,
+        "sha256": "ae7208664ab1372bdea96c0b5fa936946ee5dd638adc77a8a9a8ba7a2e3f6148",
+        "gold": 94,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 9,
+        "top": 3712,
+        "sha256": "b64010737e1cfac169bb299e8472ca462ae430f28f91ecc304299dfc662beb55",
+        "gold": 3712,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 10,
+        "top": 21,
+        "sha256": "cdd9660a58b6cd01b533d65f10c474dbcf4c5bb81e5021c7a65eef44f0bbf921",
+        "gold": 21,
+        "rank": 1,
+        "gap": 0.0
+      },
+      {
+        "i": 11,
+        "top": 1,
+        "sha256": "9010d75306e00155398ca149f6843a6aa80a5cd83b44dfa1249fbb4a1a6e69e6"
+      }
+    ]
+  }
+]

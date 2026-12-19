@@ -1,0 +1,700 @@
+{
+  "outputs": {
+    "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b": {
+      "ids": [
+        223,
+        27611,
+        18930,
+        16,
+        455,
+        10451,
+        515,
+        21002,
+        2765,
+        270,
+        4468,
+        86508,
+        339,
+        79233,
+        10451,
+        28,
+        3077,
+        100149,
+        15,
+        1002,
+        769,
+        4181,
+        223,
+        27611,
+        26105,
+        16,
+        455,
+        10451,
+        515,
+        21002,
+        2765,
+        270,
+        4468,
+        86508,
+        339,
+        79233,
+        10451,
+        28,
+        3077,
+        100149,
+        15,
+        864,
+        769,
+        4181,
+        223,
+        27611,
+        32182,
+        16,
+        455,
+        10451,
+        515,
+        21002,
+        2765,
+        270,
+        4468,
+        86508,
+        339,
+        79233,
+        10451,
+        28,
+        3077,
+        100149,
+        15,
+        511,
+        769,
+        4181,
+        223,
+        28597,
+        10751,
+        16,
+        455,
+        10451,
+        515,
+        21002,
+        2765,
+        270,
+        4468,
+        86508,
+        339,
+        79233,
+        10451,
+        28,
+        3077,
+        100149,
+        15,
+        397,
+        769,
+        4181,
+        223,
+        28597,
+        16046,
+        16,
+        455,
+        10451,
+        515,
+        21002,
+        2765,
+        270,
+        4468,
+        86508,
+        339,
+        79233,
+        10451,
+        28,
+        3077,
+        100149,
+        15,
+        1602,
+        769,
+        4181,
+        223,
+        28597,
+        29265,
+        16,
+        455,
+        10451,
+        515,
+        21002,
+        2765,
+        270,
+        4468,
+        86508,
+        339,
+        79233,
+        10451,
+        28,
+        3077,
+        100149
+      ],
+      "text": " 904336. The entry was checked against the paper ledger.\n\nRegistry entry: key RX-17 has code 904607. The entry was checked against the paper ledger.\n\nRegistry entry: key RX-18 has code 904878. The entry was checked against the paper ledger.\n\nRegistry entry: key RX-19 has code 905149. The entry was checked against the paper ledger.\n\nRegistry entry: key RX-20 has code 905420. The entry was checked against the paper ledger.\n\nRegistry entry: key RX-21 has code 905691. The entry was checked against the paper ledger.\n\nRegistry entry: key RX"
+    }
+  },
+  "observations": [
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261218T234031Z-VK2vcp",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003151Z-dTaZ4f",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003306Z-LiEeZ1",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003418Z-PfQ062",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003540Z-bERw3u",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003706Z-WkVlNg",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003834Z-Vb1Y6v",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T003950Z-Q3PVUr",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004116Z-3BzHXA",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004226Z-2dFKq1",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004352Z-xCn5CX",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004516Z-vVks5a",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004629Z-ERwW4e",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004744Z-RBs7Aa",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T004854Z-fFeWap",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T005020Z-54zhd5",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T005133Z-rafOYz",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T011112Z-3ScUPu",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T011225Z-zdz0PV",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T011406Z-SsmROW",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T011516Z-VxEdUs",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T011632Z-dCyBU0",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T011747Z-McbehS",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T011857Z-5N0kZL",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-draft-dspark-20261219T012012Z-s4dlvh",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-suffix-20261219T002059Z-YLtlLm",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-suffix-20261219T002331Z-U1eCmP",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-suffix-20261219T005253Z-XNH42C",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-suffix-20261219T005348Z-G3wGcb",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-suffix-20261219T005440Z-B3fhXu",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-suffix-20261219T005531Z-seXUMI",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-suffix-20261219T005623Z-TgU7Ut",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    },
+    {
+      "run": "spec-copy-exact2048-suffix-20261219T005714Z-9E2VDa",
+      "input_digest": "0bc1e991ec1fbbdce7b8c512ac2a523ef23e97fd3bc6f11bb741f904e5fd2162",
+      "output_digest": "3f15b8dcafbaa1af5883fbd5f83142afc1680763a82969ad634a9b82c0bb6d9b",
+      "prompt_n": 2048,
+      "predicted_n": 128,
+      "token_offsets": [
+        1080
+      ],
+      "character_offset": 4523,
+      "characters": 540,
+      "prefix": "ed against the paper ledger.\n\nRegistry entry: key RX-16 has code",
+      "stop": "limit",
+      "correct": 6,
+      "total": 6,
+      "exact": true
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "trials": 5760,
+  "different": 0,
+  "widths": [
+    3301,
+    310,
+    502,
+    557,
+    567,
+    523
+  ],
+  "header": "25188514c30bec8ae6e3f6444f014729a32979fd6510614b43572ad147f8efa3",
+  "inputs": "3a1543f85163cc71281de58bd92dc85e2c64ddff1b86ecf8872fcc7627841ffc",
+  "outputs": "c805c62d992f4617613cded3d399747ae027bd337a26fce1f46cd1450be8f18f"
+}

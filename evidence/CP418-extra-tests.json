@@ -1,0 +1,68 @@
+[
+  {
+    "run": "spec-code-unique2048-draft-dspark-20261218T185850Z-LcPSdN",
+    "format_ok": true,
+    "task": "code-unique",
+    "code_sha": "d05c9a8c5bc31caf2a42f83258d3b96cd7f4ddb50f061cb1f91762c62e74f702",
+    "suite_sha": "aec97cc0674b7a4be0cc6bb6c745d8d97788ddbe44ec316a9e0ca32abb192bf5",
+    "passed": 3408,
+    "total": 3408,
+    "error": "",
+    "evaluated": true
+  },
+  {
+    "run": "spec-code-unique2048-none-20261218T185952Z-8SRZnr",
+    "format_ok": true,
+    "task": "code-unique",
+    "code_sha": "8edc02ad2c87b3bfe1d12dee648693bc6dfe4885f78bc84864ae5e1f348fcd05",
+    "suite_sha": "aec97cc0674b7a4be0cc6bb6c745d8d97788ddbe44ec316a9e0ca32abb192bf5",
+    "passed": 3408,
+    "total": 3408,
+    "error": "",
+    "evaluated": true
+  },
+  {
+    "run": "spec-code-unique2048-draft-dspark-20261218T190056Z-Pp0CWL",
+    "format_ok": true,
+    "task": "code-unique",
+    "code_sha": "ec5bf433b9a4b51118ebfa8d6df0e9068450c5393c1215ea06be810b92cb46d3",
+    "suite_sha": "aec97cc0674b7a4be0cc6bb6c745d8d97788ddbe44ec316a9e0ca32abb192bf5",
+    "passed": 3408,
+    "total": 3408,
+    "error": "",
+    "evaluated": true
+  },
+  {
+    "run": "spec-code-fix2048-draft-dspark-20261218T184608Z-1Irb5a",
+    "format_ok": true,
+    "task": "code-fix",
+    "code_sha": "55b76e98b69bf421063fd9467a5f71ed4c471649b1dc1677bef456c1a84a2f14",
+    "suite_sha": "893567c4cefbaeb8628b608ae63ce462581edde20f6d5dc64b9d8c29a8128125",
+    "passed": 3408,
+    "total": 3408,
+    "error": "",
+    "evaluated": true
+  },
+  {
+    "run": "spec-code-fix2048-draft-dspark-20261218T180342Z-X2NNgZ",
+    "format_ok": true,
+    "task": "code-fix",
+    "code_sha": "55b76e98b69bf421063fd9467a5f71ed4c471649b1dc1677bef456c1a84a2f14",
+    "suite_sha": "893567c4cefbaeb8628b608ae63ce462581edde20f6d5dc64b9d8c29a8128125",
+    "passed": 3408,
+    "total": 3408,
+    "error": "",
+    "evaluated": true
+  },
+  {
+    "run": "spec-code-fix2048-draft-dspark-20261218T182924Z-tEWfZl",
+    "format_ok": true,
+    "task": "code-fix",
+    "code_sha": "55b76e98b69bf421063fd9467a5f71ed4c471649b1dc1677bef456c1a84a2f14",
+    "suite_sha": "893567c4cefbaeb8628b608ae63ce462581edde20f6d5dc64b9d8c29a8128125",
+    "passed": 3408,
+    "total": 3408,
+    "error": "",
+    "evaluated": true
+  }
+]

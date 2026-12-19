@@ -1,0 +1,44 @@
+{
+  "note": {
+    "requested": 2048,
+    "actual": 2048,
+    "rows": 106,
+    "template_match": true
+  },
+  "math-stock": {
+    "requested": 2048,
+    "actual": 2048,
+    "rows": 105,
+    "template_match": true
+  },
+  "math-batch": {
+    "requested": 2048,
+    "actual": 2048,
+    "rows": 105,
+    "template_match": true
+  },
+  "code-fix": {
+    "requested": 2048,
+    "actual": 2048,
+    "rows": 103,
+    "template_match": true
+  },
+  "code-unique": {
+    "requested": 2048,
+    "actual": 2048,
+    "rows": 106,
+    "template_match": true
+  },
+  "lookup": {
+    "requested": 8192,
+    "actual": 8192,
+    "rows": 436,
+    "template_match": true
+  },
+  "lookup-alt": {
+    "requested": 8192,
+    "actual": 8192,
+    "rows": 436,
+    "template_match": true
+  }
+}

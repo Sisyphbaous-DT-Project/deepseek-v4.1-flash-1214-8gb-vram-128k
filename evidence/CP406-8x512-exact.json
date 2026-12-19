@@ -1,0 +1,1536 @@
+{
+  "runs": [
+    {
+      "name": "p04-multiturn-20261218T183709Z-9QHGjI",
+      "mode": "native",
+      "rows": 4096,
+      "micro": 512,
+      "events": [
+        {
+          "event": "native",
+          "rows": "4096",
+          "micro": "512"
+        }
+      ],
+      "joins": [],
+      "counts": [
+        [
+          0,
+          512
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          512
+        ],
+        [
+          3,
+          512
+        ],
+        [
+          4,
+          512
+        ],
+        [
+          5,
+          512
+        ],
+        [
+          6,
+          512
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          512
+        ],
+        [
+          9,
+          512
+        ],
+        [
+          10,
+          512
+        ],
+        [
+          11,
+          512
+        ],
+        [
+          12,
+          512
+        ],
+        [
+          13,
+          512
+        ],
+        [
+          14,
+          512
+        ],
+        [
+          15,
+          512
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          512
+        ],
+        [
+          19,
+          512
+        ],
+        [
+          0,
+          512
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          512
+        ],
+        [
+          3,
+          512
+        ],
+        [
+          4,
+          512
+        ],
+        [
+          5,
+          512
+        ],
+        [
+          6,
+          512
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          512
+        ],
+        [
+          9,
+          512
+        ],
+        [
+          10,
+          512
+        ],
+        [
+          11,
+          512
+        ],
+        [
+          12,
+          512
+        ],
+        [
+          13,
+          512
+        ],
+        [
+          14,
+          512
+        ],
+        [
+          15,
+          512
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          512
+        ],
+        [
+          19,
+          512
+        ],
+        [
+          0,
+          512
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          512
+        ],
+        [
+          3,
+          512
+        ],
+        [
+          4,
+          512
+        ],
+        [
+          5,
+          512
+        ],
+        [
+          6,
+          512
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          512
+        ],
+        [
+          9,
+          512
+        ],
+        [
+          10,
+          512
+        ],
+        [
+          11,
+          512
+        ],
+        [
+          12,
+          512
+        ],
+        [
+          13,
+          512
+        ],
+        [
+          14,
+          512
+        ],
+        [
+          15,
+          512
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          512
+        ],
+        [
+          19,
+          512
+        ],
+        [
+          0,
+          512
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          512
+        ],
+        [
+          3,
+          512
+        ],
+        [
+          4,
+          512
+        ],
+        [
+          5,
+          512
+        ],
+        [
+          6,
+          512
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          512
+        ],
+        [
+          9,
+          512
+        ],
+        [
+          10,
+          512
+        ],
+        [
+          11,
+          512
+        ],
+        [
+          12,
+          512
+        ],
+        [
+          13,
+          512
+        ],
+        [
+          14,
+          512
+        ],
+        [
+          15,
+          512
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          512
+        ],
+        [
+          19,
+          512
+        ],
+        [
+          20,
+          367
+        ],
+        [
+          21,
+          240
+        ],
+        [
+          22,
+          113
+        ],
+        [
+          0,
+          512
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          512
+        ],
+        [
+          3,
+          512
+        ],
+        [
+          4,
+          512
+        ],
+        [
+          5,
+          512
+        ],
+        [
+          6,
+          512
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          512
+        ],
+        [
+          9,
+          512
+        ],
+        [
+          10,
+          512
+        ],
+        [
+          11,
+          512
+        ],
+        [
+          12,
+          512
+        ],
+        [
+          13,
+          512
+        ],
+        [
+          14,
+          512
+        ],
+        [
+          15,
+          512
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          512
+        ],
+        [
+          19,
+          512
+        ],
+        [
+          20,
+          512
+        ],
+        [
+          21,
+          512
+        ],
+        [
+          22,
+          512
+        ],
+        [
+          23,
+          498
+        ],
+        [
+          24,
+          371
+        ],
+        [
+          25,
+          244
+        ],
+        [
+          26,
+          117
+        ],
+        [
+          0,
+          512
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          512
+        ],
+        [
+          3,
+          512
+        ],
+        [
+          4,
+          512
+        ],
+        [
+          5,
+          512
+        ],
+        [
+          6,
+          512
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          512
+        ],
+        [
+          9,
+          512
+        ],
+        [
+          10,
+          512
+        ],
+        [
+          11,
+          512
+        ],
+        [
+          12,
+          512
+        ],
+        [
+          13,
+          512
+        ],
+        [
+          14,
+          512
+        ],
+        [
+          15,
+          512
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          512
+        ],
+        [
+          19,
+          512
+        ],
+        [
+          20,
+          512
+        ],
+        [
+          21,
+          512
+        ],
+        [
+          22,
+          512
+        ],
+        [
+          23,
+          512
+        ],
+        [
+          24,
+          512
+        ],
+        [
+          25,
+          512
+        ],
+        [
+          26,
+          512
+        ],
+        [
+          27,
+          502
+        ],
+        [
+          28,
+          375
+        ],
+        [
+          29,
+          248
+        ],
+        [
+          30,
+          121
+        ],
+        [
+          0,
+          512
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          512
+        ],
+        [
+          3,
+          512
+        ],
+        [
+          4,
+          512
+        ],
+        [
+          5,
+          512
+        ],
+        [
+          6,
+          512
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          512
+        ],
+        [
+          9,
+          512
+        ],
+        [
+          10,
+          512
+        ],
+        [
+          11,
+          512
+        ],
+        [
+          12,
+          512
+        ],
+        [
+          13,
+          512
+        ],
+        [
+          14,
+          512
+        ],
+        [
+          15,
+          512
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          512
+        ],
+        [
+          19,
+          512
+        ],
+        [
+          20,
+          512
+        ],
+        [
+          21,
+          512
+        ],
+        [
+          22,
+          512
+        ],
+        [
+          23,
+          512
+        ],
+        [
+          24,
+          512
+        ],
+        [
+          25,
+          512
+        ],
+        [
+          26,
+          512
+        ],
+        [
+          27,
+          512
+        ],
+        [
+          28,
+          512
+        ],
+        [
+          29,
+          512
+        ],
+        [
+          30,
+          512
+        ],
+        [
+          31,
+          506
+        ],
+        [
+          32,
+          379
+        ],
+        [
+          33,
+          252
+        ],
+        [
+          34,
+          125
+        ],
+        [
+          0,
+          512
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          512
+        ],
+        [
+          3,
+          512
+        ],
+        [
+          4,
+          512
+        ],
+        [
+          5,
+          512
+        ],
+        [
+          6,
+          512
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          512
+        ],
+        [
+          9,
+          512
+        ],
+        [
+          10,
+          512
+        ],
+        [
+          11,
+          512
+        ],
+        [
+          12,
+          512
+        ],
+        [
+          13,
+          512
+        ],
+        [
+          14,
+          512
+        ],
+        [
+          15,
+          512
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          512
+        ],
+        [
+          19,
+          512
+        ],
+        [
+          20,
+          512
+        ],
+        [
+          21,
+          512
+        ],
+        [
+          22,
+          512
+        ],
+        [
+          23,
+          512
+        ],
+        [
+          24,
+          512
+        ],
+        [
+          25,
+          512
+        ],
+        [
+          26,
+          512
+        ],
+        [
+          27,
+          512
+        ],
+        [
+          28,
+          512
+        ],
+        [
+          29,
+          512
+        ],
+        [
+          30,
+          512
+        ],
+        [
+          31,
+          512
+        ],
+        [
+          32,
+          512
+        ],
+        [
+          33,
+          512
+        ],
+        [
+          34,
+          512
+        ],
+        [
+          35,
+          510
+        ],
+        [
+          36,
+          383
+        ],
+        [
+          37,
+          256
+        ],
+        [
+          38,
+          129
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "partitions": [],
+      "bootstrap_records": 80,
+      "gpu_routes": 0,
+      "request_read": 183940423680,
+      "ttft": 251.3521553129999,
+      "wall": 252.95937138499994,
+      "pp": 16.296134048147447,
+      "tg": 1.866561973279543,
+      "slots": 636534,
+      "unique_requests": 28418,
+      "resources": {
+        "run": "p04-multiturn-20261218T183709Z-9QHGjI",
+        "task": null,
+        "content_correct": null,
+        "total": null,
+        "stop_type": null,
+        "text_preview": "",
+        "prompt_n": null,
+        "predicted_n": null,
+        "prompt_ms": null,
+        "predicted_ms": null,
+        "prompt_per_second": null,
+        "predicted_per_second": null,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "wall_s": null,
+        "first_token_s": null,
+        "spec_stats": [],
+        "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_ATTN_UBATCH=0 INFERSSD_AUDIT_LOGITS_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T183709Z-9QHGjI/logits.f32 INFERSSD_AUDIT_ROUTE_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T183709Z-9QHGjI/routes.bin INFERSSD_FA_WHOLE_TILES=1 INFERSSD_PAIRED_PREFILL=native INFERSSD_PAIR_ROWS=512 INFERSSD_PREFILL_AUDIT_ROWS=512 LLAMA_SPEC_CONF_LOG=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 INFERSSD_VRAM_PRIME_MIB=0 INFERSSD_VRAM_WARM_FIRST_USE=0 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_FA_CPU_DECODE=1 LLAMA_SPEC_DIFF_ROLLBACK=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=0 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T183709Z-9QHGjI/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T183709Z-9QHGjI/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 5120 -b 4096 -ub 4096 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --device CUDA0 --split-mode none -ngl 9 -fa on",
+        "spec_type": null,
+        "prefill_read_bytes": 187547246592,
+        "prefill_events": 296,
+        "decode_read_bytes": 2540625920,
+        "decode_events": 80,
+        "decode_demand_bytes": 3606810624,
+        "decode_vram_hits": 0,
+        "decode_cache_hits": 143,
+        "other_place_events": 296,
+        "decode_tokens_seen": 2,
+        "prefetch_present": true,
+        "prefetch_topk": 0,
+        "prefetch_predicted": 0,
+        "prefetch_skip_vram": 0,
+        "prefetch_skip_cached": 0,
+        "prefetch_no_slot": 0,
+        "prefetch_issued": 0,
+        "prefetch_ready": 0,
+        "prefetch_cancelled": 0,
+        "prefetch_failed": 0,
+        "prefetch_carried": 0,
+        "prefetch_activated": 0,
+        "prefetch_hits": 0,
+        "prefetch_unused": 0,
+        "prefetch_declined": 0,
+        "prefetch_reader_bytes": 0,
+        "prefetch_useful": 0,
+        "prefetch_timely": 0,
+        "prefetch_timely_share": null,
+        "prefetch_useful_per_issue": null,
+        "lookahead_reader_bytes": 0,
+        "lookahead_used_bytes": null,
+        "lookahead_used": null,
+        "lookahead_landed": null,
+        "prefill_total_read_bytes": 187547246592,
+        "expert_total_read_bytes": 190087872512,
+        "prefetch_ready_rate": null,
+        "prefetch_hit_rate_issued": null,
+        "prefetch_no_slot_rate": null,
+        "prefetch_reader_busy_s": 0.0,
+        "prefetch_spill_s": 0.0,
+        "prefetch_window_p50_ms": 5.73,
+        "decode_total_read_bytes": 2540625920,
+        "decode_total_gb_per_token": null,
+        "prefetch_amplification": 1.0,
+        "decode_wait_io_s": 0.64,
+        "decode_wait_io_ms_per_token": null,
+        "ram_cache_hits": 143,
+        "ram_cache_misses": 337,
+        "ram_cache_admitted_gb": 2.54,
+        "ram_cache_evictions": 337,
+        "ram_cache_pressure_stops": 0,
+        "ram_cache_prefill_hits": 2894,
+        "ram_cache_prefill_hit_gb": 20.9,
+        "mem_available_min_gib": 12.51,
+        "vmhwm_max_gib": 16.86,
+        "proc_io_read_gb": 203.48,
+        "proc_io_minus_expert_gb": 13.391,
+        "proc_io_minus_telemetry_gb": 13.39,
+        "gpu_used_peak_mib": 3053
+      },
+      "route_sha": "a0d2011899b8a48471cc164fd6722103f77cbbacb81b5aeeb1ce2fd3b5e3b4a5",
+      "startup": 10.086010217666626,
+      "total": 263.17525005340576
+    },
+    {
+      "name": "p04-multiturn-20261218T183023Z-6bxYSo",
+      "mode": "shared",
+      "rows": 4096,
+      "micro": 512,
+      "events": [
+        {
+          "event": "submit",
+          "mode": "shared",
+          "rows": "4096",
+          "micro": "512",
+          "paired": "35",
+          "nodes": "25450",
+          "start": "0",
+          "pieces": "8"
+        },
+        {
+          "event": "finish",
+          "status": "0",
+          "rows": "4096"
+        }
+      ],
+      "joins": [
+        {
+          "mode": "shared",
+          "layer": "0",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "1",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "2",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "3",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "4",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "5",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "6",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "7",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "8",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "9",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "10",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "11",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "12",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "13",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "14",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "15",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "16",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "17",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "18",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "19",
+          "pieces": "8",
+          "rows": "512,512,512,512,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "20",
+          "pieces": "5",
+          "rows": "367,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "21",
+          "pieces": "5",
+          "rows": "240,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "22",
+          "pieces": "5",
+          "rows": "113,512,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "23",
+          "pieces": "4",
+          "rows": "498,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "24",
+          "pieces": "4",
+          "rows": "371,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "25",
+          "pieces": "4",
+          "rows": "244,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "26",
+          "pieces": "4",
+          "rows": "117,512,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "27",
+          "pieces": "3",
+          "rows": "502,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "28",
+          "pieces": "3",
+          "rows": "375,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "29",
+          "pieces": "3",
+          "rows": "248,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "30",
+          "pieces": "3",
+          "rows": "121,512,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "31",
+          "pieces": "2",
+          "rows": "506,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "32",
+          "pieces": "2",
+          "rows": "379,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "33",
+          "pieces": "2",
+          "rows": "252,512",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "34",
+          "pieces": "2",
+          "rows": "125,512",
+          "ranks": "6"
+        }
+      ],
+      "counts": [
+        [
+          0,
+          4096
+        ],
+        [
+          1,
+          4096
+        ],
+        [
+          2,
+          4096
+        ],
+        [
+          3,
+          4096
+        ],
+        [
+          4,
+          4096
+        ],
+        [
+          5,
+          4096
+        ],
+        [
+          6,
+          4096
+        ],
+        [
+          7,
+          4096
+        ],
+        [
+          8,
+          4096
+        ],
+        [
+          9,
+          4096
+        ],
+        [
+          10,
+          4096
+        ],
+        [
+          11,
+          4096
+        ],
+        [
+          12,
+          4096
+        ],
+        [
+          13,
+          4096
+        ],
+        [
+          14,
+          4096
+        ],
+        [
+          15,
+          4096
+        ],
+        [
+          16,
+          4096
+        ],
+        [
+          17,
+          4096
+        ],
+        [
+          18,
+          4096
+        ],
+        [
+          19,
+          4096
+        ],
+        [
+          20,
+          2415
+        ],
+        [
+          21,
+          2288
+        ],
+        [
+          22,
+          2161
+        ],
+        [
+          23,
+          2034
+        ],
+        [
+          24,
+          1907
+        ],
+        [
+          25,
+          1780
+        ],
+        [
+          26,
+          1653
+        ],
+        [
+          27,
+          1526
+        ],
+        [
+          28,
+          1399
+        ],
+        [
+          29,
+          1272
+        ],
+        [
+          30,
+          1145
+        ],
+        [
+          31,
+          1018
+        ],
+        [
+          32,
+          891
+        ],
+        [
+          33,
+          764
+        ],
+        [
+          34,
+          637
+        ],
+        [
+          35,
+          510
+        ],
+        [
+          36,
+          383
+        ],
+        [
+          37,
+          256
+        ],
+        [
+          38,
+          129
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "partitions": [],
+      "bootstrap_records": 80,
+      "gpu_routes": 0,
+      "request_read": 53581451264,
+      "ttft": 165.12982019700007,
+      "wall": 166.84242655000003,
+      "pp": 24.80537981209077,
+      "tg": 1.7522279578484041,
+      "slots": 636534,
+      "unique_requests": 8032,
+      "resources": {
+        "run": "p04-multiturn-20261218T183023Z-6bxYSo",
+        "task": null,
+        "content_correct": null,
+        "total": null,
+        "stop_type": null,
+        "text_preview": "",
+        "prompt_n": null,
+        "predicted_n": null,
+        "prompt_ms": null,
+        "predicted_ms": null,
+        "prompt_per_second": null,
+        "predicted_per_second": null,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "wall_s": null,
+        "first_token_s": null,
+        "spec_stats": [],
+        "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_ATTN_UBATCH=0 INFERSSD_AUDIT_LOGITS_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T183023Z-6bxYSo/logits.f32 INFERSSD_AUDIT_ROUTE_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T183023Z-6bxYSo/routes.bin INFERSSD_EXPERT_UBATCH=512 INFERSSD_FA_WHOLE_TILES=1 INFERSSD_IQ1S_MULTI=1 INFERSSD_PAIRED_PREFILL=shared INFERSSD_PAIR_ROWS=512 INFERSSD_PREFILL_AUDIT_ROWS=512 LLAMA_SPEC_CONF_LOG=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 INFERSSD_VRAM_PRIME_MIB=0 INFERSSD_VRAM_WARM_FIRST_USE=0 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_FA_CPU_DECODE=1 LLAMA_SPEC_DIFF_ROLLBACK=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=0 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T183023Z-6bxYSo/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T183023Z-6bxYSo/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 5120 -b 4096 -ub 4096 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --device CUDA0 --split-mode none -ngl 9 -fa on",
+        "spec_type": null,
+        "prefill_read_bytes": 57188274176,
+        "prefill_events": 120,
+        "decode_read_bytes": 2540625920,
+        "decode_events": 80,
+        "decode_demand_bytes": 3606810624,
+        "decode_vram_hits": 0,
+        "decode_cache_hits": 143,
+        "other_place_events": 120,
+        "decode_tokens_seen": 2,
+        "prefetch_present": true,
+        "prefetch_topk": 0,
+        "prefetch_predicted": 0,
+        "prefetch_skip_vram": 0,
+        "prefetch_skip_cached": 0,
+        "prefetch_no_slot": 0,
+        "prefetch_issued": 0,
+        "prefetch_ready": 0,
+        "prefetch_cancelled": 0,
+        "prefetch_failed": 0,
+        "prefetch_carried": 0,
+        "prefetch_activated": 0,
+        "prefetch_hits": 0,
+        "prefetch_unused": 0,
+        "prefetch_declined": 0,
+        "prefetch_reader_bytes": 0,
+        "prefetch_useful": 0,
+        "prefetch_timely": 0,
+        "prefetch_timely_share": null,
+        "prefetch_useful_per_issue": null,
+        "lookahead_reader_bytes": 0,
+        "lookahead_used_bytes": null,
+        "lookahead_used": null,
+        "lookahead_landed": null,
+        "prefill_total_read_bytes": 57188274176,
+        "expert_total_read_bytes": 59728900096,
+        "prefetch_ready_rate": null,
+        "prefetch_hit_rate_issued": null,
+        "prefetch_no_slot_rate": null,
+        "prefetch_reader_busy_s": 0.0,
+        "prefetch_spill_s": 0.0,
+        "prefetch_window_p50_ms": 5.61,
+        "decode_total_read_bytes": 2540625920,
+        "decode_total_gb_per_token": null,
+        "prefetch_amplification": 1.0,
+        "decode_wait_io_s": 0.63,
+        "decode_wait_io_ms_per_token": null,
+        "ram_cache_hits": 143,
+        "ram_cache_misses": 337,
+        "ram_cache_admitted_gb": 2.54,
+        "ram_cache_evictions": 337,
+        "ram_cache_pressure_stops": 0,
+        "ram_cache_prefill_hits": 824,
+        "ram_cache_prefill_hit_gb": 6.14,
+        "mem_available_min_gib": 11.83,
+        "vmhwm_max_gib": 17.57,
+        "proc_io_read_gb": 73.12,
+        "proc_io_minus_expert_gb": 13.392,
+        "proc_io_minus_telemetry_gb": 13.39,
+        "gpu_used_peak_mib": 3687
+      },
+      "route_sha": "00d378ae8461a2156c548bed1efdc4fcc6d701d4a3f70cdf25e0aec18385b694",
+      "startup": 9.07852816581726,
+      "total": 176.04555439949036
+    }
+  ],
+  "comparisons": [
+    {
+      "shape": [],
+      "diff": {},
+      "logits": {
+        "ids_equal": true,
+        "top_equal": true,
+        "all_equal": true,
+        "rows": [
+          {
+            "i": 0,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "3b400e7a3881a4c362811845beb52ed357f85887646e3cc776bfe1cac8afd48a",
+            "sha256_b": "3b400e7a3881a4c362811845beb52ed357f85887646e3cc776bfe1cac8afd48a"
+          },
+          {
+            "i": 1,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "b7f2c295ad1d850acf012a1f4eb5e6cf87d4ea84a9954f174777a8df5cfa96b2",
+            "sha256_b": "b7f2c295ad1d850acf012a1f4eb5e6cf87d4ea84a9954f174777a8df5cfa96b2"
+          },
+          {
+            "i": 2,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "06c97f0a53a2436098bea9870b0a9ff064ea0a781d51b15cf72b243a2814ef8e",
+            "sha256_b": "06c97f0a53a2436098bea9870b0a9ff064ea0a781d51b15cf72b243a2814ef8e"
+          }
+        ]
+      }
+    }
+  ]
+}

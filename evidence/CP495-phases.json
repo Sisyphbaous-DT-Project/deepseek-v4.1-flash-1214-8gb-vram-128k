@@ -1,0 +1,254 @@
+[
+  {
+    "run": "spec-code-unique2048-draft-dspark-20261219T002557Z-yTBOkA",
+    "unique_prefill": 7980,
+    "unique_decode": 4487,
+    "source": {
+      "new": {
+        "misses": 1185,
+        "first_two": 267,
+        "estimate": 9078968320.0,
+        "bytes": 9078968320
+      },
+      "prefill_direct": {
+        "misses": 1440,
+        "first_two": 482,
+        "estimate": 10855120896.0,
+        "bytes": 10855120896
+      },
+      "prefill_cached": {
+        "misses": 901,
+        "first_two": 291,
+        "estimate": 6718812160.0,
+        "bytes": 6718812160
+      },
+      "decode_again": {
+        "misses": 1643,
+        "first_two": 0,
+        "estimate": 12485836800.0,
+        "bytes": 12485836800
+      }
+    },
+    "original_demand": 39138738176,
+    "passes": 17,
+    "prefetch": 10609070080,
+    "generated": 82,
+    "recent": 944,
+    "recent_estimate": 7237214208,
+    "ever_vram": 47,
+    "ever_vram_estimate": 348323840,
+    "accounting": "layout-4096",
+    "recent_bytes": 7237214208,
+    "ever_vram_bytes": 348323840
+  },
+  {
+    "run": "spec-code-unique2048-draft-dspark-20261219T005904Z-f27Fzf",
+    "unique_prefill": 7983,
+    "unique_decode": 4459,
+    "source": {
+      "new": {
+        "misses": 1157,
+        "first_two": 262,
+        "estimate": 8882130944.0,
+        "bytes": 8882130944
+      },
+      "prefill_direct": {
+        "misses": 1515,
+        "first_two": 515,
+        "estimate": 11410513920.0,
+        "bytes": 11410513920
+      },
+      "prefill_cached": {
+        "misses": 821,
+        "first_two": 259,
+        "estimate": 6150074368.0,
+        "bytes": 6150074368
+      },
+      "decode_again": {
+        "misses": 1670,
+        "first_two": 0,
+        "estimate": 12723621888.0,
+        "bytes": 12723621888
+      }
+    },
+    "original_demand": 39166341120,
+    "passes": 17,
+    "prefetch": 11127373824,
+    "generated": 87,
+    "recent": 1009,
+    "recent_estimate": 7738232832,
+    "ever_vram": 51,
+    "ever_vram_estimate": 379715584,
+    "accounting": "layout-4096",
+    "recent_bytes": 7738232832,
+    "ever_vram_bytes": 379715584
+  },
+  {
+    "run": "spec-code-unique2048-draft-dspark-20261219T010003Z-FfCu3l",
+    "unique_prefill": 8000,
+    "unique_decode": 4440,
+    "source": {
+      "new": {
+        "misses": 1176,
+        "first_two": 269,
+        "estimate": 9031450624.0,
+        "bytes": 9031450624
+      },
+      "prefill_direct": {
+        "misses": 1410,
+        "first_two": 493,
+        "estimate": 10652442624.0,
+        "bytes": 10652442624
+      },
+      "prefill_cached": {
+        "misses": 899,
+        "first_two": 276,
+        "estimate": 6685032448.0,
+        "bytes": 6685032448
+      },
+      "decode_again": {
+        "misses": 1702,
+        "first_two": 0,
+        "estimate": 12974686208.0,
+        "bytes": 12974686208
+      }
+    },
+    "original_demand": 39343611904,
+    "passes": 17,
+    "prefetch": 10833633280,
+    "generated": 87,
+    "recent": 1051,
+    "recent_estimate": 8051847168,
+    "ever_vram": 56,
+    "ever_vram_estimate": 421691392,
+    "accounting": "layout-4096",
+    "recent_bytes": 8051847168,
+    "ever_vram_bytes": 421691392
+  },
+  {
+    "run": "spec-code-unique2048-draft-dspark-20261219T003053Z-Xijzz5",
+    "unique_prefill": 7994,
+    "unique_decode": 4334,
+    "source": {
+      "new": {
+        "misses": 1114,
+        "first_two": 259,
+        "estimate": 8565903360.0,
+        "bytes": 8565903360
+      },
+      "prefill_direct": {
+        "misses": 1510,
+        "first_two": 472,
+        "estimate": 11314814976.0,
+        "bytes": 11314814976
+      },
+      "prefill_cached": {
+        "misses": 635,
+        "first_two": 154,
+        "estimate": 4772999168.0,
+        "bytes": 4772999168
+      },
+      "decode_again": {
+        "misses": 1053,
+        "first_two": 0,
+        "estimate": 7978405888.0,
+        "bytes": 7978405888
+      }
+    },
+    "original_demand": 32632123392,
+    "passes": 16,
+    "prefetch": 9006170112,
+    "generated": 82,
+    "recent": 509,
+    "recent_estimate": 3870208000,
+    "ever_vram": 27,
+    "ever_vram_estimate": 203153408,
+    "accounting": "layout-4096",
+    "recent_bytes": 3870208000,
+    "ever_vram_bytes": 203153408
+  },
+  {
+    "run": "spec-code-unique2048-draft-dspark-20261219T005806Z-2SAXWW",
+    "unique_prefill": 7987,
+    "unique_decode": 4564,
+    "source": {
+      "new": {
+        "misses": 1182,
+        "first_two": 268,
+        "estimate": 9049362432.0,
+        "bytes": 9049362432
+      },
+      "prefill_direct": {
+        "misses": 1408,
+        "first_two": 425,
+        "estimate": 10545598464.0,
+        "bytes": 10545598464
+      },
+      "prefill_cached": {
+        "misses": 861,
+        "first_two": 227,
+        "estimate": 6477262848.0,
+        "bytes": 6477262848
+      },
+      "decode_again": {
+        "misses": 1258,
+        "first_two": 0,
+        "estimate": 9585164288.0,
+        "bytes": 9585164288
+      }
+    },
+    "original_demand": 35657388032,
+    "passes": 17,
+    "prefetch": 9682460672,
+    "generated": 87,
+    "recent": 619,
+    "recent_estimate": 4724940800,
+    "ever_vram": 31,
+    "ever_vram_estimate": 220561408,
+    "accounting": "layout-4096",
+    "recent_bytes": 4724940800,
+    "ever_vram_bytes": 220561408
+  },
+  {
+    "run": "spec-code-unique2048-draft-dspark-20261219T010102Z-Hy6qeu",
+    "unique_prefill": 7988,
+    "unique_decode": 4418,
+    "source": {
+      "new": {
+        "misses": 1156,
+        "first_two": 257,
+        "estimate": 8846483456.0,
+        "bytes": 8846483456
+      },
+      "prefill_direct": {
+        "misses": 1469,
+        "first_two": 457,
+        "estimate": 11187089408.0,
+        "bytes": 11187089408
+      },
+      "prefill_cached": {
+        "misses": 719,
+        "first_two": 208,
+        "estimate": 5257236480.0,
+        "bytes": 5257236480
+      },
+      "decode_again": {
+        "misses": 1240,
+        "first_two": 0,
+        "estimate": 9445666816.0,
+        "bytes": 9445666816
+      }
+    },
+    "original_demand": 34736476160,
+    "passes": 17,
+    "prefetch": 9293422592,
+    "generated": 87,
+    "recent": 629,
+    "recent_estimate": 4825059328,
+    "ever_vram": 43,
+    "ever_vram_estimate": 322088960,
+    "accounting": "layout-4096",
+    "recent_bytes": 4825059328,
+    "ever_vram_bytes": 322088960
+  }
+]

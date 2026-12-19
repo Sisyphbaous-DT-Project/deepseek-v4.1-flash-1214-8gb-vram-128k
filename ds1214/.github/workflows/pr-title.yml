@@ -1,0 +1,34 @@
+name: PR title
+
+# Pull requests are squash-merged; the title becomes the commit subject on main and the description its body.
+on:
+  pull_request:
+    types: [opened, edited, synchronize, reopened, ready_for_review]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-title-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  title:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Check the title
+        env:
+          TITLE: ${{ github.event.pull_request.title }}
+        run: python3 scripts/ci/check-pr-title.py
+      - name: Check the title and description for public content
+        # The squash commit's message is the title and the description. The public content scan in ci.yml reads
+        # commit messages, so it would see this one only on main, after the merge. Both come from the event file:
+        # the job log prints a step's env, and would keep a copy of a description that is edited afterwards.
+        run: |
+          message="$RUNNER_TEMP/squash-message.md"
+          jq -r '.pull_request | .title + "\n\n" + (.body // "")' "$GITHUB_EVENT_PATH" > "$message"
+          python3 scripts/ci/public-scan.py --text "$message"

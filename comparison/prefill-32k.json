@@ -1,0 +1,53 @@
+{
+  "run": "spec-lookup32768-none-20261218T200558Z-x0VqsR",
+  "metrics": {
+    "task": "lookup",
+    "text": "2513|6406|5199|2818",
+    "correct": true,
+    "format_ok": true,
+    "content_correct": 4,
+    "total": 4,
+    "expected": [
+      "2513",
+      "6406",
+      "5199",
+      "2818"
+    ],
+    "first_token_s": 69.41405530700013,
+    "wall_s": 76.20981860300071,
+    "token_ids": [
+      15555,
+      21,
+      94,
+      19913,
+      24,
+      94,
+      19758,
+      27,
+      94,
+      17348,
+      26,
+      1
+    ],
+    "stop_type": "eos",
+    "engine": {
+      "cache_n": 0,
+      "prompt_n": 32768,
+      "prompt_ms": 69406.531,
+      "prompt_per_token_ms": 2.1181192321777345,
+      "prompt_per_second": 472.1169539506304,
+      "predicted_n": 12,
+      "predicted_ms": 6791.467,
+      "predicted_per_token_ms": 565.9555833333333,
+      "predicted_per_second": 1.7669231110156318
+    },
+    "draft_n": null,
+    "draft_n_accepted": null,
+    "n_predict": 64,
+    "size": 32768,
+    "actual_size": 32768,
+    "requested_size": 32768
+  },
+  "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_EXPERT_UBATCH=0 INFERSSD_FA_CPU_DECODE=1 INFERSSD_INDEXER_MIB=16 INFERSSD_LAZY_QUANT=1 INFERSSD_PAIRED_PREFILL=shared INFERSSD_PAIR_PACK=1 INFERSSD_PAIR_ROWS=1024 INFERSSD_PREFILL_AUDIT_ROWS=512 INFERSSD_PREFILL_ORDER=gpu_ready INFERSSD_TRACE_FA=1 INFERSSD_VRAM_PRIME_MIB=2816 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_VRAM_WARM_FIRST_USE=0 LLAMA_SPEC_CONF_LOG=1 LLAMA_SPEC_DIFF_ROLLBACK=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=1 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/spec-lookup32768-none-20261218T200558Z-x0VqsR/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/spec-lookup32768-none-20261218T200558Z-x0VqsR/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 33792 -b 8192 -ub 8192 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --spec-type none --device CUDA0 --split-mode none -ngl 9 -fa on \n",
+  "settings": "inferssd-settings 1\nexpert.source = [\"/home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf\", \"/home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00002-of-00005.gguf\", \"/home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00003-of-00005.gguf\", \"/home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00004-of-00005.gguf\", \"/home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00005-of-00005.gguf\"]\nhost.headroom_mib = 8192\nvram.budget = 2147483648\nprefetch.depth = 8\nprefetch.readers = 3\nprefill.lookahead = 1\nmodel.engram_prefetch = 0\nkv.spill_directory = []\nvram.max_slots = 384\nvram.reserve_mib = 1024\nhost.budget_mib = 20480\nhost.cache_max_bytes = 11811160064\n"
+}

@@ -1,0 +1,1340 @@
+{
+  "records": [
+    {
+      "run": "spec-lookup262144-none-20261218T221332Z-5IXHA1",
+      "prompt_n": 262144,
+      "expected": "4386|2087|8431|8646",
+      "output": "4087|7242|8431|8646",
+      "source_sha256": "dd523523fa2260d3959d9267214d2553975e60ff4b26b33972fbc9e6f586904b",
+      "items": [
+        {
+          "index": 1174,
+          "line": [
+            21902,
+            21922
+          ],
+          "number": [
+            21903,
+            21905
+          ],
+          "value": [
+            21919,
+            21921
+          ],
+          "question": [
+            262113,
+            262115
+          ],
+          "reply_queries": [
+            262143,
+            262145
+          ],
+          "emitted": "4087",
+          "at_question": [
+            {
+              "q": 262113,
+              "raw": 0,
+              "compressed": {
+                "8": 1
+              }
+            },
+            {
+              "q": 262114,
+              "raw": 0,
+              "compressed": {
+                "2": 1,
+                "8": 1,
+                "14": 2,
+                "20": 1,
+                "24": 1,
+                "32": 1
+              }
+            }
+          ],
+          "at_reply": [
+            {
+              "q": 262143,
+              "raw": 0,
+              "compressed": {}
+            },
+            {
+              "q": 262144,
+              "raw": 0,
+              "compressed": {
+                "20": 2,
+                "28": 2,
+                "32": 2,
+                "36": 2
+              }
+            }
+          ],
+          "line_at_reply": [
+            {
+              "q": 262143,
+              "raw": 0,
+              "compressed": {}
+            },
+            {
+              "q": 262144,
+              "raw": 0,
+              "compressed": {
+                "20": 3,
+                "28": 4,
+                "32": 2,
+                "36": 2
+              }
+            }
+          ],
+          "value_seen_in_prompt_queries": 1,
+          "other_matches": {
+            "1559": [
+              {
+                "q": 262143,
+                "raw": 0,
+                "compressed": {
+                  "32": 1,
+                  "36": 2
+                }
+              },
+              {
+                "q": 262144,
+                "raw": 0,
+                "compressed": {
+                  "2": 2,
+                  "8": 2,
+                  "20": 1,
+                  "28": 2,
+                  "32": 1,
+                  "36": 2
+                }
+              }
+            ],
+            "11641": [
+              {
+                "q": 262143,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262144,
+                "raw": 0,
+                "compressed": {
+                  "8": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "index": 4696,
+          "line": [
+            87357,
+            87376
+          ],
+          "number": [
+            87358,
+            87360
+          ],
+          "value": [
+            87373,
+            87375
+          ],
+          "question": [
+            262116,
+            262118
+          ],
+          "reply_queries": [
+            262146,
+            262148
+          ],
+          "emitted": "7242",
+          "at_question": [
+            {
+              "q": 262116,
+              "raw": 0,
+              "compressed": {
+                "2": 2,
+                "8": 2,
+                "14": 2,
+                "32": 1
+              }
+            },
+            {
+              "q": 262117,
+              "raw": 0,
+              "compressed": {
+                "2": 2,
+                "8": 2,
+                "14": 2,
+                "20": 1,
+                "32": 1,
+                "36": 1
+              }
+            }
+          ],
+          "at_reply": [
+            {
+              "q": 262146,
+              "raw": 0,
+              "compressed": {}
+            },
+            {
+              "q": 262147,
+              "raw": 0,
+              "compressed": {}
+            }
+          ],
+          "line_at_reply": [
+            {
+              "q": 262146,
+              "raw": 0,
+              "compressed": {}
+            },
+            {
+              "q": 262147,
+              "raw": 0,
+              "compressed": {}
+            }
+          ],
+          "value_seen_in_prompt_queries": 1,
+          "other_matches": {
+            "2561": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "8": 1
+                }
+              }
+            ],
+            "4676": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {
+                  "20": 2,
+                  "28": 2,
+                  "32": 2,
+                  "36": 2
+                }
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "8": 1,
+                  "20": 1,
+                  "28": 2,
+                  "32": 2,
+                  "36": 2
+                }
+              }
+            ],
+            "5049": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "8": 1
+                }
+              }
+            ],
+            "7850": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "2": 2,
+                  "8": 2
+                }
+              }
+            ],
+            "9186": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {
+                  "20": 1
+                }
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "2": 2,
+                  "8": 2,
+                  "14": 2,
+                  "20": 1,
+                  "28": 1,
+                  "32": 1,
+                  "36": 1
+                }
+              }
+            ],
+            "10674": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "2": 2,
+                  "8": 2,
+                  "32": 1,
+                  "36": 1
+                }
+              }
+            ],
+            "11675": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "8": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "index": 9393,
+          "line": [
+            174752,
+            174770
+          ],
+          "number": [
+            174753,
+            174755
+          ],
+          "value": [
+            174767,
+            174769
+          ],
+          "question": [
+            262119,
+            262121
+          ],
+          "reply_queries": [
+            262149,
+            262151
+          ],
+          "emitted": "8431",
+          "at_question": [
+            {
+              "q": 262119,
+              "raw": 0,
+              "compressed": {
+                "8": 1,
+                "28": 1,
+                "32": 1,
+                "36": 1
+              }
+            },
+            {
+              "q": 262120,
+              "raw": 0,
+              "compressed": {
+                "2": 1,
+                "8": 1,
+                "14": 1,
+                "20": 1,
+                "32": 1
+              }
+            }
+          ],
+          "at_reply": [
+            {
+              "q": 262149,
+              "raw": 0,
+              "compressed": {
+                "20": 1,
+                "24": 1,
+                "28": 2,
+                "32": 2,
+                "36": 2
+              }
+            },
+            {
+              "q": 262150,
+              "raw": 0,
+              "compressed": {
+                "8": 1,
+                "20": 2,
+                "24": 2,
+                "28": 2,
+                "32": 2,
+                "36": 2
+              }
+            }
+          ],
+          "line_at_reply": [
+            {
+              "q": 262149,
+              "raw": 0,
+              "compressed": {
+                "20": 2,
+                "24": 2,
+                "28": 6,
+                "32": 15,
+                "36": 14
+              }
+            },
+            {
+              "q": 262150,
+              "raw": 0,
+              "compressed": {
+                "8": 2,
+                "20": 3,
+                "24": 5,
+                "28": 9,
+                "32": 8,
+                "36": 9
+              }
+            }
+          ],
+          "value_seen_in_prompt_queries": 1
+        },
+        {
+          "index": 14088,
+          "line": [
+            262067,
+            262085
+          ],
+          "number": [
+            262068,
+            262070
+          ],
+          "value": [
+            262082,
+            262084
+          ],
+          "question": [
+            262122,
+            262124
+          ],
+          "reply_queries": [
+            262152,
+            262154
+          ],
+          "emitted": "8646",
+          "at_question": [
+            {
+              "q": 262122,
+              "raw": 2,
+              "compressed": {
+                "2": 2,
+                "8": 2,
+                "20": 1,
+                "28": 1,
+                "32": 1,
+                "36": 2
+              }
+            },
+            {
+              "q": 262123,
+              "raw": 2,
+              "compressed": {
+                "2": 2,
+                "8": 2,
+                "14": 2,
+                "20": 1,
+                "28": 1,
+                "32": 1
+              }
+            }
+          ],
+          "at_reply": [
+            {
+              "q": 262152,
+              "raw": 2,
+              "compressed": {
+                "14": 2,
+                "20": 2,
+                "24": 2,
+                "28": 2,
+                "32": 2,
+                "36": 2
+              }
+            },
+            {
+              "q": 262153,
+              "raw": 2,
+              "compressed": {
+                "2": 2,
+                "8": 2,
+                "14": 2,
+                "20": 2,
+                "28": 2,
+                "32": 2,
+                "36": 2
+              }
+            }
+          ],
+          "line_at_reply": [
+            {
+              "q": 262152,
+              "raw": 18,
+              "compressed": {
+                "14": 14,
+                "20": 14,
+                "24": 6,
+                "28": 13,
+                "32": 14,
+                "36": 10
+              }
+            },
+            {
+              "q": 262153,
+              "raw": 18,
+              "compressed": {
+                "2": 2,
+                "8": 5,
+                "14": 14,
+                "20": 8,
+                "28": 5,
+                "32": 11,
+                "36": 12
+              }
+            }
+          ],
+          "value_seen_in_prompt_queries": 53
+        }
+      ],
+      "request_sha256": "66ccf3f5e2ad96ce44402d5420860460d5ad2e2b80f35a7681fa9b697186d1d5",
+      "first_logits": "6170944a0e6e4e7cbe4234ba73601f128f248e812800e64897123e707ab7ee3d",
+      "first_miss": {
+        "i": 0,
+        "top": 20890,
+        "sha256": "6170944a0e6e4e7cbe4234ba73601f128f248e812800e64897123e707ab7ee3d",
+        "gold": 24594,
+        "rank": 92,
+        "gap": 2.675355911254883
+      },
+      "ratios": {
+        "2": 2,
+        "8": 2,
+        "14": 2,
+        "20": 1,
+        "24": 1,
+        "28": 1,
+        "32": 1,
+        "36": 1
+      },
+      "queries": 67,
+      "selected": 274432
+    },
+    {
+      "run": "spec-lookup262144-none-20261218T230025Z-SaBtcM",
+      "prompt_n": 262144,
+      "expected": "4386|2087|8431|8646",
+      "output": "4087|7242|8431|8646",
+      "source_sha256": "dd523523fa2260d3959d9267214d2553975e60ff4b26b33972fbc9e6f586904b",
+      "items": [
+        {
+          "index": 1174,
+          "line": [
+            21902,
+            21922
+          ],
+          "number": [
+            21903,
+            21905
+          ],
+          "value": [
+            21919,
+            21921
+          ],
+          "question": [
+            262113,
+            262115
+          ],
+          "reply_queries": [
+            262143,
+            262145
+          ],
+          "emitted": "4087",
+          "at_question": [
+            {
+              "q": 262113,
+              "raw": 0,
+              "compressed": {
+                "8": 1
+              }
+            },
+            {
+              "q": 262114,
+              "raw": 0,
+              "compressed": {
+                "2": 1,
+                "8": 1,
+                "14": 2,
+                "20": 2,
+                "24": 1,
+                "32": 1
+              }
+            }
+          ],
+          "at_reply": [
+            {
+              "q": 262143,
+              "raw": 0,
+              "compressed": {}
+            },
+            {
+              "q": 262144,
+              "raw": 0,
+              "compressed": {
+                "20": 2,
+                "28": 2,
+                "32": 2,
+                "36": 2
+              }
+            }
+          ],
+          "line_at_reply": [
+            {
+              "q": 262143,
+              "raw": 0,
+              "compressed": {}
+            },
+            {
+              "q": 262144,
+              "raw": 0,
+              "compressed": {
+                "20": 3,
+                "28": 5,
+                "32": 2,
+                "36": 2
+              }
+            }
+          ],
+          "value_seen_in_prompt_queries": 1,
+          "other_matches": {
+            "1559": [
+              {
+                "q": 262143,
+                "raw": 0,
+                "compressed": {
+                  "32": 1,
+                  "36": 2
+                }
+              },
+              {
+                "q": 262144,
+                "raw": 0,
+                "compressed": {
+                  "2": 2,
+                  "8": 2,
+                  "20": 1,
+                  "28": 2,
+                  "32": 2,
+                  "36": 2
+                }
+              }
+            ],
+            "11641": [
+              {
+                "q": 262143,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262144,
+                "raw": 0,
+                "compressed": {
+                  "8": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "index": 4696,
+          "line": [
+            87357,
+            87376
+          ],
+          "number": [
+            87358,
+            87360
+          ],
+          "value": [
+            87373,
+            87375
+          ],
+          "question": [
+            262116,
+            262118
+          ],
+          "reply_queries": [
+            262146,
+            262148
+          ],
+          "emitted": "7242",
+          "at_question": [
+            {
+              "q": 262116,
+              "raw": 0,
+              "compressed": {
+                "2": 2,
+                "8": 2,
+                "14": 2,
+                "32": 1
+              }
+            },
+            {
+              "q": 262117,
+              "raw": 0,
+              "compressed": {
+                "2": 2,
+                "8": 2,
+                "14": 2,
+                "20": 1,
+                "32": 1,
+                "36": 1
+              }
+            }
+          ],
+          "at_reply": [
+            {
+              "q": 262146,
+              "raw": 0,
+              "compressed": {}
+            },
+            {
+              "q": 262147,
+              "raw": 0,
+              "compressed": {}
+            }
+          ],
+          "line_at_reply": [
+            {
+              "q": 262146,
+              "raw": 0,
+              "compressed": {}
+            },
+            {
+              "q": 262147,
+              "raw": 0,
+              "compressed": {}
+            }
+          ],
+          "value_seen_in_prompt_queries": 1,
+          "other_matches": {
+            "2561": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "8": 1
+                }
+              }
+            ],
+            "4676": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {
+                  "20": 1,
+                  "28": 2,
+                  "32": 1,
+                  "36": 2
+                }
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "8": 2,
+                  "20": 1,
+                  "28": 2,
+                  "32": 2,
+                  "36": 2
+                }
+              }
+            ],
+            "5049": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "8": 1
+                }
+              }
+            ],
+            "7850": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "2": 2,
+                  "8": 2
+                }
+              }
+            ],
+            "9186": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {
+                  "20": 1
+                }
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "2": 2,
+                  "8": 2,
+                  "14": 2,
+                  "20": 1,
+                  "28": 1,
+                  "32": 2,
+                  "36": 1
+                }
+              }
+            ],
+            "10674": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "2": 2,
+                  "8": 2,
+                  "32": 1,
+                  "36": 1
+                }
+              }
+            ],
+            "11675": [
+              {
+                "q": 262146,
+                "raw": 0,
+                "compressed": {}
+              },
+              {
+                "q": 262147,
+                "raw": 0,
+                "compressed": {
+                  "8": 1
+                }
+              }
+            ]
+          }
+        },
+        {
+          "index": 9393,
+          "line": [
+            174752,
+            174770
+          ],
+          "number": [
+            174753,
+            174755
+          ],
+          "value": [
+            174767,
+            174769
+          ],
+          "question": [
+            262119,
+            262121
+          ],
+          "reply_queries": [
+            262149,
+            262151
+          ],
+          "emitted": "8431",
+          "at_question": [
+            {
+              "q": 262119,
+              "raw": 0,
+              "compressed": {
+                "8": 1,
+                "28": 1,
+                "32": 1,
+                "36": 1
+              }
+            },
+            {
+              "q": 262120,
+              "raw": 0,
+              "compressed": {
+                "2": 1,
+                "8": 1,
+                "14": 1,
+                "20": 1,
+                "32": 1
+              }
+            }
+          ],
+          "at_reply": [
+            {
+              "q": 262149,
+              "raw": 0,
+              "compressed": {
+                "20": 1,
+                "24": 1,
+                "28": 2,
+                "32": 2,
+                "36": 2
+              }
+            },
+            {
+              "q": 262150,
+              "raw": 0,
+              "compressed": {
+                "8": 1,
+                "20": 1,
+                "24": 1,
+                "28": 2,
+                "32": 2,
+                "36": 2
+              }
+            }
+          ],
+          "line_at_reply": [
+            {
+              "q": 262149,
+              "raw": 0,
+              "compressed": {
+                "20": 2,
+                "24": 2,
+                "28": 6,
+                "32": 14,
+                "36": 13
+              }
+            },
+            {
+              "q": 262150,
+              "raw": 0,
+              "compressed": {
+                "8": 2,
+                "20": 2,
+                "24": 2,
+                "28": 6,
+                "32": 7,
+                "36": 5
+              }
+            }
+          ],
+          "value_seen_in_prompt_queries": 1
+        },
+        {
+          "index": 14088,
+          "line": [
+            262067,
+            262085
+          ],
+          "number": [
+            262068,
+            262070
+          ],
+          "value": [
+            262082,
+            262084
+          ],
+          "question": [
+            262122,
+            262124
+          ],
+          "reply_queries": [
+            262152,
+            262154
+          ],
+          "emitted": "8646",
+          "at_question": [
+            {
+              "q": 262122,
+              "raw": 2,
+              "compressed": {
+                "2": 2,
+                "8": 2,
+                "20": 1,
+                "28": 1,
+                "32": 1,
+                "36": 2
+              }
+            },
+            {
+              "q": 262123,
+              "raw": 2,
+              "compressed": {
+                "2": 2,
+                "8": 2,
+                "14": 2,
+                "20": 1,
+                "28": 1,
+                "32": 1
+              }
+            }
+          ],
+          "at_reply": [
+            {
+              "q": 262152,
+              "raw": 2,
+              "compressed": {
+                "14": 2,
+                "20": 2,
+                "24": 2,
+                "28": 2,
+                "32": 2,
+                "36": 2
+              }
+            },
+            {
+              "q": 262153,
+              "raw": 2,
+              "compressed": {
+                "2": 2,
+                "8": 2,
+                "14": 2,
+                "20": 2,
+                "28": 2,
+                "32": 2,
+                "36": 2
+              }
+            }
+          ],
+          "line_at_reply": [
+            {
+              "q": 262152,
+              "raw": 18,
+              "compressed": {
+                "14": 14,
+                "20": 14,
+                "24": 4,
+                "28": 13,
+                "32": 14,
+                "36": 10
+              }
+            },
+            {
+              "q": 262153,
+              "raw": 18,
+              "compressed": {
+                "2": 2,
+                "8": 5,
+                "14": 12,
+                "20": 7,
+                "28": 5,
+                "32": 12,
+                "36": 14
+              }
+            }
+          ],
+          "value_seen_in_prompt_queries": 52
+        }
+      ],
+      "request_sha256": "66ccf3f5e2ad96ce44402d5420860460d5ad2e2b80f35a7681fa9b697186d1d5",
+      "first_logits": "6682b9d96a76a7259d0fb67b5f0281ac0119518a7b77c15d85fb34ae4d33ee06",
+      "first_miss": {
+        "i": 0,
+        "top": 20890,
+        "sha256": "6682b9d96a76a7259d0fb67b5f0281ac0119518a7b77c15d85fb34ae4d33ee06",
+        "gold": 24594,
+        "rank": 39,
+        "gap": 2.3890342712402344
+      },
+      "ratios": {
+        "2": 2,
+        "8": 2,
+        "14": 2,
+        "20": 1,
+        "24": 1,
+        "28": 1,
+        "32": 1,
+        "36": 1
+      },
+      "queries": 67,
+      "selected": 274432
+    }
+  ],
+  "comparisons": [
+    {
+      "a": "spec-lookup262144-none-20261218T221332Z-5IXHA1",
+      "b": "spec-lookup262144-none-20261218T230025Z-SaBtcM",
+      "same_ids": true,
+      "common": 12,
+      "rows": [
+        {
+          "layer": 2,
+          "phase": "prefill",
+          "queries": 56,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 28306,
+          "union": 29038,
+          "min_shared": 497
+        },
+        {
+          "layer": 2,
+          "phase": "decode",
+          "queries": 11,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 5525,
+          "union": 5739,
+          "min_shared": 483
+        },
+        {
+          "layer": 8,
+          "phase": "prefill",
+          "queries": 56,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 27443,
+          "union": 29901,
+          "min_shared": 467
+        },
+        {
+          "layer": 8,
+          "phase": "decode",
+          "queries": 11,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 5341,
+          "union": 5923,
+          "min_shared": 451
+        },
+        {
+          "layer": 14,
+          "phase": "prefill",
+          "queries": 56,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 26038,
+          "union": 31306,
+          "min_shared": 392
+        },
+        {
+          "layer": 14,
+          "phase": "decode",
+          "queries": 11,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 4984,
+          "union": 6280,
+          "min_shared": 438
+        },
+        {
+          "layer": 20,
+          "phase": "prefill",
+          "queries": 56,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 24690,
+          "union": 32654,
+          "min_shared": 286
+        },
+        {
+          "layer": 20,
+          "phase": "decode",
+          "queries": 11,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 4791,
+          "union": 6473,
+          "min_shared": 397
+        },
+        {
+          "layer": 24,
+          "phase": "prefill",
+          "queries": 56,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 24497,
+          "union": 32847,
+          "min_shared": 189
+        },
+        {
+          "layer": 24,
+          "phase": "decode",
+          "queries": 11,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 4718,
+          "union": 6546,
+          "min_shared": 348
+        },
+        {
+          "layer": 28,
+          "phase": "prefill",
+          "queries": 56,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 24150,
+          "union": 33194,
+          "min_shared": 51
+        },
+        {
+          "layer": 28,
+          "phase": "decode",
+          "queries": 11,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 4613,
+          "union": 6651,
+          "min_shared": 293
+        },
+        {
+          "layer": 32,
+          "phase": "prefill",
+          "queries": 56,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 24138,
+          "union": 33206,
+          "min_shared": 46
+        },
+        {
+          "layer": 32,
+          "phase": "decode",
+          "queries": 11,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 4650,
+          "union": 6614,
+          "min_shared": 330
+        },
+        {
+          "layer": 36,
+          "phase": "prefill",
+          "queries": 56,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 24517,
+          "union": 32827,
+          "min_shared": 263
+        },
+        {
+          "layer": 36,
+          "phase": "decode",
+          "queries": 11,
+          "identical": 0,
+          "same_set": 0,
+          "shared": 4604,
+          "union": 6660,
+          "min_shared": 371
+        }
+      ],
+      "scores": [
+        {
+          "step": 0,
+          "bitwise": false,
+          "max_abs": 3.237194240093231,
+          "mean_abs": 0.47264651074633235
+        },
+        {
+          "step": 1,
+          "bitwise": false,
+          "max_abs": 1.3362994194030762,
+          "mean_abs": 0.19619363361138545
+        },
+        {
+          "step": 2,
+          "bitwise": false,
+          "max_abs": 1.6999868154525757,
+          "mean_abs": 0.28638317758726917
+        },
+        {
+          "step": 3,
+          "bitwise": false,
+          "max_abs": 2.603456497192383,
+          "mean_abs": 0.2489115885130676
+        },
+        {
+          "step": 4,
+          "bitwise": false,
+          "max_abs": 2.3635151386260986,
+          "mean_abs": 0.39678558923170376
+        },
+        {
+          "step": 5,
+          "bitwise": false,
+          "max_abs": 2.523708701133728,
+          "mean_abs": 0.3962804613868639
+        },
+        {
+          "step": 6,
+          "bitwise": false,
+          "max_abs": 2.3994884490966797,
+          "mean_abs": 0.17033425130564972
+        },
+        {
+          "step": 7,
+          "bitwise": false,
+          "max_abs": 5.107353448867798,
+          "mean_abs": 0.8507954923612974
+        },
+        {
+          "step": 8,
+          "bitwise": false,
+          "max_abs": 1.6328239440917969,
+          "mean_abs": 0.25585427858488113
+        },
+        {
+          "step": 9,
+          "bitwise": false,
+          "max_abs": 70.88845443725586,
+          "mean_abs": 4.344806366624186
+        },
+        {
+          "step": 10,
+          "bitwise": false,
+          "max_abs": 3.493069648742676,
+          "mean_abs": 0.3724653138322087
+        },
+        {
+          "step": 11,
+          "bitwise": false,
+          "max_abs": 2.858815848827362,
+          "mean_abs": 0.4612743669926618
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "group": "packages",
+    "path": "cmake-4.5.1-1-x86_64.pkg.tar.zst",
+    "bytes": 16249521,
+    "sha256": "cf86b5cab22b5bd3d6420fff11420e56e90edd01ba1ce04e3bc031ca79de7d2f"
+  },
+  {
+    "group": "packages",
+    "path": "cppdap-1.58.0-3-x86_64.pkg.tar.zst",
+    "bytes": 345375,
+    "sha256": "5c8bd9b3881ba9b2bea98eefa95df21d92b026f0c7537105d943857b22388be3"
+  },
+  {
+    "group": "packages",
+    "path": "jsoncpp-1.9.8-1-x86_64.pkg.tar.zst",
+    "bytes": 184519,
+    "sha256": "2b13a7ebfe92e2a7b98475acca628d0a0281fa08360cff2f27ec7337b0d909c6"
+  },
+  {
+    "group": "packages",
+    "path": "rhash-1.4.6-1-x86_64.pkg.tar.zst",
+    "bytes": 186560,
+    "sha256": "6f791b676347898dc72d20cd94be0da2228a26339e6bc511b17f1278d8110706"
+  },
+  {
+    "group": "packages",
+    "path": "ninja-1.13.2-3-x86_64.pkg.tar.zst",
+    "bytes": 177532,
+    "sha256": "19e12c1a169d27e427c3fa678ed3573825ac2a1043c6d47dd96e76ec3d34236c"
+  },
+  {
+    "group": "gcc14-packages",
+    "path": "pool/main/g/gcc-14/cpp-14-x86-64-linux-gnu_14.2.0-19_amd64.deb",
+    "bytes": 11047460,
+    "sha256": "ef274b5379f5f97fc71619d39ecc84d039d3e184570d207b909c90afaa5d79e0"
+  },
+  {
+    "group": "gcc14-packages",
+    "path": "pool/main/g/gcc-14/g++-14-x86-64-linux-gnu_14.2.0-19_amd64.deb",
+    "bytes": 12114812,
+    "sha256": "c66b009fedd340520279d1af2f91d0668e9f64f0c08fe62179ca1c75e556be58"
+  },
+  {
+    "group": "gcc14-packages",
+    "path": "pool/main/g/gcc-14/gcc-14-x86-64-linux-gnu_14.2.0-19_amd64.deb",
+    "bytes": 21389968,
+    "sha256": "a17ef039f1ba482051c3efb5c2c24070002e60dd0bd09fd456ec31481a11b725"
+  },
+  {
+    "group": "gcc14-packages",
+    "path": "pool/main/g/gcc-14/libgcc-14-dev_14.2.0-19_amd64.deb",
+    "bytes": 2672328,
+    "sha256": "ca6f2d36d96b19b3eb71405b0b80134d8c89380b02204a2512e5c58ceb090628"
+  },
+  {
+    "group": "gcc14-packages",
+    "path": "pool/main/g/gcc-14/libstdc++-14-dev_14.2.0-19_amd64.deb",
+    "bytes": 2375760,
+    "sha256": "4b962fac5f1af0bd8b1b3f97e0f47b9d8e9a79e88802143f00ebfbd78ad87a7b"
+  },
+  {
+    "group": "gcc14-packages",
+    "path": "pool/main/g/glibc/libc6_2.41-12+deb13u5_amd64.deb",
+    "bytes": 2850108,
+    "sha256": "b59b0625cd1a791375d40dab23a4d5d3d0641e3d0a773501becdc3725b7f99cf"
+  },
+  {
+    "group": "gcc14-packages",
+    "path": "pool/main/g/glibc/libc6-dev_2.41-12+deb13u5_amd64.deb",
+    "bytes": 1991168,
+    "sha256": "858f4d477cc39324f3c6582cdebcf38928fb385bb17b40518c77a7dccd296428"
+  },
+  {
+    "group": "gcc14-packages",
+    "path": "pool/main/l/linux/linux-libc-dev_6.12.117-1_all.deb",
+    "bytes": 3085840,
+    "sha256": "8b4848725a2705e5b1612f2135c44300716690ba762368ab87df127e9a5ed416"
+  },
+  {
+    "group": "glibc236-packages",
+    "path": "pool/main/g/glibc/libc6_2.36-9+deb12u14_amd64.deb",
+    "bytes": 2759320,
+    "sha256": "ba4f88f73dbc3ae9055f3c20f4523bfdbaf1ad13ff95e258924f77d20b4fbedf"
+  },
+  {
+    "group": "glibc236-packages",
+    "path": "pool/main/g/glibc/libc6-dev_2.36-9+deb12u14_amd64.deb",
+    "bytes": 1903668,
+    "sha256": "0218fc2befcd784c1b0c6292c0a137ce89fad054efaa579ad083bee0f2c01aae"
+  },
+  {
+    "group": "glibc236-packages",
+    "path": "pool/main/l/linux/linux-libc-dev_6.1.176-1_amd64.deb",
+    "bytes": 2303828,
+    "sha256": "8bb258735b9dffbb111da778ebdd024750878e435ffd9dfcadcb6762ede6b4cf"
+  },
+  {
+    "group": "cuda-packages",
+    "path": "cuda_nvcc/linux-x86_64/cuda_nvcc-linux-x86_64-12.9.86-archive.tar.xz",
+    "bytes": 81100244,
+    "sha256": "7a1a5b652e5ef85c82b721d10672fc9a2dbaab44e9bd3c65a69517bf53998c35"
+  },
+  {
+    "group": "cuda-packages",
+    "path": "cuda_cudart/linux-x86_64/cuda_cudart-linux-x86_64-12.9.79-archive.tar.xz",
+    "bytes": 1514676,
+    "sha256": "1f6ad42d4f530b24bfa35894ccf6b7209d2354f59101fd62ec4a6192a184ce99"
+  },
+  {
+    "group": "cuda-packages",
+    "path": "cuda_cccl/linux-x86_64/cuda_cccl-linux-x86_64-12.9.27-archive.tar.xz",
+    "bytes": 997888,
+    "sha256": "8b1a5095669e94f2f9afd7715533314d418179e9452be61e2fde4c82a3e542aa"
+  },
+  {
+    "group": "cuda-packages",
+    "path": "libcublas/linux-x86_64/libcublas-linux-x86_64-12.9.1.4-archive.tar.xz",
+    "bytes": 933611504,
+    "sha256": "546addc4a9d82b8f23aa9ba9274b6bc0429a63008a31c759884ac24880796057"
+  }
+]

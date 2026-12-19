@@ -1,0 +1,13 @@
+inferssd-settings 1
+expert.source = ["/home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf", "/home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00002-of-00005.gguf", "/home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00003-of-00005.gguf", "/home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00004-of-00005.gguf", "/home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00005-of-00005.gguf"]
+host.headroom_mib = 8192
+host.budget_mib = 20480
+host.cache_max_bytes = 11811160064
+vram.budget = 2147483648
+vram.max_slots = 384
+vram.reserve_mib = 1024
+prefetch.depth = 8
+prefetch.readers = 3
+prefill.lookahead = 1
+model.engram_prefetch = 0
+kv.spill_directory = []

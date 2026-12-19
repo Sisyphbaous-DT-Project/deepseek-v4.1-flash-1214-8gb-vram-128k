@@ -1,0 +1,164 @@
+{
+  "service_and_replay_build": {
+    "build-linux-cuda/bin/inferssd-server": "c1e701447afb8bf46d3d62d3dbfccf73bcdfd9998dd5c43553c2374ab01a4ccf",
+    "build-linux-cuda/bin/libllama.so": "99a1fd351ac03e7fc2e25f2d2a119384e65c4348be83cffaaaf744f55a1c4a67",
+    "build-linux-cuda/bin/libllama-common.so": "f55feb1d4a4b6f1f5897308d4ae41814442248a4e1669cca696c5a735429c9e4",
+    "build-linux-cuda/bin/libggml-cpu.so": "0fe0d4483b962710fa4759cb0bf21cb3b658fe0d39391fee300761abd84eebae",
+    "build-linux-cuda/bin/libggml-cuda.so": "5942450c53407436a099909b672fcc7eb70caac562a6c015958f54918b6600a9"
+  },
+  "source_sha256": "7be6378c972f930caeb5a7e7894033fa8682376e5710c290de65cecc3cd066c8",
+  "tests": [
+    {
+      "test": "ssd_runtime_policy",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_prefill_cost",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_host_arbiter",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_host_prefault",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_precompute_memory",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_api",
+      "result": "Passed"
+    },
+    {
+      "test": "test-ssd-cache-lease",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_sink",
+      "result": "Passed"
+    },
+    {
+      "test": "dsv41_q2_cpu_sink_decode",
+      "result": "Passed"
+    },
+    {
+      "test": "dsv41_mixed_iq_cpu_sink_decode",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_sink_schedule_invalid",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_sink_threadpool",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_sink_threadpool_poll",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_sink_swiglu",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_sink_swiglu_ordinary",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_sink_swiglu_q2",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_sink_swiglu_q2_ordinary",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_rows_boundary",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_sink_rows",
+      "result": "Skipped"
+    },
+    {
+      "test": "ssd_cpu_sink_rows_d1",
+      "result": "Skipped"
+    },
+    {
+      "test": "ssd_cpu_sink_prefetch",
+      "result": "Skipped"
+    },
+    {
+      "test": "ssd_cpu_prefill_graph",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_prefill",
+      "result": "Passed"
+    },
+    {
+      "test": "dsv41_delta",
+      "result": "Passed"
+    },
+    {
+      "test": "dsv41_delta_disabled",
+      "result": "Passed"
+    },
+    {
+      "test": "test-spec-adapt",
+      "result": "Passed"
+    },
+    {
+      "test": "speculative_suffix",
+      "result": "Passed"
+    },
+    {
+      "test": "test-dsv41-candidate",
+      "result": "Passed"
+    },
+    {
+      "test": "test-dsv41-tail-plan",
+      "result": "Passed"
+    },
+    {
+      "test": "test-dsv41-query-view",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_runtime_policy",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_prefill_graph",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_prefill",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_runtime_policy",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_rows_boundary",
+      "result": "Passed"
+    },
+    {
+      "test": "ssd_cpu_sink_rows",
+      "result": "Skipped"
+    },
+    {
+      "test": "ssd_cpu_sink_rows_d1",
+      "result": "Skipped"
+    },
+    {
+      "test": "ssd_cpu_sink_prefetch",
+      "result": "Skipped"
+    }
+  ]
+}

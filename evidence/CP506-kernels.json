@@ -1,0 +1,64 @@
+{
+  "build": "CP502-build.json",
+  "cpu": [
+    {
+      "name": "blk.19.ffn_down_exps.weight",
+      "sha256": "322d74630620d0e5eee2d4874f9123f9623b31f41c70b5bff0878856eb4644d5",
+      "counts": [
+        5120,
+        10240,
+        15360,
+        20480,
+        25600,
+        40960,
+        87040
+      ],
+      "exact": 204800
+    },
+    {
+      "name": "blk.19.ffn_up_exps.weight",
+      "sha256": "18a99098f9068120426fad2ff5613382f02f01d2c41066397a9e80af60e018f4",
+      "counts": [
+        2304,
+        4608,
+        6912,
+        9216,
+        11520,
+        18432,
+        39168
+      ],
+      "exact": 92160
+    },
+    {
+      "name": "blk.20.ffn_up_exps.weight",
+      "sha256": "718c6865c303d4ca427e29532b2a43745200569c82ca7fe1f00f745cf0d06c4c",
+      "counts": [
+        2304,
+        4608,
+        6912,
+        9216,
+        11520,
+        18432,
+        39168
+      ],
+      "exact": 92160
+    }
+  ],
+  "gpu": [
+    {
+      "expert_ubatch": 0,
+      "checks": 190,
+      "worst_token_nmse_against_exact": 0.000403,
+      "lane_against_cpu": 0.000619
+    },
+    {
+      "expert_ubatch": 7,
+      "checks": 190,
+      "worst_token_nmse_against_exact": 0.000403,
+      "lane_against_cpu": 0.000544
+    }
+  ],
+  "fixtures": "/dev/shm",
+  "log": "final28-kernels-20261219T022057Z.log",
+  "sha256": "aa8624f76cad9d3ae5fa74796aae4107860081d84405091f2859095010ec4c8c"
+}

@@ -1,0 +1,78 @@
+{
+  "task": "read",
+  "port": 46367,
+  "launch": 1797648555.7324982,
+  "ready": 1797648574.6088927,
+  "observed_options": {},
+  "usage": {
+    "completion_tokens": 2,
+    "prompt_tokens": 22,
+    "total_tokens": 24,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "answer": "42",
+  "first_s": 6.133607107999978,
+  "wall_s": 6.1336970369999335,
+  "finish_reason": "stop",
+  "prompt_n": 22,
+  "stored": {
+    "id_slot": 0,
+    "filename": "probe.bin",
+    "n_saved": 23,
+    "n_written": 1099463,
+    "timings": {
+      "save_ms": 2.782
+    }
+  },
+  "restored": {
+    "id_slot": 0,
+    "filename": "probe.bin",
+    "n_restored": 23,
+    "n_read": 1099463,
+    "timings": {
+      "restore_ms": 2.859
+    }
+  },
+  "slot_sha256": "f5a12efcef0695f059880d2baef84c028d02317a12f15373d88dac58e748379b",
+  "common_prompt": 22,
+  "followup": {
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 43,
+      "total_tokens": 45,
+      "prompt_tokens_details": {
+        "cached_tokens": 23
+      }
+    },
+    "answer": "40",
+    "first_s": 3.3659228559999974,
+    "wall_s": 3.3659863149999865,
+    "finish_reason": "stop"
+  },
+  "end": 1797648584.136753,
+  "vmhwm_kib": 17609584,
+  "proc_read_bytes": 37671661568,
+  "gpu_peak_mib": 5450,
+  "gpu_peak_c": 61,
+  "plan": {
+    "task": "read",
+    "decode": "plain",
+    "tail": "clip",
+    "ordered": false,
+    "context": 16384,
+    "group": 8192,
+    "micro": 1024,
+    "cache_mib": 11264,
+    "cpu_roles": null,
+    "history_width": null,
+    "ram_available_mib": 25211,
+    "cuda0_free_mib": 7009,
+    "shards": 5,
+    "host": "127.0.0.1",
+    "port": 46367,
+    "resources_ready": true
+  },
+  "binary_sha256": "c1e701447afb8bf46d3d62d3dbfccf73bcdfd9998dd5c43553c2374ab01a4ccf"
+}

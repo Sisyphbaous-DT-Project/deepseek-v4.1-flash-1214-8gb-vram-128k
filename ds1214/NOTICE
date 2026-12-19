@@ -1,0 +1,248 @@
+InferSSD notices
+================
+
+Copyright (c) 2026 WiCi AI and the InferSSD contributors
+
+InferSSD is licensed under the Apache License, Version 2.0. See LICENSE.
+
+InferSSD includes upstream and third-party components that keep their original
+licenses and notices. The MIT notices of llama.cpp, ggml and the projects
+adapted into InferSSD are listed below and in engine/LICENSE. They apply
+wherever that code appears, including code moved or adapted into the InferSSD
+paths listed under "InferSSD source under engine/". The Apache License does not
+replace them.
+
+The notices in engine/AUTHORS, engine/licenses/, engine/vendor/ and individual
+source files also remain applicable. No model weights are distributed with this
+source tree.
+
+1. llama.cpp and ggml
+   https://github.com/ggml-org/llama.cpp
+   The bundled engine is based on llama.cpp revision
+   f42e29fdf199481effd31f281bf095ec6067757b (upstream build b8961,
+   2026-04-28). Code from later upstream revisions, such as support for newer
+   models and tensor formats, is ported into the engine under the same notice;
+   the commit that ports a change names its upstream commit. Copyright (c)
+   2023-2026 The ggml authors. MIT (engine/LICENSE).
+
+   Slot-start SSE headers and idle pings are backported from llama.cpp revisions
+   0821c5fcfd729af70037bc1e9e60769d42c081ba and
+   60130d18f9ac7f42cb4d7f6060b088a45d8f242e (pull requests 23884 and 24013).
+   The response-queue wait deadline is backported from revision
+   4e201388c319fc9f747fbe6a666793e2dc2a6d8e (pull request 29707).
+   The same MIT license applies.
+
+   Amazon Ergo support in the bundled engine and converter is by Xuan Son Nguyen,
+   backported from llama.cpp pull request 33485 at revision
+   c2f3eee984da93dd421d02f392d3fe8f987e48c7. The same MIT license applies.
+
+   Additional MoE decoder architectures in the bundled engine are adapted from
+   llama.cpp (snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c; the
+   same MIT license applies):
+   - Kimi-K3.1 (kimi-k31): by usrlocalben, introduced in pull request 31779
+     (bcb0152876e8f0b684ba70d3defcab6cdf35adb5), updated through
+     aa631e031e8043809cc9e79ad0a1488dcd80c4db (pull request 33178).
+   - BailingMoE3 (bailingmoe3): by Toby, introduced in pull request 26608
+     (373336672029b12e09f272bc027cc801345a3fd6), updated through
+     a386950136a817a6e0368446922a48431920103c (pull request 28898).
+   - Cohere2 MoE (cohere2moe): by Michael Wand, introduced in pull request 24260
+     (4988f6e866057afd130c1515ecef0c9bab9a15f8), updated through
+     a386950136a817a6e0368446922a48431920103c (pull request 28898).
+   - MiniCPM5 MoE (minicpm5_moe): by cyxu0401, introduced in pull request 32644
+     (e18d1b21505423004e48b85403e3c699407e97c1).
+   - HY V3 (hy_v3): by Satinder Grewal, introduced in pull request 25395
+     (2969d6d15d67a08e7b83f26164b15350c79c5248), updated through
+     a386950136a817a6e0368446922a48431920103c (pull request 28898).
+   - DSA KV cache (llama-kv-cache-dsa): by fairydreaming, introduced in pull
+     request 23346 (1f0aa2a6964091c33827b1daae1e2b74118c6fa7), updated through
+     c943331339fb503503b21cc490f08d986bfdb1cf (pull request 32960).
+   - DeepSeek-V3.2 (deepseek32): by fairydreaming, introduced in pull request
+     23346 (1f0aa2a6964091c33827b1daae1e2b74118c6fa7), updated through
+     a386950136a817a6e0368446922a48431920103c (pull request 28898).
+   - Mistral-Large-4 (mistral-large4): by Xuan-Son Nguyen, introduced in pull
+     request 31376 (78feec062d50ec9e8940244cac918ac4480b60cb), updated through
+     a386950136a817a6e0368446922a48431920103c (pull request 28898).
+   - HY V4 (hy_v4): by HongHuang, introduced in pull request 28127
+     (49c0dc82b849344f945b14ab997386bd793369ae), updated through
+     8b42ea7ed04fde8e42620ff2267d817b5a758469 (pull request 33644).
+   - DeepSeek-V4 (deepseek4): engine/src/models/deepseek4.cpp, adapted from
+     snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c)
+     The ggml authors.
+   - GLM5-Next (glm5-next): engine/src/models/glm5-next.cpp and k-pool row
+     layout/mask compatibility helpers in engine/src/llama-memory-hybrid-idx.{h,cpp},
+     adapted from snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c,
+     Copyright (c) The ggml authors.
+   - DSA-ISWA KV cache (llama-kv-cache-dsa-iswa): engine/src/llama-kv-cache-dsa-iswa.{h,cpp},
+     adapted from snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c,
+     Copyright (c) The ggml authors.
+   - dots3note (dots3note): engine/src/models/dots3note.cpp, adapted from
+     snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c)
+     The ggml authors.
+   - HY V4 Flash (hy_v4_flash): engine/src/models/hy-v4-flash.cpp and read-only
+     F8_E4M3 tensor format handling, adapted from snapshot revision
+     d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml authors.
+   - MSA KV cache (llama-kv-cache-msa): engine/src/llama-kv-cache-msa.{h,cpp},
+     adapted from snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c,
+     Copyright (c) The ggml authors.
+   - MiniMax-M3 (minimax-m3): engine/src/models/minimax-m3.cpp, adapted from
+     snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c)
+     The ggml authors.
+   - Inkling2 (inkling2): engine/src/models/inkling2.cpp, adapted from snapshot
+     revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml
+     authors.
+   - Inkling2-Loop (inkling2_loop): engine/src/models/inkling2-loop.cpp,
+     adapted from snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c,
+     Copyright (c) The ggml authors.
+   - Flint (flint): engine/src/models/flint.cpp, adapted from snapshot revision
+     d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml authors.
+   - Maple (maple): engine/src/models/maple.cpp, adapted from snapshot revision
+     d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml authors.
+   - Maion-Coder (maion-coder): engine/src/models/maion-coder.cpp, adapted from
+     snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c)
+     The ggml authors.
+   - Kolibri-1 (kolibri1): engine/src/models/kolibri1.cpp, adapted from snapshot
+     revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml
+     authors.
+   - Beam (beam): engine/src/models/beam.cpp, adapted from snapshot revision
+     d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml authors.
+   - Granite SWA (granite_swa): engine/src/models/granite-swa.cpp, adapted from
+     snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c)
+     The ggml authors.
+   - Laguna (laguna): engine/src/models/laguna.cpp, adapted from snapshot
+     revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml
+     authors.
+   - ZAYA1 (zaya1): engine/src/models/zaya1.cpp, adapted from snapshot revision
+     d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml authors.
+   - K2 Horizon (k2-horizon): engine/src/models/k2-horizon.cpp, adapted from
+     snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c)
+     The ggml authors.
+   - Mellum (mellum): engine/src/models/mellum.cpp, adapted from snapshot
+     revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml
+     authors.
+   - Metis-16 (metis16): engine/src/models/metis16.cpp, adapted from snapshot
+     revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml
+     authors.
+   - Clover MoE (clover_moe): engine/src/models/clover-moe.cpp, adapted from
+     snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c)
+     The ggml authors.
+   - MiniMax-01 (minimax-01): engine/src/models/minimax-01.cpp, adapted from
+     snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c)
+     The ggml authors.
+   - Raon-1 Mini (raon1): engine/src/models/raon1-mini.cpp, adapted from
+     snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c)
+     The ggml authors.
+   - Xing 4.0 (xing4_0): engine/src/models/xing4-0.cpp, adapted from snapshot
+     revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml
+     authors.
+   - EAGLE-3 (eagle3): engine/src/models/eagle3.cpp, adapted from snapshot
+     revision d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml
+     authors.
+   - Gemma 4 Assistant (gemma4-assistant): engine/src/models/gemma4-assistant.cpp,
+     adapted from snapshot revision d50776f4637784862e6dc3cffbd3b89f8cf9232c,
+     Copyright (c) The ggml authors.
+   - Speculative EAGLE-3 and external-MTP companion runtime drivers: adapted in
+     engine/common/speculative.cpp from snapshot revision
+     d50776f4637784862e6dc3cffbd3b89f8cf9232c, Copyright (c) The ggml authors.
+
+2. DeepSeek V4 support
+   https://github.com/nisparks/llama.cpp
+   Ported from Nicholas Sparks' MIT-licensed fork. Copyright (c) 2023-2026
+   The ggml authors. Earlier revisions also included the lightning-indexer
+   kernel by Stanislaw Szymczyk (llama.cpp PR 21149, via cchuter/llama.cpp),
+   which is no longer part of this source tree. The port includes a server fix
+   by tokencube / Zero (JARVIS). The MIT permission notice below applies.
+
+3. DeepSeek V4.1 runtime
+   https://github.com/vcruz305/llama.cpp
+   Source revision 5210c7c5ed61. The DeepSeek-V4.1 graph, the DeepSeek V4 KV
+   cache and the fused hyper-connection CUDA kernels are ported from it; the
+   latter two originate in upstream llama.cpp pull requests 24162 and 25585.
+   Copyright (c) 2023-2026 The ggml authors. The MIT permission notice below
+   applies.
+
+4. Engram decode reference
+   https://github.com/antirez/ds4
+   Source revision 8db1d1d155cb, ds4_engram.c. The Engram decode arithmetic in
+   engine/src/llama-engram.h and a short reference in
+   engine/tests/ssd/test-dsv41-engram.cpp are transcribed from that
+   implementation.
+   Copyright (c) 2026 The ds4.c authors
+   Copyright (c) 2023-2026 The ggml authors
+   Copyright (c) 2023 DeepSeek
+   The MIT permission notice below applies.
+
+5. ik_llama.cpp
+   https://github.com/ikawrakow/ik_llama.cpp
+   The deferred expert mmap residency loader in engine/src/ssd/model-source.cpp
+   is adapted from pull request 1634 (revision 4f4bcfbe6712).
+   Copyright (c) 2024-2025 The ik_llama.cpp authors.
+   The MIT permission notice below applies.
+
+6. Model chat templates
+   The chat templates InferSSD adds under engine/models/templates/ are copied
+   from the models' repositories and keep the models' licenses.
+   engine/models/templates/README.md lists each one's source, revision and
+   license. The other templates there come with llama.cpp (entry 1).
+   engine/models/templates/thinkingmachines-Inkling-2-Mini.jinja is the chat
+   template from https://huggingface.co/thinkingmachines/Inkling-2-Mini
+   (revision b85c3cfa615f), released by Thinking Machines Lab under Apache-2.0.
+
+MIT permission notice for entries 1-5 and the MIT templates of entry 6
+----------------------------------------------------------------------
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+InferSSD source under engine/
+-----------------------------
+
+These paths under engine/ hold InferSSD source:
+
+  common/inferssd/            src/inferssd/
+  ggml/src/ggml-cpu/ssd/      src/ssd/
+  ggml/src/ggml-cuda/ssd/     tests/ssd/
+  ggml/src/ggml-ssd/          tools/expert-pack/
+  include/llama-ssd.h         tools/inferssd-probe/
+                              tools/server/inferssd/
+
+Files in these paths are licensed under Apache-2.0, except for code adapted from
+llama.cpp, ggml or a project listed above, which keeps its original license
+(MIT for llama.cpp and ggml; see engine/LICENSE). InferSSD changes and additions
+in those files are licensed under Apache-2.0.
+
+Elsewhere under engine/, engine/LICENSE covers the llama.cpp and ggml code and
+the code adapted from the projects listed above. InferSSD changes and additions
+there are licensed under Apache-2.0.
+
+Historical note: reference float math
+-------------------------------------
+
+Earlier InferSSD development revisions included a CUDA float reference
+component translated from glibc and fdlibm routines. Its expf algorithm and
+32-entry exp2f table originate in ARM optimized-routines
+(https://github.com/ARM-software/optimized-routines, math/expf.c and
+math/exp2f_data.c, Copyright (c) 2017-2018 Arm Limited, MIT). The glibc
+copies carried LGPL-2.1-or-later notices and the fdlibm copies carried Sun
+Microsystems notices. That component is not part of this source tree. This
+note acknowledges its origin and does not relicense it.
+
+External runtime dependencies
+-----------------------------
+
+Binary distributions built with CUDA must comply with the NVIDIA CUDA runtime
+terms.

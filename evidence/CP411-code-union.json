@@ -1,0 +1,1075 @@
+[
+  {
+    "run": "spec-code-fix2048-draft-dspark-20261218T184608Z-1Irb5a",
+    "task": "code-fix",
+    "correct": true,
+    "format_ok": true,
+    "requested_size": 2048,
+    "actual_size": 2048,
+    "content_correct": null,
+    "total": null,
+    "stop_type": "eos",
+    "prompt_n": 2048,
+    "predicted_n": 82,
+    "prompt_ms": 26302.958,
+    "predicted_ms": 24239.455,
+    "prompt_per_second": 77.86196518277526,
+    "predicted_per_second": 3.382914343577444,
+    "draft_n": 70,
+    "draft_n_accepted": 67,
+    "wall_s": 50.546753351999996,
+    "first_token_s": 26.305472216999988,
+    "spec_stats": [
+      {
+        "type": "draft-dspark",
+        "calls_begin": 1,
+        "calls_draft": 14,
+        "calls_accept": 14,
+        "gen_drafts": 14,
+        "acc_drafts": 14,
+        "gen_tokens": 70,
+        "acc_tokens": 67
+      }
+    ],
+    "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_EXPERT_UBATCH=512 INFERSSD_FA_CPU_DECODE=1 INFERSSD_GROUP_EXPERTS=224 INFERSSD_PAIRED_PREFILL=shared INFERSSD_PAIR_ROWS=512 INFERSSD_PREFILL_AUDIT_ROWS=512 INFERSSD_VRAM_PRIME_MIB=2816 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_VRAM_WARM_FIRST_USE=0 LLAMA_SPEC_CONF_LOG=1 LLAMA_SPEC_DIFF_ROLLBACK=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=0 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/spec-code-fix2048-draft-dspark-20261218T184608Z-1Irb5a/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/spec-code-fix2048-draft-dspark-20261218T184608Z-1Irb5a/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 4096 -b 2048 -ub 2048 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --spec-type draft-dspark --spec-draft-n-max 5 --spec-draft-n-min 5 --spec-draft-model /home/user/models/drafts/MicaQuant-MRE/DeepSeek-V4.1-Flash-1214-DSpark-MRE-IQ2_XXS.gguf --spec-draft-ngl 1 --spec-draft-device CUDA0 --spec-draft-p-min 0 --device CUDA0 --split-mode none -ngl 9 -fa on",
+    "spec_type": "draft-dspark",
+    "prefill_read_bytes": 59443916800,
+    "prefill_events": 120,
+    "decode_read_bytes": 37294555136,
+    "decode_events": 560,
+    "decode_demand_bytes": 101790986240,
+    "decode_vram_hits": 2156,
+    "decode_cache_hits": 10704,
+    "other_place_events": 141,
+    "decode_tokens_seen": 14,
+    "decode_gb_per_token": 0.4548,
+    "decode_effective_gbps": 1.539,
+    "prefetch_present": true,
+    "prefetch_topk": 8,
+    "prefetch_predicted": 4368,
+    "prefetch_skip_vram": 1013,
+    "prefetch_skip_cached": 1919,
+    "prefetch_no_slot": 0,
+    "prefetch_issued": 1327,
+    "prefetch_ready": 1317,
+    "prefetch_cancelled": 10,
+    "prefetch_failed": 0,
+    "prefetch_carried": 211,
+    "prefetch_activated": 179,
+    "prefetch_hits": 1132,
+    "prefetch_unused": 181,
+    "prefetch_declined": 109,
+    "prefetch_reader_bytes": 9971965952,
+    "prefetch_useful": 1098,
+    "prefetch_timely": 919,
+    "prefetch_timely_share": 0.83698,
+    "prefetch_useful_per_issue": 0.82743,
+    "lookahead_reader_bytes": 19894116352,
+    "lookahead_used_bytes": 17560375296,
+    "lookahead_used": 2325,
+    "lookahead_landed": 2645,
+    "prefill_total_read_bytes": 79338033152,
+    "expert_total_read_bytes": 126604554240,
+    "prefetch_ready_rate": 0.9925,
+    "prefetch_hit_rate_issued": 0.8531,
+    "prefetch_no_slot_rate": 0.0,
+    "prefetch_reader_busy_s": 4.47,
+    "prefetch_spill_s": 0.04,
+    "prefetch_window_p50_ms": 10.06,
+    "decode_total_read_bytes": 47266521088,
+    "decode_total_gb_per_token": 0.5764,
+    "prefetch_amplification": 1.267,
+    "decode_wait_io_s": 5.8,
+    "decode_wait_io_ms_per_token": 70.7,
+    "ram_cache_hits": 10704,
+    "ram_cache_misses": 4928,
+    "ram_cache_admitted_gb": 29.75,
+    "ram_cache_evictions": 5962,
+    "ram_cache_pressure_stops": 0,
+    "ram_cache_prefill_hits": 4471,
+    "ram_cache_prefill_hit_gb": 33.66,
+    "mem_available_min_gib": 11.92,
+    "vmhwm_max_gib": 17.75,
+    "proc_io_read_gb": 141.7,
+    "proc_io_minus_expert_gb": 15.099,
+    "proc_io_minus_telemetry_gb": 34.99,
+    "gpu_used_peak_mib": 6079,
+    "gpu_max_c": 66,
+    "attempt": "spec-code-fix2048-draft-dspark-20261218T184608Z-1Irb5a",
+    "post_request_monitor_notice": null,
+    "startup_to_health_s": 9.082286357879639,
+    "launch_to_client_end_s": 59.81676006317139,
+    "input_digest": "7adf92a6e1cca4993eadb4c26131241079d0d7f04c011cbec1a1c22d4514d8f1",
+    "output_digest": "22c671fc4a13c02788d15eb41cc59fc7c00930dae6514940174181170e4916e8",
+    "emitted_ids": 82,
+    "blocks": 14,
+    "verified_tokens": 81,
+    "partial": 2,
+    "delta_commits": 2,
+    "draft_total_ms": 4428.545,
+    "rollback_total_ms": 0.162,
+    "first_block_ms": 2592.079,
+    "after_first_block_tps": 3.464623148782559,
+    "draft_sources": {},
+    "continued": 0,
+    "resizes": [],
+    "buffer_warnings": [],
+    "delta_fallback": 0,
+    "faults": [],
+    "restore_positions": [],
+    "width_histogram": {
+      "5": 14
+    },
+    "verification_rate": 0.9571428571428572,
+    "slot_rows": 386454,
+    "route_digest": "ae78798941b58eda331a797caa136166c8c42e782bfc978ca6dc135e6750395a",
+    "groups": [
+      2048
+    ],
+    "partitions": [
+      {
+        "layer": 0,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 0,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 1536,
+            "distinct": 191,
+            "cost": 424
+          },
+          {
+            "layer": 0,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 1536,
+            "length": 512,
+            "distinct": 233,
+            "cost": 424
+          }
+        ]
+      },
+      {
+        "layer": 1,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 1,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 1536,
+            "distinct": 219,
+            "cost": 473
+          },
+          {
+            "layer": 1,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 1536,
+            "length": 512,
+            "distinct": 254,
+            "cost": 473
+          }
+        ]
+      },
+      {
+        "layer": 2,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 2,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 512,
+            "distinct": 135,
+            "cost": 346
+          },
+          {
+            "layer": 2,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 512,
+            "length": 1536,
+            "distinct": 211,
+            "cost": 346
+          }
+        ]
+      },
+      {
+        "layer": 3,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 3,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 212,
+            "cost": 212
+          }
+        ]
+      },
+      {
+        "layer": 4,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 4,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 512,
+            "distinct": 136,
+            "cost": 348
+          },
+          {
+            "layer": 4,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 512,
+            "length": 1536,
+            "distinct": 212,
+            "cost": 348
+          }
+        ]
+      },
+      {
+        "layer": 5,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 5,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 512,
+            "distinct": 130,
+            "cost": 344
+          },
+          {
+            "layer": 5,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 512,
+            "length": 1536,
+            "distinct": 214,
+            "cost": 344
+          }
+        ]
+      },
+      {
+        "layer": 6,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 6,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 512,
+            "distinct": 145,
+            "cost": 357
+          },
+          {
+            "layer": 6,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 512,
+            "length": 1536,
+            "distinct": 212,
+            "cost": 357
+          }
+        ]
+      },
+      {
+        "layer": 7,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 7,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 1536,
+            "distinct": 187,
+            "cost": 389
+          },
+          {
+            "layer": 7,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 1536,
+            "length": 512,
+            "distinct": 202,
+            "cost": 389
+          }
+        ]
+      },
+      {
+        "layer": 8,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 8,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 188,
+            "cost": 188
+          }
+        ]
+      },
+      {
+        "layer": 9,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 9,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 213,
+            "cost": 213
+          }
+        ]
+      },
+      {
+        "layer": 10,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 10,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 200,
+            "cost": 200
+          }
+        ]
+      },
+      {
+        "layer": 11,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 11,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 512,
+            "distinct": 146,
+            "cost": 356
+          },
+          {
+            "layer": 11,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 512,
+            "length": 1536,
+            "distinct": 210,
+            "cost": 356
+          }
+        ]
+      },
+      {
+        "layer": 12,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 12,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 223,
+            "cost": 223
+          }
+        ]
+      },
+      {
+        "layer": 13,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 13,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 1536,
+            "distinct": 198,
+            "cost": 405
+          },
+          {
+            "layer": 13,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 1536,
+            "length": 512,
+            "distinct": 207,
+            "cost": 405
+          }
+        ]
+      },
+      {
+        "layer": 14,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 14,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 206,
+            "cost": 206
+          }
+        ]
+      },
+      {
+        "layer": 15,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 15,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 1536,
+            "distinct": 203,
+            "cost": 435
+          },
+          {
+            "layer": 15,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 1536,
+            "length": 512,
+            "distinct": 232,
+            "cost": 435
+          }
+        ]
+      },
+      {
+        "layer": 16,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 16,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 201,
+            "cost": 201
+          }
+        ]
+      },
+      {
+        "layer": 17,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 17,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 512,
+            "distinct": 162,
+            "cost": 381
+          },
+          {
+            "layer": 17,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 512,
+            "length": 1536,
+            "distinct": 219,
+            "cost": 381
+          }
+        ]
+      },
+      {
+        "layer": 18,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 18,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 216,
+            "cost": 216
+          }
+        ]
+      },
+      {
+        "layer": 19,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 19,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 3,
+            "offset": 0,
+            "length": 512,
+            "distinct": 208,
+            "cost": 683
+          },
+          {
+            "layer": 19,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 3,
+            "offset": 512,
+            "length": 1024,
+            "distinct": 217,
+            "cost": 683
+          },
+          {
+            "layer": 19,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 2,
+            "parts": 3,
+            "offset": 1536,
+            "length": 512,
+            "distinct": 258,
+            "cost": 683
+          }
+        ]
+      },
+      {
+        "layer": 20,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 20,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 198,
+            "cost": 198
+          }
+        ]
+      },
+      {
+        "layer": 21,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 21,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 172,
+            "cost": 172
+          }
+        ]
+      },
+      {
+        "layer": 22,
+        "rows": 2048,
+        "segments": [
+          {
+            "layer": 22,
+            "rows": 2048,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 2048,
+            "distinct": 206,
+            "cost": 206
+          }
+        ]
+      },
+      {
+        "layer": 23,
+        "rows": 2034,
+        "segments": [
+          {
+            "layer": 23,
+            "rows": 2034,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 1010,
+            "distinct": 196,
+            "cost": 419
+          },
+          {
+            "layer": 23,
+            "rows": 2034,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 1010,
+            "length": 1024,
+            "distinct": 223,
+            "cost": 419
+          }
+        ]
+      },
+      {
+        "layer": 24,
+        "rows": 1907,
+        "segments": [
+          {
+            "layer": 24,
+            "rows": 1907,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 1907,
+            "distinct": 212,
+            "cost": 212
+          }
+        ]
+      },
+      {
+        "layer": 25,
+        "rows": 1780,
+        "segments": [
+          {
+            "layer": 25,
+            "rows": 1780,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 756,
+            "distinct": 167,
+            "cost": 390
+          },
+          {
+            "layer": 25,
+            "rows": 1780,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 756,
+            "length": 1024,
+            "distinct": 223,
+            "cost": 390
+          }
+        ]
+      },
+      {
+        "layer": 26,
+        "rows": 1653,
+        "segments": [
+          {
+            "layer": 26,
+            "rows": 1653,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 1141,
+            "distinct": 198,
+            "cost": 413
+          },
+          {
+            "layer": 26,
+            "rows": 1653,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 1141,
+            "length": 512,
+            "distinct": 215,
+            "cost": 413
+          }
+        ]
+      },
+      {
+        "layer": 27,
+        "rows": 1526,
+        "segments": [
+          {
+            "layer": 27,
+            "rows": 1526,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 1014,
+            "distinct": 202,
+            "cost": 437
+          },
+          {
+            "layer": 27,
+            "rows": 1526,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 1014,
+            "length": 512,
+            "distinct": 235,
+            "cost": 437
+          }
+        ]
+      },
+      {
+        "layer": 28,
+        "rows": 1399,
+        "segments": [
+          {
+            "layer": 28,
+            "rows": 1399,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 887,
+            "distinct": 208,
+            "cost": 425
+          },
+          {
+            "layer": 28,
+            "rows": 1399,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 887,
+            "length": 512,
+            "distinct": 217,
+            "cost": 425
+          }
+        ]
+      },
+      {
+        "layer": 29,
+        "rows": 1272,
+        "segments": [
+          {
+            "layer": 29,
+            "rows": 1272,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 760,
+            "distinct": 182,
+            "cost": 397
+          },
+          {
+            "layer": 29,
+            "rows": 1272,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 760,
+            "length": 512,
+            "distinct": 215,
+            "cost": 397
+          }
+        ]
+      },
+      {
+        "layer": 30,
+        "rows": 1145,
+        "segments": [
+          {
+            "layer": 30,
+            "rows": 1145,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 633,
+            "distinct": 160,
+            "cost": 372
+          },
+          {
+            "layer": 30,
+            "rows": 1145,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 633,
+            "length": 512,
+            "distinct": 212,
+            "cost": 372
+          }
+        ]
+      },
+      {
+        "layer": 31,
+        "rows": 1018,
+        "segments": [
+          {
+            "layer": 31,
+            "rows": 1018,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 2,
+            "offset": 0,
+            "length": 506,
+            "distinct": 156,
+            "cost": 381
+          },
+          {
+            "layer": 31,
+            "rows": 1018,
+            "micro": 512,
+            "limit": 224,
+            "part": 1,
+            "parts": 2,
+            "offset": 506,
+            "length": 512,
+            "distinct": 225,
+            "cost": 381
+          }
+        ]
+      },
+      {
+        "layer": 32,
+        "rows": 891,
+        "segments": [
+          {
+            "layer": 32,
+            "rows": 891,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 891,
+            "distinct": 206,
+            "cost": 206
+          }
+        ]
+      },
+      {
+        "layer": 33,
+        "rows": 764,
+        "segments": [
+          {
+            "layer": 33,
+            "rows": 764,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 764,
+            "distinct": 217,
+            "cost": 217
+          }
+        ]
+      },
+      {
+        "layer": 34,
+        "rows": 637,
+        "segments": [
+          {
+            "layer": 34,
+            "rows": 637,
+            "micro": 512,
+            "limit": 224,
+            "part": 0,
+            "parts": 1,
+            "offset": 0,
+            "length": 637,
+            "distinct": 218,
+            "cost": 218
+          }
+        ]
+      }
+    ],
+    "union": 12004,
+    "separate": 19922,
+    "source_hashes": [
+      "49bd4ce2ae30c2fe3329ea035ae859ddbf9ec1a77000ebad4575b5e6427d0e08  /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server",
+      "23564a1a25f8c07a2a57f4a860be9796f01ab81d06bba028511391ef3cac3dea  /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/libllama.so",
+      "8e7dadda41f3e42ab439e95e579d297a7bac8a30334ecb15a1e25388feb03090  /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/libggml-cuda.so",
+      "61397e2e47b290b1319b691f3506b8a57416fb8c157cc3a4ff8619aecf9e8d58  /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/libggml-cpu.so",
+      "5c70e9c05789dcb7b795e720a2187c3b56682760e77cd373c5c85ccf3f69ea21  /home/user/ds1214-lab/p01-paired/engine/src/models/deepseek41.cpp",
+      "5c0588447458f58479ec78b04b19cafc8e0fd16e73f5bbdad3afd4df379c65ad  /home/user/ds1214-lab/p01-paired/engine/tools/server/server-context.cpp",
+      "2229323d243a0253910ad5c7492daf06a262298b3670e0ce5c4447458691998f  /home/user/ds1214-lab/p01-paired/engine/src/llama-kv-cache-dsv4.cpp",
+      "34115e8355ebf4797c67a8bab45d1f595b08aa36ee2caa0741246668dcbf5de4  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-cuda/fattn-common.cuh",
+      "3dba028247692ae5f790b33557865818449f582ea841f0de4d00eb0b32f88120  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-cuda/fattn-sparse.cuh",
+      "41cc7ee36468f9fc81ae4e4c69cff60e272f104c739583d5a7632456301b2a81  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-cpu/ssd/cpu-prefill.cpp",
+      "cbebedb33deb75d63e3a8951d287cd171acf62c83ed4a6a83b23292121b7bab1  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-cpu/ssd/cpu-sink.cpp",
+      "ead2ca8534acacb7ce18c75b9ff0722ce06e2603f6ce3b9d4b9028bd29d945e8  /home/user/ds1214-lab/p01-paired/engine/common/speculative.cpp",
+      "69e52273affe8c16af0e92478c2c23d22aebffa7c629752db9513e0ae66290a5  /home/user/ds1214-lab/p01-paired/engine/src/llama-context.cpp",
+      "86b5d3bc2468276d673f544443189295dc831df3df5daa51dc4b129efe3da43e  /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/libllama-common.so",
+      "037c6873c9b82bb07f4a989995cd0be1825770884821678eda65fb5b173ee2ac  /data/ds1214/benchmarks/wsl-baseline/run_spec_real.py",
+      "e68317720292b9316a0d426b5b62797f49c2b9e89863adbc0394a73488a4cd30  /data/ds1214/benchmarks/wsl-baseline/run_retrieval.py",
+      "5f15397ee6aa4f44858746d0120dd01fbde77ee6cf8619e9f8e180cb16ab8f63  /data/ds1214/benchmarks/wsl-baseline/grade_function.py",
+      "06c36a7c15748e2959f354c3f821e299f8699c386e5871483f408a1645eef366  /data/ds1214/benchmarks/wsl-baseline/real_cases.py",
+      "a9f342fc8ea288d34c98b4b78b306e19e66c0f22f908a362017b061ffd220971  /data/ds1214/benchmarks/wsl-baseline/run-spec-eval-128k.sh",
+      "fb55f74f73e02ff7edbcdffb70d81ef002f6e3fd3679f97a60e58bb875767c0c  /home/user/ds1214-lab/p01-paired/engine/common/speculative-cost.h",
+      "d5d8d4c5c9b6892b4fd0db10b99794ebbdb0e9a4508944c8bb475d608e9aaf88  /home/user/ds1214-lab/p01-paired/engine/src/llama-graph.cpp",
+      "2d1b40b19033b28d840effc5a8531ba3aaa410a1c183cce40472ed1c3a25e3bc  /home/user/ds1214-lab/p01-paired/engine/src/llama-dsv41-pair.inc",
+      "ed96e1f8f1d339be91c9d683eb577bc1043861eccfa91379d9d5bd84726671e2  /home/user/ds1214-lab/p01-paired/engine/src/models/dsv41-tail-plan.h",
+      "61608ae6094e066ca3e6deeef3965f798cec8856754be2671015a2f9e9da2205  /home/user/ds1214-lab/p01-paired/engine/src/ssd/cpu-runtime.h",
+      "d13d611cf3859205731c44bf117b78daa8630b110f3dc0cd7352d750b2c63374  /home/user/ds1214-lab/p01-paired/engine/src/ssd/prefill-groups.h",
+      "19a6917d9ff649f85ce647a17930466d3c727323a1b2f6f0378fc3151c247b31  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-cpu/ssd/cpu-sink-vram.inc",
+      "a089da2b633e5b36cb6bfa7dc65ede52b206a09d6ef50b313a77c89c2dc50050  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-ssd/host/expert-cache.h",
+      "389d92c2bc4e235991ad8ddbcc4f7aeec6d8b2c7c233fe3b32afaf8a991ba8f3  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-ssd/place/runtime-policy.h",
+      "f6376f4d73c7c619bcb376e5fdc2c3b03914b3fbb97b7bab05f16f79591fd0ad  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-ssd/place/group-columns.h",
+      "6bcae02523e246ba7424f6402a5560f9ab15f1d80db3a312a698465868346568  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-cuda/ssd/group-compute-adapter.cu",
+      "07b19ac4217b3e3e3813774cfe5cb6360faea15cd0468ec8cb88db4281eb1f37  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-cuda/ssd/vram-tier.cpp",
+      "29d59e26d757b01d3a7106bcb1ed641d3d34eedf0249ae5df8b83a99f88ac93f  /home/user/ds1214-lab/p01-paired/engine/ggml/src/ggml-cuda/ssd/vram-compute-api.h",
+      "48f55974baf10ccb7c5ea9ce52ce205fc3f4f3fb6ec2719fc11faded28921201  /data/ds1214/benchmarks/wsl-baseline/run-controls.sh",
+      "b7e67cc0d532d7de337eeccc80dca908a660f73d4611684ac8e58e036b998cef  /data/ds1214/benchmarks/wsl-baseline/run-long-1214.sh",
+      "dd01ce6bd210072859434a1038bb98cc3bea85b6ff72672505cdf51358d536eb  /data/ds1214/benchmarks/wsl-baseline/run-window-ab.sh",
+      "37fe5961225c3df6ad69a514a83f33ab0a74f07a6766bc6d0216bc27e459ac01  /data/ds1214/benchmarks/wsl-baseline/run-pair-ab.sh",
+      "cc9e3c86d3d3ab19e6088be597d8c6d7984061b6c463f30001c50853d40b6316  /data/ds1214/benchmarks/wsl-baseline/hash-extension.sh"
+    ],
+    "p02_first": 20,
+    "layer_calls": 61,
+    "arm": "fixed",
+    "score": {
+      "task": "code-fix",
+      "correct": true,
+      "format_ok": true,
+      "tests_passed": 7,
+      "tests_total": 7,
+      "error": "",
+      "evaluated": true,
+      "text": "```python\ndef longest_run(nums):\n    if not nums:\n        return 0\n    best = cur = 1\n    for i in range(1, len(nums)):\n        if nums[i] == nums[i-1]:\n            cur += 1\n        else:\n            best = max(best, cur)\n            cur = 1\n    return max(best, cur)\n```"
+    },
+    "stop": "eos",
+    "requested_output": 144,
+    "restored_rows": 0,
+    "fallback_count": 0,
+    "delta_ms": 0.11199999999999999,
+    "draft_sources_time_ms": {},
+    "empty_draft_ms": 0
+  }
+]

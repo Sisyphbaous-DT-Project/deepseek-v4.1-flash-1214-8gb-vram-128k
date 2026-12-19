@@ -1,0 +1,8 @@
+numpy~=1.26.4
+# Keep the SentencePiece generated bindings and their Protobuf runtime compatible.
+sentencepiece==0.2.0
+
+transformers==5.5.1
+
+gguf>=0.1.0
+protobuf>=4.21.0,<5.0.0

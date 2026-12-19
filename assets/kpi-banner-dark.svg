@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="382" viewBox="0 0 1200 382" role="img" aria-labelledby="title desc">
+<title id="title">DS1214 | 64K same-request replay</title>
+<desc id="desc">Prefill 17.03 to 466.66 tokens per second. First token in 140.46 seconds. 33 identical output tokens. Four out of four lookup values correct.</desc>
+<rect x="1" y="1" width="1198" height="380" rx="22" fill="#0c1229" stroke="#2f3c69" stroke-width="2"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<rect x="40" y="42" width="6" height="11" rx="2" fill="#4D6BFE"/>
+<rect x="50" y="34" width="6" height="19" rx="2" fill="#4D6BFE"/>
+<rect x="60" y="27" width="6" height="26" rx="2" fill="#4D6BFE"/>
+<text x="84" y="50" fill="#f5f7ff" font-size="24" font-weight="700" text-anchor="start" letter-spacing="0">DS1214</text>
+<text x="213" y="49" fill="#b9c4e6" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.2">64K  /  SAME REQUEST</text>
+<text x="1160" y="49" fill="#b9c4e6" font-size="17" font-weight="700" text-anchor="end" letter-spacing="0.6">RTX 4070 LAPTOP    /    8 GiB VRAM    /    32 GiB RAM</text>
+<rect x="40" y="73" width="1120" height="1" rx="0" fill="#2f3c69"/>
+<text x="40" y="116" fill="#b9c4e6" font-size="17" font-weight="700" text-anchor="start" letter-spacing="1.5">PREFILL</text>
+<text x="40" y="202" fill="#8da6ff" font-size="80" font-weight="700" text-anchor="start" letter-spacing="0">27.41×</text>
+<text x="43" y="241" fill="#b9c4e6" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">+2,641%   vs   upstream</text>
+<text x="445" y="114" fill="#b9c4e6" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.4">PREFILL THROUGHPUT</text>
+<text x="1160" y="114" fill="#b9c4e6" font-size="17" font-weight="400" text-anchor="end" letter-spacing="0">tokens / s</text>
+<text x="445" y="167" fill="#f5f7ff" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">Upstream</text>
+<rect x="590" y="150" width="437" height="16" rx="5" fill="#222f59"/>
+<rect x="590" y="150" width="15.94" height="16" rx="5" fill="#b2bedb"/>
+<text x="1160" y="167" fill="#b2bedb" font-size="25" font-weight="700" text-anchor="end" letter-spacing="0">17.03</text>
+<text x="445" y="227" fill="#f5f7ff" font-size="21" font-weight="700" text-anchor="start" letter-spacing="0">v28</text>
+<rect x="590" y="210" width="437" height="16" rx="5" fill="#222f59"/>
+<rect x="590" y="210" width="437.0" height="16" rx="5" fill="#4D6BFE"/>
+<text x="1160" y="227" fill="#8da6ff" font-size="25" font-weight="700" text-anchor="end" letter-spacing="0">466.66</text>
+<rect x="40" y="269" width="1120" height="1" rx="0" fill="#2f3c69"/>
+<text x="40" y="311" fill="#b9c4e6" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.1">FIRST TOKEN</text>
+<text x="40" y="351" fill="#f5f7ff" font-size="34" font-weight="700" text-anchor="start" letter-spacing="0">140.46 s</text>
+<rect x="304" y="292" width="1" height="64" rx="0" fill="#2f3c69"/>
+<text x="327" y="311" fill="#b9c4e6" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.1">DECODE</text>
+<text x="327" y="351" fill="#c1aeff" font-size="34" font-weight="700" text-anchor="start" letter-spacing="0">4.38×</text>
+<rect x="591" y="292" width="1" height="64" rx="0" fill="#2f3c69"/>
+<text x="614" y="311" fill="#b9c4e6" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.1">READ BYTES</text>
+<text x="614" y="351" fill="#8da6ff" font-size="34" font-weight="700" text-anchor="start" letter-spacing="0">−97.07%</text>
+<rect x="878" y="292" width="1" height="64" rx="0" fill="#2f3c69"/>
+<text x="901" y="311" fill="#b9c4e6" font-size="16" font-weight="700" text-anchor="start" letter-spacing="1.1">OUTPUT IDs</text>
+<text x="901" y="351" fill="#f5f7ff" font-size="34" font-weight="700" text-anchor="start" letter-spacing="0">33 / 33</text>
+</g></svg>

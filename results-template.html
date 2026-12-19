@@ -1,0 +1,229 @@
+<!doctype html>
+<!-- DS1214 BENCH -->
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'">
+<title>DS1214 · 实验对照</title>
+<style>
+:root{color-scheme:light dark;--paper:#f5f7ff;--panel:#fff;--ink:#131f45;--sub:#46527b;--hair:#d9def4;--faint:#e8edff;--blue:#334dd4;--main:#4D6BFE;--extra:#9971e8;--miss:#a23420;--focus:#eef1ff}
+@media(prefers-color-scheme:dark){:root{--paper:#0c1229;--panel:#131e3b;--ink:#f1f4ff;--sub:#bac8ef;--hair:#344369;--faint:#253258;--blue:#a2b6ff;--main:#809bff;--extra:#c3a5ff;--miss:#ff9c85;--focus:#1e2c57}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.6 system-ui,"Microsoft YaHei",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1210px;margin:auto;padding:40px 30px 56px}
+h1{font-size:clamp(23px,3vw,33px);letter-spacing:.02em;margin:.25em 0 0}
+p{margin:.3em 0;color:var(--sub)}
+small,.muted,footer{font-size:13px;color:var(--sub)}
+.brand{display:flex;gap:10px;align-items:center;font-weight:650;letter-spacing:.1em;font-size:13px;color:var(--blue)}
+.mark{display:flex;gap:3px;align-items:flex-end;height:18px}
+.mark i{width:5px;height:18px;background:currentColor}
+.mark i:first-child{height:8px}.mark i:nth-child(2){height:13px}
+header,.filters,.barline{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+header{margin-bottom:22px}
+a{color:var(--blue);text-decoration-thickness:1px;text-underline-offset:4px}
+fieldset{min-width:0;margin:0;padding:0;border:none}
+.filters{display:grid;grid-template-columns:1.2fr 1.4fr 1fr 1fr;gap:15px}
+label{font-size:13px;color:var(--sub);display:grid;gap:6px;min-width:0}
+select{width:100%;font:inherit;font-size:15px;line-height:1.4;color:var(--ink);background:var(--panel);padding:10px 12px;min-height:44px;border-radius:6px;border:1px solid var(--hair)}
+select,button,summary{cursor:pointer}
+.barline{margin:23px 0 10px;font-size:14px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;font-size:13px}
+.legend span{display:flex;align-items:center;gap:6px}
+.legend i{width:12px;height:9px}
+.base{background:var(--main)}.extra{background:var(--extra)}
+#results{background:var(--panel);border:1px solid var(--hair);border-radius:10px}
+.grid{display:grid;gap:16px;grid-template-columns:minmax(222px,1.35fr) minmax(85px,.65fr) minmax(103px,1fr) minmax(135px,1.3fr) minmax(68px,.6fr) minmax(60px,.5fr);align-items:center}
+.head{font-size:13px;color:var(--sub);padding:12px 20px}
+.item{border-top:1px solid var(--hair)}
+.item[open]{background:var(--focus)}
+summary{padding:16px 20px;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:hover{background:var(--focus)}
+summary strong{font-size:15px;font-weight:600}
+.tag{display:grid;grid-template-columns:12px 1fr;gap:8px}
+.tag b{font-weight:600;line-height:23px;color:var(--blue)}
+.tag b:before{content:"＋"}.item[open] .tag b:before{content:"−"}
+.tag small{display:block;overflow-wrap:anywhere}
+.unit{display:none;font-size:12px;color:var(--sub)}
+.val{min-width:0}
+.num{font-weight:600}
+meter,.track{display:flex;background:var(--faint);width:100%;height:7px;margin-top:6px;border-radius:2px;overflow:hidden}
+.track span{display:block;height:100%}
+.rate{background:var(--blue)}
+.pass{color:var(--main)}.miss{color:var(--miss)}
+.info{padding:0 20px 18px 40px}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(148px,1fr));gap:13px;margin:0;padding:15px 0;border-top:1px dashed var(--hair)}
+dt{color:var(--sub);font-size:13px}
+dd{margin:0;overflow-wrap:anywhere}
+.source{display:flex;flex-wrap:wrap;gap:6px 15px;align-items:center;font:13px/1.7 ui-monospace,monospace;overflow-wrap:anywhere}
+.answer{margin-top:14px;border-top:1px dashed var(--hair)}
+.answer summary{list-style:revert;padding:12px 0 0;color:var(--blue);font-size:14px}
+.answer summary:hover{background:none}
+.answer pre{margin:10px 0;background:var(--panel);padding:13px 16px;white-space:pre-wrap;overflow-wrap:anywhere;border-radius:6px;font:14px/1.65 ui-monospace,Consolas,"Microsoft YaHei",monospace}
+footer{margin:22px 0}
+footer summary{padding:0;font-size:15px;color:var(--blue);list-style:revert}
+footer summary:hover{background:none}
+footer p{max-width:90ch;margin:.6em 0}
+@media(max-width:900px){
+ main{padding:24px 18px}.filters{grid-template-columns:1fr 1fr}.head{display:none}
+ .item:first-child{border:0}.grid:not(.head){grid-template-columns:1fr 1fr 1fr;gap:14px 22px}
+ .tag{grid-column:span 2}.score{grid-column:3;grid-row:1;justify-self:end}.unit{display:block}
+ .val:first-of-type{align-self:start}.ttft{grid-column:span 2;display:flex;gap:10px;align-items:baseline}
+ .info{padding:0 18px 18px}.barline{align-items:flex-start}
+}
+@media(max-width:530px){
+ main{padding:19px 12px}.grid:not(.head){grid-template-columns:1fr 1fr;gap:11px 16px}
+ .tag{grid-column:1}.score{grid-column:2}.ttft{grid-column:auto;display:block}
+ summary{padding:15px 12px}.tag{display:block}.tag b{margin-right:6px}.tag>span{display:inline}
+ .filters{gap:9px}select{font-size:14px;padding:7px 4px}
+ .info{padding:0 12px 14px}dl{grid-template-columns:1fr 1fr}.source{display:grid;gap:4px}
+}
+@media(max-width:365px){.filters{grid-template-columns:1fr}.legend{gap:10px}dl{font-size:13px}.tag strong{font-size:14px}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<div><div class="brand"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span> DS1214 &nbsp; / &nbsp; 4070 LAPTOP</div>
+<h1>五片模型推理实验对照</h1>
+<p>DeepSeek-V4.1-Flash-1214 · UD-IQ1_S · 8 GiB 显存 · 32 GiB 内存</p></div>
+<a href="evidence/files.sha256">证据校验清单</a>
+</header>
+<fieldset class="filters" aria-label="切换对照范围">
+<label>实验<select id="group"></select></label>
+<label>任务<select id="task"></select></label>
+<label>输入长度<select id="size"></select></label>
+<label>排列方式<select id="order">
+<option value="index">实验顺序</option><option value="tg">生成从快到慢</option><option value="pp">预填从快到慢</option>
+<option value="io">读量从少到多</option><option value="ttft">首字从快到慢</option>
+<option value="req">请求从快到慢</option></select></label>
+</fieldset>
+<div class="barline"><span id="status" aria-live="polite"></span>
+<div class="legend"><span><i class="rate"></i>生成速度</span><span><i class="base"></i>按需读取</span><span><i class="extra"></i>预读</span></div></div>
+<section id="results" aria-label="逐次运行结果">
+<div class="grid head" aria-hidden="true"><span>配置与运行</span><span>预填 tok/s</span><span>生成 tok/s</span><span>解码读量 GB/tok</span><span>首字 s</span><span>判分</span></div>
+<div id="rows"></div>
+</section>
+<noscript>本页需要 JavaScript 展开本地记录。</noscript>
+<footer>
+<details open><summary>指标与判分</summary>
+<p>每行是一次独立启动。展开可看首字前后的耗时、完整读量、资源峰值和证据。比较速度时，请先核对输入、输出长度、模型执行方式与正确性。同一筛选范围内，每一列的条形都从零开始，最长一条对应当列最大值。</p>
+<p>预填与生成使用引擎计时。首字从客户端发起请求算起，冷启动从启动服务算到健康检查成功，全程从服务启动算到客户端结束。等待是专家层记录的读盘等待之和，按实际生成数平摊。</p>
+<p>请求吞吐和全程吞吐均以实际输出 token 数为分子，分别除以请求时间和包含启动的全程时间。原始回答按生成文本展示，保留换行与代码标记。</p>
+<p>读量只统计解码阶段的专家读取，叠加按需与预读字节，1 GB = 10⁹ 字节。它不含预填，也不表示操作系统总读量。主存为服务进程高水位，显存为整卡采样峰值。</p>
+<p>数字是逐项命中数。编程题按测试判分，交接消息按内容和格式判分。页面选取至 128K 的实测数据，判分来自同目录证据文件。每次运行独立列出，未按最快一次汇总。</p>
+</details>
+</footer>
+</main>
+<script>
+"use strict";
+const all=/*RESULTS*/;
+const $=id=>document.getElementById(id);
+const group=$("group"), task=$("task"), size=$("size"), order=$("order");
+const unique=values=>Array.from(new Set(values));
+function options(el, values, fn, keep=false) {
+    const prev=el.value;
+    el.replaceChildren(...values.map(v=>new Option(fn(v),v)));
+    if(keep && values.includes(prev)) el.value=prev;
+}
+const fmt=(x, n=2)=>x.toFixed(n);
+const count=n=>n%1024===0 ? (n/1024)+"K" : Number(n).toLocaleString("zh-CN");
+function node(tag, text, cls) {
+    const el=document.createElement(tag);
+    if(text!==null) el.textContent=text;
+    if(cls) el.className=cls;
+    return el;
+}
+function track(pieces) {
+    const axis=node("span",null,"track");
+    axis.setAttribute("aria-hidden","true");
+    for(const [value,type] of pieces) {
+        const piece=node("span",null,type);
+        piece.style.width=100*value+"%";
+        axis.append(piece);
+    }
+    return axis;
+}
+function metric(label,value,pieces,cls="") {
+    const el=node("span",null,"val "+cls);
+    el.append(node("span",label,"unit"),node("span",value,"num"));
+    if(pieces) el.append(track(pieces));
+    return el;
+}
+function item(r, tgMax, ioMax) {
+    const d=node("details",null,"item"), summary=node("summary",null,"grid");
+    const title=node("span",null,"tag"), names=node("span",null);
+    names.append(node("strong",r.label),node("small",r.task+" · "+count(r.size)+" → "+r.count+" · "+r.id));
+    const toggle=node("b",null);
+    toggle.setAttribute("aria-hidden","true");
+    title.append(toggle,names);
+    summary.append(title,metric("预填 tok/s",fmt(r.pp,1)),metric("生成 tok/s",fmt(r.tg,3),[[r.tg/tgMax,"rate"]]),
+        metric("解码读量 GB/tok",fmt(r.io,4),[[r.demand/ioMax,"base"],[r.extra/ioMax,"extra"]]),
+        metric("首字 s",fmt(r.ttft),null,"ttft"),metric("判分",r.score,null,"score "+(r.ok?"pass":"miss")));
+    const box=node("div",null,"info"), desc=node("dl",null);
+    for(const [key,value] of [
+        ["冷启动",fmt(r.boot)+" s"],["请求",fmt(r.req)+" s"],["全程",fmt(r.full)+" s"],
+        ["含首字的请求吞吐",fmt(r.count/r.req,3)+" tok/s"],["含启动的全程吞吐",fmt(r.count/r.full,3)+" tok/s"],
+        ["读盘等待",fmt(r.wait,1)+" ms/tok"],["按需",fmt(r.demand,4)+" GB/tok"],
+        ["预读",fmt(r.extra,4)+" GB/tok"],["整份答案读取",fmt(r.io*r.count)+" GB"],
+        ["主存峰值",fmt(r.ram)+" GiB"],["显存峰值",r.vram+" MiB"],
+        ["输入摘要",r.input],["输出摘要",r.output]
+    ]) {
+        const pair=node("div",null);
+        pair.append(node("dt",key),node("dd",value));
+        desc.append(pair);
+    }
+    const link=node("a",r.file);
+    link.href="evidence/"+encodeURIComponent(r.file);
+    link.target="_blank"; link.rel="noopener";
+    const src=node("div",null,"source");
+    src.append(link,node("span","第 "+(r.index+1)+" 条记录"));
+    box.append(desc,src);
+    if(r.answer){
+        const ans=node("details",null,"answer");
+        ans.append(node("summary","查看原始回答"),node("pre",r.answer));
+        if(r.expected!=null) {
+            const expected=Array.isArray(r.expected)?r.expected.join(" | "):String(r.expected);
+            ans.append(node("small","参考值　"+expected));
+        }
+        if(r.sample) {
+            const check=node("a","连续匹配与原始 ID");
+            check.href="evidence/"+encodeURIComponent(r.sample);
+            check.target="_blank"; check.rel="noopener";
+            ans.append(check);
+        }
+        box.append(ans);
+    }
+    d.append(summary,box);
+    return d;
+}
+function redraw(){
+    let scope=all.filter(r=>r.group===group.value && r.task===task.value);
+    if(size.value!=="all") scope=scope.filter(r=>String(r.size)===size.value);
+    const field=order.value;
+    if(field!=="index") scope.sort((a,b)=>(a[field]-b[field])*(["tg","pp"].includes(field)?-1:1));
+    const passed=scope.filter(r=>r.ok).length;
+    $("status").textContent=scope.length+" 次运行 · "+passed+" 次全部通过 · 展开查看证据";
+    const tgMax=Math.max(...scope.map(r=>r.tg));
+    const ioMax=Math.max(...scope.map(r=>r.io))||1;
+    $("rows").replaceChildren(...scope.map(r=>item(r,tgMax,ioMax)));
+}
+function changeTask(){
+    const ns=unique(all.filter(r=>r.group===group.value && r.task===task.value).map(r=>r.size)).sort((a,b)=>a-b);
+    if(ns.length>1) ns.unshift("all");
+    options(size,ns,n=>n==="all"?"全部长度":count(n)+" tokens");
+    redraw();
+}
+function changeGroup(){
+    options(task,unique(all.filter(r=>r.group===group.value).map(r=>r.task)),x=>x,true);
+    changeTask();
+}
+group.onchange=changeGroup;
+task.onchange=changeTask;
+size.onchange=order.onchange=redraw;
+options(group,unique(all.map(r=>r.group)),x=>x);
+changeGroup();
+</script>
+</body>
+</html>

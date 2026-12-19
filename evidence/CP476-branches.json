@@ -1,0 +1,629 @@
+[
+  {
+    "name": "p04-multiturn-20261218T232308Z-iwpznT",
+    "document_sha256": "2e6a178ffb8d7c96dcfda2c6643ac23cbfbdc2e5795ba8e1ec0cb3865594a3a0",
+    "expected": {
+      "36": "8117",
+      "145": "3367",
+      "290": "1212",
+      "434": "9252"
+    },
+    "context": 8192,
+    "prefix": 8158,
+    "slot_bytes": 47281763,
+    "saved_hash": "bcc5515d167ca12b7f8a2449ae267cc27680ca3d6b736e601c0cd3e8f8d524e3",
+    "actions": [
+      {
+        "name": "save",
+        "case": "prefix",
+        "seconds": 0.1690183890004846,
+        "result": {
+          "id_slot": 0,
+          "filename": "prefix.bin",
+          "n_saved": 8158,
+          "n_written": 47281763,
+          "timings": {
+            "save_ms": 167.828
+          }
+        }
+      },
+      {
+        "name": "erase",
+        "case": "joint",
+        "seconds": 0.005511299999852781,
+        "result": {
+          "id_slot": 0,
+          "n_erased": 8203
+        }
+      },
+      {
+        "name": "restore",
+        "case": "joint",
+        "seconds": 0.16391619500063825,
+        "result": {
+          "id_slot": 0,
+          "filename": "prefix.bin",
+          "n_restored": 8158,
+          "n_read": 47281763,
+          "timings": {
+            "restore_ms": 162.513
+          }
+        }
+      },
+      {
+        "name": "erase",
+        "case": "number-36",
+        "seconds": 0.004291027000363101,
+        "result": {
+          "id_slot": 0,
+          "n_erased": 8203
+        }
+      },
+      {
+        "name": "restore",
+        "case": "number-36",
+        "seconds": 0.16114186000049813,
+        "result": {
+          "id_slot": 0,
+          "filename": "prefix.bin",
+          "n_restored": 8158,
+          "n_read": 47281763,
+          "timings": {
+            "restore_ms": 159.642
+          }
+        }
+      },
+      {
+        "name": "erase",
+        "case": "number-145",
+        "seconds": 0.0038130929988255957,
+        "result": {
+          "id_slot": 0,
+          "n_erased": 8177
+        }
+      },
+      {
+        "name": "restore",
+        "case": "number-145",
+        "seconds": 0.16105269100080477,
+        "result": {
+          "id_slot": 0,
+          "filename": "prefix.bin",
+          "n_restored": 8158,
+          "n_read": 47281763,
+          "timings": {
+            "restore_ms": 159.642
+          }
+        }
+      },
+      {
+        "name": "erase",
+        "case": "number-290",
+        "seconds": 0.004249006999089033,
+        "result": {
+          "id_slot": 0,
+          "n_erased": 8177
+        }
+      },
+      {
+        "name": "restore",
+        "case": "number-290",
+        "seconds": 0.17897756599995773,
+        "result": {
+          "id_slot": 0,
+          "filename": "prefix.bin",
+          "n_restored": 8158,
+          "n_read": 47281763,
+          "timings": {
+            "restore_ms": 177.704
+          }
+        }
+      },
+      {
+        "name": "erase",
+        "case": "number-434",
+        "seconds": 0.004754013998535811,
+        "result": {
+          "id_slot": 0,
+          "n_erased": 8177
+        }
+      },
+      {
+        "name": "restore",
+        "case": "number-434",
+        "seconds": 0.16455483000027016,
+        "result": {
+          "id_slot": 0,
+          "filename": "prefix.bin",
+          "n_restored": 8158,
+          "n_read": 47281763,
+          "timings": {
+            "restore_ms": 163.313
+          }
+        }
+      },
+      {
+        "name": "erase",
+        "case": "quote-36",
+        "seconds": 0.006500966001112829,
+        "result": {
+          "id_slot": 0,
+          "n_erased": 8177
+        }
+      },
+      {
+        "name": "restore",
+        "case": "quote-36",
+        "seconds": 0.24754096899960132,
+        "result": {
+          "id_slot": 0,
+          "filename": "prefix.bin",
+          "n_restored": 8158,
+          "n_read": 47281763,
+          "timings": {
+            "restore_ms": 245.254
+          }
+        }
+      },
+      {
+        "name": "erase",
+        "case": "quote-145",
+        "seconds": 0.004739055000754888,
+        "result": {
+          "id_slot": 0,
+          "n_erased": 8204
+        }
+      },
+      {
+        "name": "restore",
+        "case": "quote-145",
+        "seconds": 0.1667653690001316,
+        "result": {
+          "id_slot": 0,
+          "filename": "prefix.bin",
+          "n_restored": 8158,
+          "n_read": 47281763,
+          "timings": {
+            "restore_ms": 165.355
+          }
+        }
+      },
+      {
+        "name": "erase",
+        "case": "quote-290",
+        "seconds": 0.0044680150003841845,
+        "result": {
+          "id_slot": 0,
+          "n_erased": 8204
+        }
+      },
+      {
+        "name": "restore",
+        "case": "quote-290",
+        "seconds": 0.15112179399875458,
+        "result": {
+          "id_slot": 0,
+          "filename": "prefix.bin",
+          "n_restored": 8158,
+          "n_read": 47281763,
+          "timings": {
+            "restore_ms": 149.888
+          }
+        }
+      },
+      {
+        "name": "erase",
+        "case": "quote-434",
+        "seconds": 0.004775223000251572,
+        "result": {
+          "id_slot": 0,
+          "n_erased": 8205
+        }
+      },
+      {
+        "name": "restore",
+        "case": "quote-434",
+        "seconds": 0.16515397200055304,
+        "result": {
+          "id_slot": 0,
+          "filename": "prefix.bin",
+          "n_restored": 8158,
+          "n_read": 47281763,
+          "timings": {
+            "restore_ms": 163.891
+          }
+        }
+      }
+    ],
+    "samples": {
+      "prefix": {
+        "first": 27.577002652000374,
+        "wall": 27.79539239299993,
+        "text": "记录",
+        "stop": "limit",
+        "prompt": 8158,
+        "reused": 0,
+        "predicted": 1,
+        "ids": [
+          8916
+        ],
+        "pp": 295.8657243982852,
+        "tg": 1000000.0,
+        "input_digest": "98b2adb0c30a844a9a12d6f7556144059bfcc43c5549bf8f554e8f519ff2ec2f"
+      },
+      "memory": {
+        "first": 5.422993721000239,
+        "wall": 9.872088901000097,
+        "text": "8117|3367|1212|9252",
+        "stop": "eos",
+        "prompt": 34,
+        "reused": 8158,
+        "predicted": 12,
+        "ids": [
+          28007,
+          25,
+          94,
+          18930,
+          25,
+          94,
+          8245,
+          20,
+          94,
+          29861,
+          20,
+          1
+        ],
+        "pp": 6.273736404905472,
+        "tg": 2.6987293707440196,
+        "input_digest": "6c2e36ee037f5cd05e251b4b0d7c3d5ef4296c4b8d28bddb13ec4f47d0a0a1d7",
+        "shape": true,
+        "hits": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "strict": true
+      },
+      "joint": {
+        "first": 3.8161726409998664,
+        "wall": 7.0643651809987205,
+        "text": "8117|3367|1212|9252",
+        "stop": "eos",
+        "prompt": 34,
+        "reused": 8158,
+        "predicted": 12,
+        "ids": [
+          28007,
+          25,
+          94,
+          18930,
+          25,
+          94,
+          8245,
+          20,
+          94,
+          29861,
+          20,
+          1
+        ],
+        "pp": 8.917153350908867,
+        "tg": 3.697150390526915,
+        "input_digest": "6c2e36ee037f5cd05e251b4b0d7c3d5ef4296c4b8d28bddb13ec4f47d0a0a1d7",
+        "shape": true,
+        "hits": [
+          true,
+          true,
+          true,
+          true
+        ],
+        "strict": true
+      },
+      "number-36": {
+        "first": 2.732016735000798,
+        "wall": 3.3885937800005195,
+        "text": "8117",
+        "stop": "eos",
+        "prompt": 17,
+        "reused": 8158,
+        "predicted": 3,
+        "ids": [
+          28007,
+          25,
+          1
+        ],
+        "pp": 6.230191655354592,
+        "tg": 4.616599136080415,
+        "input_digest": "3daaf4022bc5eedb65017e30aea83e48d7904df90c5c470cadf592372cef0d51",
+        "strict": true,
+        "value_correct": true
+      },
+      "number-145": {
+        "first": 2.364823850000903,
+        "wall": 3.009603649001292,
+        "text": "3367",
+        "stop": "eos",
+        "prompt": 17,
+        "reused": 8158,
+        "predicted": 3,
+        "ids": [
+          18930,
+          25,
+          1
+        ],
+        "pp": 7.19897283361734,
+        "tg": 4.668984558111738,
+        "input_digest": "fba584018b0cb6bdaa63f99891ae449460a4e240fdf749632f8958197a1a3548",
+        "strict": true,
+        "value_correct": true
+      },
+      "number-290": {
+        "first": 2.2900699800011353,
+        "wall": 2.9682043030006753,
+        "text": "1212",
+        "stop": "eos",
+        "prompt": 17,
+        "reused": 8158,
+        "predicted": 3,
+        "ids": [
+          8245,
+          20,
+          1
+        ],
+        "pp": 7.435480802244641,
+        "tg": 4.439689044179346,
+        "input_digest": "7fd3c1c93566bae7df4649aa86ba5a0902a80efe70e24e202c0eea97a7fc38b2",
+        "strict": true,
+        "value_correct": true
+      },
+      "number-434": {
+        "first": 2.302461780000158,
+        "wall": 3.008983821999209,
+        "text": "9252",
+        "stop": "eos",
+        "prompt": 17,
+        "reused": 8158,
+        "predicted": 3,
+        "ids": [
+          29861,
+          20,
+          1
+        ],
+        "pp": 7.394136623637141,
+        "tg": 4.265416994274388,
+        "input_digest": "984aaa3bac04ea2ec73099db055f4869c2e72908e2bb1f15df5bc79e63ce1afe",
+        "strict": true,
+        "value_correct": true
+      },
+      "quote-36": {
+        "first": 3.5272552720016392,
+        "wall": 10.139312030001747,
+        "text": "记录0036，继电器批次844，货位C22，盘点数8117。",
+        "stop": "eos",
+        "prompt": 28,
+        "reused": 8158,
+        "predicted": 19,
+        "ids": [
+          8916,
+          12499,
+          24,
+          303,
+          75908,
+          73466,
+          29178,
+          303,
+          4340,
+          1190,
+          37,
+          1302,
+          303,
+          76537,
+          996,
+          28007,
+          25,
+          320,
+          1
+        ],
+        "pp": 7.946362056121181,
+        "tg": 2.8746192453337747,
+        "input_digest": "9abf7ed943ef03eb6923acea3004ce91a84af8e5be2cf713fc9415ac27549fc0",
+        "strict": true,
+        "value_correct": true
+      },
+      "quote-145": {
+        "first": 3.9123544819995004,
+        "wall": 10.224451696998585,
+        "text": "记录0145，滑块批次876，货位D56，盘点数3367。",
+        "stop": "eos",
+        "prompt": 28,
+        "reused": 8158,
+        "predicted": 19,
+        "ids": [
+          8916,
+          20501,
+          23,
+          303,
+          104506,
+          73466,
+          30692,
+          303,
+          4340,
+          1190,
+          38,
+          3661,
+          303,
+          76537,
+          996,
+          18930,
+          25,
+          320,
+          1
+        ],
+        "pp": 7.162918797315235,
+        "tg": 3.0113330727737773,
+        "input_digest": "2273c3261f9bbbb594b59c14dcf5682d23d726bf33ba50d24f38f7496530f689",
+        "strict": true,
+        "value_correct": true
+      },
+      "quote-290": {
+        "first": 4.0854709489995,
+        "wall": 10.97827445800067,
+        "text": "记录0290，滚轮批次165，货位B93，盘点数1212。",
+        "stop": "eos",
+        "prompt": 28,
+        "reused": 8158,
+        "predicted": 20,
+        "ids": [
+          8916,
+          30079,
+          18,
+          303,
+          13255,
+          5683,
+          73466,
+          10488,
+          303,
+          4340,
+          1190,
+          36,
+          6420,
+          303,
+          76537,
+          996,
+          8245,
+          20,
+          320,
+          1
+        ],
+        "pp": 6.859285193889945,
+        "tg": 2.9027437169023718,
+        "input_digest": "6beab9dd3aa7c1278dcb00ec01a301214a3fe39aae5fda4a06cad32b4f5caca6",
+        "strict": true,
+        "value_correct": true
+      },
+      "quote-434": {
+        "first": 4.101446476001001,
+        "wall": 10.643918640000265,
+        "text": "记录0434，长螺栓批次181，货位D39，盘点数9252。",
+        "stop": "eos",
+        "prompt": 28,
+        "reused": 8158,
+        "predicted": 20,
+        "ids": [
+          8916,
+          28776,
+          22,
+          303,
+          1122,
+          59141,
+          73466,
+          8939,
+          303,
+          4340,
+          1190,
+          38,
+          2116,
+          303,
+          76537,
+          996,
+          29861,
+          20,
+          320,
+          1
+        ],
+        "pp": 6.832552917512296,
+        "tg": 3.0580188747040986,
+        "input_digest": "ee27dc05dffb6e5f4d5d916773b42859c50ea92a7c0cd57f6fd2414e7ee3f98c",
+        "strict": true,
+        "value_correct": true
+      }
+    },
+    "identically_restored": true,
+    "resources": {
+      "run": "p04-multiturn-20261218T232308Z-iwpznT",
+      "task": null,
+      "content_correct": null,
+      "total": null,
+      "stop_type": null,
+      "text_preview": "",
+      "prompt_n": null,
+      "predicted_n": null,
+      "prompt_ms": null,
+      "predicted_ms": null,
+      "prompt_per_second": null,
+      "predicted_per_second": null,
+      "draft_n": null,
+      "draft_n_accepted": null,
+      "wall_s": null,
+      "first_token_s": null,
+      "spec_stats": [],
+      "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_CANDIDATE_EARLY=1 INFERSSD_DSV41_RAW_POS=1 INFERSSD_ENGRAM_DETACH=1 INFERSSD_EXPERT_UBATCH=0 INFERSSD_FA_WHOLE_TILES=1 INFERSSD_GATHER_MIN_HISTORY=8192 INFERSSD_LAZY_QUANT=1 INFERSSD_PAIRED_PREFILL=shared INFERSSD_PAIR_PACK=1 INFERSSD_PAIR_PARTIAL=1 INFERSSD_PAIR_ROWS=1024 INFERSSD_PREFILL_AUDIT_ROWS=512 INFERSSD_PREFILL_ORDER=gpu_ready INFERSSD_SPARSE_ROWS=8 INFERSSD_TRACE_FA=1 LLAMA_SPEC_CONF_LOG=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 INFERSSD_VRAM_PRIME_MIB=2816 INFERSSD_VRAM_WARM_FIRST_USE=0 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_FA_CPU_DECODE=1 LLAMA_SPEC_DIFF_ROLLBACK=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=1 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T232308Z-iwpznT/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T232308Z-iwpznT/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 9216 -b 8192 -ub 8192 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --device CUDA0 --split-mode none -ngl 9 -fa on --slot-save-path /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T232308Z-iwpznT/slots --no-backend-sampling",
+      "spec_type": null,
+      "prefill_read_bytes": 84495630336,
+      "prefill_events": 520,
+      "decode_read_bytes": 19613982720,
+      "decode_events": 4160,
+      "decode_demand_bytes": 187553566720,
+      "decode_vram_hits": 9907,
+      "decode_cache_hits": 12405,
+      "other_place_events": 520,
+      "decode_tokens_seen": 21,
+      "prefetch_present": true,
+      "prefetch_topk": 8,
+      "prefetch_predicted": 24336,
+      "prefetch_skip_vram": 8530,
+      "prefetch_skip_cached": 10337,
+      "prefetch_no_slot": 0,
+      "prefetch_issued": 4286,
+      "prefetch_ready": 4090,
+      "prefetch_cancelled": 196,
+      "prefetch_failed": 0,
+      "prefetch_carried": 897,
+      "prefetch_activated": 413,
+      "prefetch_hits": 1802,
+      "prefetch_unused": 2168,
+      "prefetch_declined": 1183,
+      "prefetch_reader_bytes": 30934638592,
+      "prefetch_useful": 1564,
+      "prefetch_timely": 1151,
+      "prefetch_timely_share": 0.73593,
+      "prefetch_useful_per_issue": 0.36491,
+      "lookahead_reader_bytes": 71779524608,
+      "lookahead_used_bytes": 59331883008,
+      "lookahead_used": 8094,
+      "lookahead_landed": 9823,
+      "prefill_total_read_bytes": 156275154944,
+      "expert_total_read_bytes": 206823776256,
+      "prefetch_ready_rate": 0.9543,
+      "prefetch_hit_rate_issued": 0.4204,
+      "prefetch_no_slot_rate": 0.0,
+      "prefetch_reader_busy_s": 12.3,
+      "prefetch_spill_s": 0.412,
+      "prefetch_window_p50_ms": 5.98,
+      "decode_total_read_bytes": 50548621312,
+      "decode_total_gb_per_token": null,
+      "prefetch_amplification": 2.577,
+      "decode_wait_io_s": 4.01,
+      "decode_wait_io_ms_per_token": null,
+      "ram_cache_hits": 12405,
+      "ram_cache_misses": 2648,
+      "ram_cache_admitted_gb": 19.48,
+      "ram_cache_evictions": 12036,
+      "ram_cache_pressure_stops": 0,
+      "ram_cache_prefill_hits": 16127,
+      "ram_cache_prefill_hit_gb": 120.28,
+      "mem_available_min_gib": 10.58,
+      "vmhwm_max_gib": 19.36,
+      "proc_io_read_gb": 218.93,
+      "proc_io_minus_expert_gb": 12.104,
+      "proc_io_minus_telemetry_gb": 83.88,
+      "gpu_used_peak_mib": 5576
+    },
+    "startup": 9.086291074752808,
+    "total": 110.65053248405457,
+    "joint": 4,
+    "numbers": 4,
+    "quote": 4,
+    "quoted_values": 4
+  }
+]

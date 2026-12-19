@@ -1,0 +1,90 @@
+{
+  "build_log": "final-128-build-20261219T020205Z.log",
+  "log_sha256": "56d22f70c60bd9216fb65e5e45bffa6d4d2b82c20c04b403a5645730aa744078",
+  "source": {
+    "ds1214-source.tar.gz": "86900258ec223ea77625af984c3656e3324455530d64ebaa99217da2e028f7e9",
+    "ds1214.patch": "0e7f5edb044efd1615b1c402a3ee0f9b09489b4d84957d8b32cbeae39565397c",
+    "source.sha256": "2563a873fca9c80faf345eb9f1dbf467032c5a81697585fe5c34bbb7ce35ee4b",
+    "rebuild.json": "f2c0bb998f45c7ddcbd8eaaf02cdf7ef7a30c6fde887e1b080a2f096b6aeb57c"
+  },
+  "binaries": {
+    "build-linux-cuda/bin/inferssd-server": "960642871628f2257a0efd1970c2747b60eeee9f7fcf32cb11393eb966cdb135",
+    "build-linux-cuda/bin/libllama.so": "9ba23a3823068050082485980c167d74745f90bc6dbe6c4d57ebbe9ba75f8add",
+    "build-linux-cuda/bin/libllama-common.so": "b40d175bab3f54dffe67a826d85c4139f14a9a1e359f7e72808130266a325e1c",
+    "build-linux-cuda/bin/libggml-cpu.so": "cb621a8847393367eef525ad9cbc54580489b61dccdd53537ea1300ad9b686eb",
+    "build-linux-cuda/bin/libggml-cuda.so": "89a059b7a843e6a13c685db169aafb5de65f00c1b0613df44e172c56bbc9d25a"
+  },
+  "ctest": [
+    {
+      "passed": [
+        "ssd_runtime_policy",
+        "ssd_prefill_cost",
+        "ssd_host_arbiter",
+        "ssd_host_prefault",
+        "ssd_precompute_memory",
+        "ssd_cpu_api",
+        "test-ssd-cache-lease",
+        "ssd_cpu_sink",
+        "dsv41_q2_cpu_sink_decode",
+        "dsv41_mixed_iq_cpu_sink_decode",
+        "ssd_cpu_sink_schedule_invalid",
+        "ssd_cpu_sink_threadpool",
+        "ssd_cpu_sink_threadpool_poll",
+        "ssd_cpu_sink_swiglu",
+        "ssd_cpu_sink_swiglu_ordinary",
+        "ssd_cpu_sink_swiglu_q2",
+        "ssd_cpu_sink_swiglu_q2_ordinary",
+        "ssd_rows_boundary",
+        "ssd_cpu_prefill_graph",
+        "ssd_cpu_prefill",
+        "dsv41_delta",
+        "dsv41_delta_disabled",
+        "test-spec-adapt",
+        "speculative_suffix",
+        "test-dsv41-candidate",
+        "test-dsv41-tail-plan",
+        "test-dsv41-query-view"
+      ],
+      "skipped": [
+        "ssd_cpu_sink_rows",
+        "ssd_cpu_sink_rows_d1",
+        "ssd_cpu_sink_prefetch"
+      ]
+    },
+    {
+      "passed": [
+        "ssd_runtime_policy",
+        "ssd_cpu_prefill_graph",
+        "ssd_cpu_prefill"
+      ],
+      "skipped": []
+    },
+    {
+      "passed": [
+        "ssd_runtime_policy",
+        "ssd_rows_boundary"
+      ],
+      "skipped": [
+        "ssd_cpu_sink_rows",
+        "ssd_cpu_sink_rows_d1",
+        "ssd_cpu_sink_prefetch"
+      ]
+    }
+  ],
+  "memory_max": null,
+  "dp": {
+    "trials": 5760,
+    "different": 0,
+    "widths": [
+      3301,
+      310,
+      502,
+      557,
+      567,
+      523
+    ],
+    "header": "1004584fbacb87f2fd628457d47f18c330cccc0ff4c0f5d96729d1db077be3a1",
+    "inputs": "3a1543f85163cc71281de58bd92dc85e2c64ddff1b86ecf8872fcc7627841ffc",
+    "outputs": "c805c62d992f4617613cded3d399747ae027bd337a26fce1f46cd1450be8f18f"
+  }
+}

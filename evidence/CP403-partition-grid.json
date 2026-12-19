@@ -1,0 +1,146 @@
+{
+  "SeOqC5": [
+    {
+      "cap": 160,
+      "rows": 2048,
+      "calls": 104,
+      "native": 19285,
+      "merged": 7933,
+      "partition": 16382,
+      "split_layers": 35,
+      "exceeded": 43
+    },
+    {
+      "cap": 192,
+      "rows": 2048,
+      "calls": 75,
+      "native": 19285,
+      "merged": 7933,
+      "partition": 13042,
+      "split_layers": 25,
+      "exceeded": 10
+    },
+    {
+      "cap": 224,
+      "rows": 2048,
+      "calls": 53,
+      "native": 19285,
+      "merged": 7933,
+      "partition": 10009,
+      "split_layers": 9,
+      "exceeded": 0
+    },
+    {
+      "cap": 256,
+      "rows": 2048,
+      "calls": 42,
+      "native": 19285,
+      "merged": 7933,
+      "partition": 8331,
+      "split_layers": 2,
+      "exceeded": 0
+    },
+    {
+      "cap": 288,
+      "rows": 2048,
+      "calls": 41,
+      "native": 19285,
+      "merged": 7933,
+      "partition": 8132,
+      "split_layers": 1,
+      "exceeded": 0
+    },
+    {
+      "cap": 320,
+      "rows": 2048,
+      "calls": 40,
+      "native": 19285,
+      "merged": 7933,
+      "partition": 7933,
+      "split_layers": 0,
+      "exceeded": 0
+    },
+    {
+      "cap": 384,
+      "rows": 2048,
+      "calls": 40,
+      "native": 19285,
+      "merged": 7933,
+      "partition": 7933,
+      "split_layers": 0,
+      "exceeded": 0
+    }
+  ],
+  "6bxYSo": [
+    {
+      "cap": 160,
+      "rows": 4096,
+      "calls": 129,
+      "native": 28418,
+      "merged": 8032,
+      "partition": 20139,
+      "split_layers": 34,
+      "exceeded": 46
+    },
+    {
+      "cap": 192,
+      "rows": 4096,
+      "calls": 86,
+      "native": 28418,
+      "merged": 8032,
+      "partition": 14919,
+      "split_layers": 24,
+      "exceeded": 13
+    },
+    {
+      "cap": 224,
+      "rows": 4096,
+      "calls": 57,
+      "native": 28418,
+      "merged": 8032,
+      "partition": 10885,
+      "split_layers": 12,
+      "exceeded": 1
+    },
+    {
+      "cap": 256,
+      "rows": 4096,
+      "calls": 43,
+      "native": 28418,
+      "merged": 8032,
+      "partition": 8618,
+      "split_layers": 2,
+      "exceeded": 0
+    },
+    {
+      "cap": 288,
+      "rows": 4096,
+      "calls": 41,
+      "native": 28418,
+      "merged": 8032,
+      "partition": 8253,
+      "split_layers": 1,
+      "exceeded": 0
+    },
+    {
+      "cap": 320,
+      "rows": 4096,
+      "calls": 40,
+      "native": 28418,
+      "merged": 8032,
+      "partition": 8032,
+      "split_layers": 0,
+      "exceeded": 0
+    },
+    {
+      "cap": 384,
+      "rows": 4096,
+      "calls": 40,
+      "native": 28418,
+      "merged": 8032,
+      "partition": 8032,
+      "split_layers": 0,
+      "exceeded": 0
+    }
+  ]
+}

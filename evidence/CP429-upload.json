@@ -1,0 +1,38 @@
+[
+  {
+    "ram_gpu_experts": 1887,
+    "ssd_gpu_experts": 16209,
+    "vram_experts": 0,
+    "vram_routes": 0,
+    "ram_gpu_routes": 36649,
+    "ssd_gpu_routes": 294779,
+    "ram_gpu_upload_bytes": 13923993600,
+    "ssd_gpu_upload_bytes": 119334205440,
+    "ssd_bytes": 119533121536,
+    "ram_bytes": 13958774784,
+    "gpu_worker_us": 37934419.959,
+    "gpu_read_wait_us": 22207489.25,
+    "gpu_dma_us": 14577038.35,
+    "payload": 133258199040,
+    "calls": 133,
+    "run": "p04-multiturn-20261218T193311Z-iB4C4Z"
+  },
+  {
+    "ram_gpu_experts": 784,
+    "ssd_gpu_experts": 6880,
+    "vram_experts": 0,
+    "vram_routes": 0,
+    "ram_gpu_routes": 36649,
+    "ssd_gpu_routes": 294779,
+    "ram_gpu_upload_bytes": 5870960640,
+    "ssd_gpu_upload_bytes": 51341230080,
+    "ssd_bytes": 51425783808,
+    "ram_bytes": 5885411328,
+    "gpu_worker_us": 16839204.205,
+    "gpu_read_wait_us": 9526543.613,
+    "gpu_dma_us": 6697105.893,
+    "payload": 57212190720,
+    "calls": 40,
+    "run": "p04-multiturn-20261218T193412Z-aorFqC"
+  }
+]

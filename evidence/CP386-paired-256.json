@@ -1,0 +1,1706 @@
+{
+  "runs": [
+    {
+      "name": "p04-multiturn-20261218T173002Z-bRcMI8",
+      "mode": "native",
+      "rows": 512,
+      "micro": 256,
+      "events": [
+        {
+          "event": "native",
+          "rows": "512",
+          "micro": "256"
+        }
+      ],
+      "joins": [],
+      "counts": [
+        [
+          0,
+          256
+        ],
+        [
+          1,
+          256
+        ],
+        [
+          2,
+          256
+        ],
+        [
+          3,
+          256
+        ],
+        [
+          4,
+          256
+        ],
+        [
+          5,
+          256
+        ],
+        [
+          6,
+          256
+        ],
+        [
+          7,
+          256
+        ],
+        [
+          8,
+          256
+        ],
+        [
+          9,
+          256
+        ],
+        [
+          10,
+          256
+        ],
+        [
+          11,
+          256
+        ],
+        [
+          12,
+          256
+        ],
+        [
+          13,
+          256
+        ],
+        [
+          14,
+          256
+        ],
+        [
+          15,
+          256
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          17,
+          256
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          19,
+          256
+        ],
+        [
+          20,
+          256
+        ],
+        [
+          21,
+          256
+        ],
+        [
+          22,
+          256
+        ],
+        [
+          23,
+          256
+        ],
+        [
+          24,
+          256
+        ],
+        [
+          25,
+          256
+        ],
+        [
+          26,
+          256
+        ],
+        [
+          27,
+          256
+        ],
+        [
+          28,
+          256
+        ],
+        [
+          29,
+          256
+        ],
+        [
+          30,
+          256
+        ],
+        [
+          31,
+          256
+        ],
+        [
+          32,
+          256
+        ],
+        [
+          33,
+          256
+        ],
+        [
+          34,
+          256
+        ],
+        [
+          35,
+          254
+        ],
+        [
+          36,
+          127
+        ],
+        [
+          0,
+          256
+        ],
+        [
+          1,
+          256
+        ],
+        [
+          2,
+          256
+        ],
+        [
+          3,
+          256
+        ],
+        [
+          4,
+          256
+        ],
+        [
+          5,
+          256
+        ],
+        [
+          6,
+          256
+        ],
+        [
+          7,
+          256
+        ],
+        [
+          8,
+          256
+        ],
+        [
+          9,
+          256
+        ],
+        [
+          10,
+          256
+        ],
+        [
+          11,
+          256
+        ],
+        [
+          12,
+          256
+        ],
+        [
+          13,
+          256
+        ],
+        [
+          14,
+          256
+        ],
+        [
+          15,
+          256
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          17,
+          256
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          19,
+          256
+        ],
+        [
+          20,
+          256
+        ],
+        [
+          21,
+          256
+        ],
+        [
+          22,
+          256
+        ],
+        [
+          23,
+          256
+        ],
+        [
+          24,
+          256
+        ],
+        [
+          25,
+          256
+        ],
+        [
+          26,
+          256
+        ],
+        [
+          27,
+          256
+        ],
+        [
+          28,
+          256
+        ],
+        [
+          29,
+          256
+        ],
+        [
+          30,
+          256
+        ],
+        [
+          31,
+          256
+        ],
+        [
+          32,
+          256
+        ],
+        [
+          33,
+          256
+        ],
+        [
+          34,
+          256
+        ],
+        [
+          35,
+          256
+        ],
+        [
+          36,
+          256
+        ],
+        [
+          37,
+          256
+        ],
+        [
+          38,
+          129
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "bootstrap_records": 80,
+      "gpu_routes": 0,
+      "request_read": 70347325440,
+      "ttft": 49.593333605000225,
+      "wall": 50.88840874900052,
+      "pp": 10.3249859922004,
+      "tg": 2.314925559710418,
+      "slots": 115194,
+      "unique_requests": 10391,
+      "resources": {
+        "run": "p04-multiturn-20261218T173002Z-bRcMI8",
+        "task": null,
+        "content_correct": null,
+        "total": null,
+        "stop_type": null,
+        "text_preview": "",
+        "prompt_n": null,
+        "predicted_n": null,
+        "prompt_ms": null,
+        "predicted_ms": null,
+        "prompt_per_second": null,
+        "predicted_per_second": null,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "wall_s": null,
+        "first_token_s": null,
+        "spec_stats": [],
+        "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_ATTN_UBATCH=0 INFERSSD_AUDIT_LOGITS_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173002Z-bRcMI8/logits.f32 INFERSSD_AUDIT_ROUTE_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173002Z-bRcMI8/routes.bin INFERSSD_FA_WHOLE_TILES=1 INFERSSD_PAIRED_PREFILL=native INFERSSD_PAIR_ROWS=256 INFERSSD_PREFILL_AUDIT_ROWS=256 LLAMA_SPEC_CONF_LOG=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 INFERSSD_VRAM_PRIME_MIB=0 INFERSSD_VRAM_WARM_FIRST_USE=0 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_FA_CPU_DECODE=1 LLAMA_SPEC_DIFF_ROLLBACK=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=0 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173002Z-bRcMI8/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173002Z-bRcMI8/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 4096 -b 512 -ub 512 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --device CUDA0 --split-mode none -ngl 9 -fa on",
+        "spec_type": null,
+        "prefill_read_bytes": 73954148352,
+        "prefill_events": 157,
+        "decode_read_bytes": 2506850304,
+        "decode_events": 80,
+        "decode_demand_bytes": 3606921216,
+        "decode_vram_hits": 0,
+        "decode_cache_hits": 148,
+        "other_place_events": 157,
+        "decode_tokens_seen": 2,
+        "prefetch_present": true,
+        "prefetch_topk": 0,
+        "prefetch_predicted": 0,
+        "prefetch_skip_vram": 0,
+        "prefetch_skip_cached": 0,
+        "prefetch_no_slot": 0,
+        "prefetch_issued": 0,
+        "prefetch_ready": 0,
+        "prefetch_cancelled": 0,
+        "prefetch_failed": 0,
+        "prefetch_carried": 0,
+        "prefetch_activated": 0,
+        "prefetch_hits": 0,
+        "prefetch_unused": 0,
+        "prefetch_declined": 0,
+        "prefetch_reader_bytes": 0,
+        "prefetch_useful": 0,
+        "prefetch_timely": 0,
+        "prefetch_timely_share": null,
+        "prefetch_useful_per_issue": null,
+        "lookahead_reader_bytes": 0,
+        "lookahead_used_bytes": null,
+        "lookahead_used": null,
+        "lookahead_landed": null,
+        "prefill_total_read_bytes": 73954148352,
+        "expert_total_read_bytes": 76460998656,
+        "prefetch_ready_rate": null,
+        "prefetch_hit_rate_issued": null,
+        "prefetch_no_slot_rate": null,
+        "prefetch_reader_busy_s": 0.0,
+        "prefetch_spill_s": 0.0,
+        "prefetch_window_p50_ms": 4.71,
+        "decode_total_read_bytes": 2506850304,
+        "decode_total_gb_per_token": null,
+        "prefetch_amplification": 1.0,
+        "decode_wait_io_s": 0.61,
+        "decode_wait_io_ms_per_token": null,
+        "ram_cache_hits": 148,
+        "ram_cache_misses": 332,
+        "ram_cache_admitted_gb": 2.51,
+        "ram_cache_evictions": 332,
+        "ram_cache_pressure_stops": 0,
+        "ram_cache_prefill_hits": 1045,
+        "ram_cache_prefill_hit_gb": 7.89,
+        "mem_available_min_gib": 12.74,
+        "vmhwm_max_gib": 16.62,
+        "proc_io_read_gb": 89.85,
+        "proc_io_minus_expert_gb": 13.392,
+        "proc_io_minus_telemetry_gb": 13.39,
+        "gpu_used_peak_mib": 3096
+      },
+      "route_sha": "e895c0e0288f72b8bbfcd1433680083cb269a2e02eb958ca8fbd26f0d913baa9",
+      "startup": 11.106787919998169,
+      "total": 62.135910987854004
+    },
+    {
+      "name": "p04-multiturn-20261218T173106Z-mirsFi",
+      "mode": "serial",
+      "rows": 512,
+      "micro": 256,
+      "events": [
+        {
+          "event": "submit",
+          "mode": "serial",
+          "rows": "512",
+          "micro": "256",
+          "paired": "37",
+          "nodes": "8394"
+        },
+        {
+          "event": "finish",
+          "status": "0",
+          "rows": "512"
+        }
+      ],
+      "joins": [
+        {
+          "mode": "serial",
+          "layer": "0",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "1",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "2",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "3",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "4",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "5",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "6",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "7",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "8",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "9",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "10",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "11",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "12",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "13",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "14",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "15",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "16",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "17",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "18",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "19",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "20",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "21",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "22",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "23",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "24",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "25",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "26",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "27",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "28",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "29",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "30",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "31",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "32",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "33",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "34",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "35",
+          "a": "254",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "36",
+          "a": "127",
+          "b": "256",
+          "ranks": "6"
+        }
+      ],
+      "counts": [
+        [
+          0,
+          256
+        ],
+        [
+          0,
+          256
+        ],
+        [
+          1,
+          256
+        ],
+        [
+          1,
+          256
+        ],
+        [
+          2,
+          256
+        ],
+        [
+          2,
+          256
+        ],
+        [
+          3,
+          256
+        ],
+        [
+          3,
+          256
+        ],
+        [
+          4,
+          256
+        ],
+        [
+          4,
+          256
+        ],
+        [
+          5,
+          256
+        ],
+        [
+          5,
+          256
+        ],
+        [
+          6,
+          256
+        ],
+        [
+          6,
+          256
+        ],
+        [
+          7,
+          256
+        ],
+        [
+          7,
+          256
+        ],
+        [
+          8,
+          256
+        ],
+        [
+          8,
+          256
+        ],
+        [
+          9,
+          256
+        ],
+        [
+          9,
+          256
+        ],
+        [
+          10,
+          256
+        ],
+        [
+          10,
+          256
+        ],
+        [
+          11,
+          256
+        ],
+        [
+          11,
+          256
+        ],
+        [
+          12,
+          256
+        ],
+        [
+          12,
+          256
+        ],
+        [
+          13,
+          256
+        ],
+        [
+          13,
+          256
+        ],
+        [
+          14,
+          256
+        ],
+        [
+          14,
+          256
+        ],
+        [
+          15,
+          256
+        ],
+        [
+          15,
+          256
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          16,
+          256
+        ],
+        [
+          17,
+          256
+        ],
+        [
+          17,
+          256
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          18,
+          256
+        ],
+        [
+          19,
+          256
+        ],
+        [
+          19,
+          256
+        ],
+        [
+          20,
+          256
+        ],
+        [
+          20,
+          256
+        ],
+        [
+          21,
+          256
+        ],
+        [
+          21,
+          256
+        ],
+        [
+          22,
+          256
+        ],
+        [
+          22,
+          256
+        ],
+        [
+          23,
+          256
+        ],
+        [
+          23,
+          256
+        ],
+        [
+          24,
+          256
+        ],
+        [
+          24,
+          256
+        ],
+        [
+          25,
+          256
+        ],
+        [
+          25,
+          256
+        ],
+        [
+          26,
+          256
+        ],
+        [
+          26,
+          256
+        ],
+        [
+          27,
+          256
+        ],
+        [
+          27,
+          256
+        ],
+        [
+          28,
+          256
+        ],
+        [
+          28,
+          256
+        ],
+        [
+          29,
+          256
+        ],
+        [
+          29,
+          256
+        ],
+        [
+          30,
+          256
+        ],
+        [
+          30,
+          256
+        ],
+        [
+          31,
+          256
+        ],
+        [
+          31,
+          256
+        ],
+        [
+          32,
+          256
+        ],
+        [
+          32,
+          256
+        ],
+        [
+          33,
+          256
+        ],
+        [
+          33,
+          256
+        ],
+        [
+          34,
+          256
+        ],
+        [
+          34,
+          256
+        ],
+        [
+          35,
+          254
+        ],
+        [
+          35,
+          256
+        ],
+        [
+          36,
+          127
+        ],
+        [
+          36,
+          256
+        ],
+        [
+          37,
+          256
+        ],
+        [
+          38,
+          129
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "bootstrap_records": 80,
+      "gpu_routes": 0,
+      "request_read": 70347325440,
+      "ttft": 48.040867581000384,
+      "wall": 49.5550680690003,
+      "pp": 10.658522001489738,
+      "tg": 1.9809132406221917,
+      "slots": 115194,
+      "unique_requests": 10391,
+      "resources": {
+        "run": "p04-multiturn-20261218T173106Z-mirsFi",
+        "task": null,
+        "content_correct": null,
+        "total": null,
+        "stop_type": null,
+        "text_preview": "",
+        "prompt_n": null,
+        "predicted_n": null,
+        "prompt_ms": null,
+        "predicted_ms": null,
+        "prompt_per_second": null,
+        "predicted_per_second": null,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "wall_s": null,
+        "first_token_s": null,
+        "spec_stats": [],
+        "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_ATTN_UBATCH=0 INFERSSD_AUDIT_LOGITS_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173106Z-mirsFi/logits.f32 INFERSSD_AUDIT_ROUTE_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173106Z-mirsFi/routes.bin INFERSSD_FA_WHOLE_TILES=1 INFERSSD_PAIRED_PREFILL=serial INFERSSD_PAIR_ROWS=256 INFERSSD_PREFILL_AUDIT_ROWS=256 LLAMA_SPEC_CONF_LOG=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 INFERSSD_VRAM_PRIME_MIB=0 INFERSSD_VRAM_WARM_FIRST_USE=0 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_FA_CPU_DECODE=1 LLAMA_SPEC_DIFF_ROLLBACK=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=0 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173106Z-mirsFi/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173106Z-mirsFi/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 4096 -b 512 -ub 512 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --device CUDA0 --split-mode none -ngl 9 -fa on",
+        "spec_type": null,
+        "prefill_read_bytes": 73954148352,
+        "prefill_events": 157,
+        "decode_read_bytes": 2506850304,
+        "decode_events": 80,
+        "decode_demand_bytes": 3606921216,
+        "decode_vram_hits": 0,
+        "decode_cache_hits": 148,
+        "other_place_events": 157,
+        "decode_tokens_seen": 2,
+        "prefetch_present": true,
+        "prefetch_topk": 0,
+        "prefetch_predicted": 0,
+        "prefetch_skip_vram": 0,
+        "prefetch_skip_cached": 0,
+        "prefetch_no_slot": 0,
+        "prefetch_issued": 0,
+        "prefetch_ready": 0,
+        "prefetch_cancelled": 0,
+        "prefetch_failed": 0,
+        "prefetch_carried": 0,
+        "prefetch_activated": 0,
+        "prefetch_hits": 0,
+        "prefetch_unused": 0,
+        "prefetch_declined": 0,
+        "prefetch_reader_bytes": 0,
+        "prefetch_useful": 0,
+        "prefetch_timely": 0,
+        "prefetch_timely_share": null,
+        "prefetch_useful_per_issue": null,
+        "lookahead_reader_bytes": 0,
+        "lookahead_used_bytes": null,
+        "lookahead_used": null,
+        "lookahead_landed": null,
+        "prefill_total_read_bytes": 73954148352,
+        "expert_total_read_bytes": 76460998656,
+        "prefetch_ready_rate": null,
+        "prefetch_hit_rate_issued": null,
+        "prefetch_no_slot_rate": null,
+        "prefetch_reader_busy_s": 0.0,
+        "prefetch_spill_s": 0.0,
+        "prefetch_window_p50_ms": 4.92,
+        "decode_total_read_bytes": 2506850304,
+        "decode_total_gb_per_token": null,
+        "prefetch_amplification": 1.0,
+        "decode_wait_io_s": 0.62,
+        "decode_wait_io_ms_per_token": null,
+        "ram_cache_hits": 148,
+        "ram_cache_misses": 332,
+        "ram_cache_admitted_gb": 2.51,
+        "ram_cache_evictions": 332,
+        "ram_cache_pressure_stops": 0,
+        "ram_cache_prefill_hits": 1045,
+        "ram_cache_prefill_hit_gb": 7.89,
+        "mem_available_min_gib": 12.7,
+        "vmhwm_max_gib": 16.67,
+        "proc_io_read_gb": 89.85,
+        "proc_io_minus_expert_gb": 13.391,
+        "proc_io_minus_telemetry_gb": 13.39,
+        "gpu_used_peak_mib": 3169
+      },
+      "route_sha": "e6446f44204dbc45d2be6932303fa753298b54b55b152bdbd1159f5207db21b3",
+      "startup": 10.090373754501343,
+      "total": 59.78754162788391
+    },
+    {
+      "name": "p04-multiturn-20261218T173208Z-3eNi2a",
+      "mode": "shared",
+      "rows": 512,
+      "micro": 256,
+      "events": [
+        {
+          "event": "submit",
+          "mode": "shared",
+          "rows": "512",
+          "micro": "256",
+          "paired": "37",
+          "nodes": "8838"
+        },
+        {
+          "event": "finish",
+          "status": "0",
+          "rows": "512"
+        }
+      ],
+      "joins": [
+        {
+          "mode": "shared",
+          "layer": "0",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "1",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "2",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "3",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "4",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "5",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "6",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "7",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "8",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "9",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "10",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "11",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "12",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "13",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "14",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "15",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "16",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "17",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "18",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "19",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "20",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "21",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "22",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "23",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "24",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "25",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "26",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "27",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "28",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "29",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "30",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "31",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "32",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "33",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "34",
+          "a": "256",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "35",
+          "a": "254",
+          "b": "256",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "36",
+          "a": "127",
+          "b": "256",
+          "ranks": "6"
+        }
+      ],
+      "counts": [
+        [
+          0,
+          512
+        ],
+        [
+          1,
+          512
+        ],
+        [
+          2,
+          512
+        ],
+        [
+          3,
+          512
+        ],
+        [
+          4,
+          512
+        ],
+        [
+          5,
+          512
+        ],
+        [
+          6,
+          512
+        ],
+        [
+          7,
+          512
+        ],
+        [
+          8,
+          512
+        ],
+        [
+          9,
+          512
+        ],
+        [
+          10,
+          512
+        ],
+        [
+          11,
+          512
+        ],
+        [
+          12,
+          512
+        ],
+        [
+          13,
+          512
+        ],
+        [
+          14,
+          512
+        ],
+        [
+          15,
+          512
+        ],
+        [
+          16,
+          512
+        ],
+        [
+          17,
+          512
+        ],
+        [
+          18,
+          512
+        ],
+        [
+          19,
+          512
+        ],
+        [
+          20,
+          512
+        ],
+        [
+          21,
+          512
+        ],
+        [
+          22,
+          512
+        ],
+        [
+          23,
+          512
+        ],
+        [
+          24,
+          512
+        ],
+        [
+          25,
+          512
+        ],
+        [
+          26,
+          512
+        ],
+        [
+          27,
+          512
+        ],
+        [
+          28,
+          512
+        ],
+        [
+          29,
+          512
+        ],
+        [
+          30,
+          512
+        ],
+        [
+          31,
+          512
+        ],
+        [
+          32,
+          512
+        ],
+        [
+          33,
+          512
+        ],
+        [
+          34,
+          512
+        ],
+        [
+          35,
+          510
+        ],
+        [
+          36,
+          383
+        ],
+        [
+          37,
+          256
+        ],
+        [
+          38,
+          129
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "bootstrap_records": 80,
+      "gpu_routes": 0,
+      "request_read": 45441843200,
+      "ttft": 46.876162857000054,
+      "wall": 48.191097693999836,
+      "pp": 10.923318220751899,
+      "tg": 2.2807687102861145,
+      "slots": 115194,
+      "unique_requests": 6710,
+      "resources": {
+        "run": "p04-multiturn-20261218T173208Z-3eNi2a",
+        "task": null,
+        "content_correct": null,
+        "total": null,
+        "stop_type": null,
+        "text_preview": "",
+        "prompt_n": null,
+        "predicted_n": null,
+        "prompt_ms": null,
+        "predicted_ms": null,
+        "prompt_per_second": null,
+        "predicted_per_second": null,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "wall_s": null,
+        "first_token_s": null,
+        "spec_stats": [],
+        "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_ATTN_UBATCH=0 INFERSSD_AUDIT_LOGITS_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173208Z-3eNi2a/logits.f32 INFERSSD_AUDIT_ROUTE_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173208Z-3eNi2a/routes.bin INFERSSD_FA_WHOLE_TILES=1 INFERSSD_PAIRED_PREFILL=shared INFERSSD_PAIR_ROWS=256 INFERSSD_PREFILL_AUDIT_ROWS=256 LLAMA_SPEC_CONF_LOG=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 INFERSSD_VRAM_PRIME_MIB=0 INFERSSD_VRAM_WARM_FIRST_USE=0 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_FA_CPU_DECODE=1 LLAMA_SPEC_DIFF_ROLLBACK=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=0 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173208Z-3eNi2a/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T173208Z-3eNi2a/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 4096 -b 512 -ub 512 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --device CUDA0 --split-mode none -ngl 9 -fa on",
+        "spec_type": null,
+        "prefill_read_bytes": 49048666112,
+        "prefill_events": 120,
+        "decode_read_bytes": 2506850304,
+        "decode_events": 80,
+        "decode_demand_bytes": 3606921216,
+        "decode_vram_hits": 0,
+        "decode_cache_hits": 148,
+        "other_place_events": 120,
+        "decode_tokens_seen": 2,
+        "prefetch_present": true,
+        "prefetch_topk": 0,
+        "prefetch_predicted": 0,
+        "prefetch_skip_vram": 0,
+        "prefetch_skip_cached": 0,
+        "prefetch_no_slot": 0,
+        "prefetch_issued": 0,
+        "prefetch_ready": 0,
+        "prefetch_cancelled": 0,
+        "prefetch_failed": 0,
+        "prefetch_carried": 0,
+        "prefetch_activated": 0,
+        "prefetch_hits": 0,
+        "prefetch_unused": 0,
+        "prefetch_declined": 0,
+        "prefetch_reader_bytes": 0,
+        "prefetch_useful": 0,
+        "prefetch_timely": 0,
+        "prefetch_timely_share": null,
+        "prefetch_useful_per_issue": null,
+        "lookahead_reader_bytes": 0,
+        "lookahead_used_bytes": null,
+        "lookahead_used": null,
+        "lookahead_landed": null,
+        "prefill_total_read_bytes": 49048666112,
+        "expert_total_read_bytes": 51555516416,
+        "prefetch_ready_rate": null,
+        "prefetch_hit_rate_issued": null,
+        "prefetch_no_slot_rate": null,
+        "prefetch_reader_busy_s": 0.0,
+        "prefetch_spill_s": 0.0,
+        "prefetch_window_p50_ms": 4.61,
+        "decode_total_read_bytes": 2506850304,
+        "decode_total_gb_per_token": null,
+        "prefetch_amplification": 1.0,
+        "decode_wait_io_s": 0.63,
+        "decode_wait_io_ms_per_token": null,
+        "ram_cache_hits": 148,
+        "ram_cache_misses": 332,
+        "ram_cache_admitted_gb": 2.51,
+        "ram_cache_evictions": 332,
+        "ram_cache_pressure_stops": 0,
+        "ram_cache_prefill_hits": 668,
+        "ram_cache_prefill_hit_gb": 5.04,
+        "mem_available_min_gib": 12.69,
+        "vmhwm_max_gib": 16.67,
+        "proc_io_read_gb": 64.95,
+        "proc_io_minus_expert_gb": 13.391,
+        "proc_io_minus_telemetry_gb": 13.39,
+        "gpu_used_peak_mib": 2989
+      },
+      "route_sha": "f88f8c9802a1800563912dc981122b92ad8fb703f23d4195a326b4288fe17786",
+      "startup": 10.088740110397339,
+      "total": 58.42028450965881
+    }
+  ],
+  "comparisons": [
+    {
+      "shape": [],
+      "diff": {},
+      "logits": {
+        "ids_equal": true,
+        "top_equal": true,
+        "all_equal": true,
+        "rows": [
+          {
+            "i": 0,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "9097dd7615bc40847acefbe0d5be9bcb696fdba86398451df60483b09129f22a",
+            "sha256_b": "9097dd7615bc40847acefbe0d5be9bcb696fdba86398451df60483b09129f22a"
+          },
+          {
+            "i": 1,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "2b132a382043a827d477e939b5f9221cab10345d6bd80e95a5f2737a67d46722",
+            "sha256_b": "2b132a382043a827d477e939b5f9221cab10345d6bd80e95a5f2737a67d46722"
+          },
+          {
+            "i": 2,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "6a0357864db09fa70601bbf3d96d0317be2f14b0024d84e3d19382727d4a1a31",
+            "sha256_b": "6a0357864db09fa70601bbf3d96d0317be2f14b0024d84e3d19382727d4a1a31"
+          }
+        ]
+      }
+    },
+    {
+      "shape": [],
+      "diff": {},
+      "logits": {
+        "ids_equal": true,
+        "top_equal": true,
+        "all_equal": true,
+        "rows": [
+          {
+            "i": 0,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "9097dd7615bc40847acefbe0d5be9bcb696fdba86398451df60483b09129f22a",
+            "sha256_b": "9097dd7615bc40847acefbe0d5be9bcb696fdba86398451df60483b09129f22a"
+          },
+          {
+            "i": 1,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "2b132a382043a827d477e939b5f9221cab10345d6bd80e95a5f2737a67d46722",
+            "sha256_b": "2b132a382043a827d477e939b5f9221cab10345d6bd80e95a5f2737a67d46722"
+          },
+          {
+            "i": 2,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "6a0357864db09fa70601bbf3d96d0317be2f14b0024d84e3d19382727d4a1a31",
+            "sha256_b": "6a0357864db09fa70601bbf3d96d0317be2f14b0024d84e3d19382727d4a1a31"
+          }
+        ]
+      }
+    }
+  ]
+}

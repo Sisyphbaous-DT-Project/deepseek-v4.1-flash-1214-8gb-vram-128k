@@ -1,0 +1,241 @@
+{
+  "integrated": {
+    "task": "read",
+    "port": 47973,
+    "launch": 1797646740.5311565,
+    "ready": 1797646753.4859958,
+    "observed_options": {
+      "INFERSSD_DRAFT_POLICY": "cost_dp",
+      "INFERSSD_PREFETCH_BUDGET_MB": "320",
+      "INFERSSD_PREFETCH_CALIBRATE": "1",
+      "INFERSSD_ADAPT_READERS": "1",
+      "INFERSSD_PREFILL_HINT_K": "12",
+      "INFERSSD_HINT_CONSENSUS": "1",
+      "INFERSSD_PAIR_REFIT": "1",
+      "INFERSSD_DRAFT_RESET_COST": "1",
+      "INFERSSD_PREFILL_HISTORY": "half",
+      "INFERSSD_CACHE_BLOCK_HEAT": "1",
+      "INFERSSD_IQ1S_MULTI": "1",
+      "INFERSSD_ENGRAM_WINDOW": "1",
+      "INFERSSD_CACHE_WAIT_COST": "1",
+      "INFERSSD_GROUP_WAIT_COST": "1",
+      "INFERSSD_ONLINE_PLAN": "1",
+      "INFERSSD_LAST_COLD": "1",
+      "INFERSSD_GROUP_EXPERTS": "280",
+      "INFERSSD_GPU_CPUS": "12,13"
+    },
+    "usage": {
+      "completion_tokens": 2,
+      "prompt_tokens": 22,
+      "total_tokens": 24,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "answer": "42",
+    "first_s": 7.009860995000054,
+    "wall_s": 7.009907502000715,
+    "finish_reason": "stop",
+    "prompt_n": 22,
+    "stored": {
+      "id_slot": 0,
+      "filename": "probe.bin",
+      "n_saved": 23,
+      "n_written": 1099463,
+      "timings": {
+        "save_ms": 17.934
+      }
+    },
+    "restored": {
+      "id_slot": 0,
+      "filename": "probe.bin",
+      "n_restored": 23,
+      "n_read": 1099463,
+      "timings": {
+        "restore_ms": 15.271
+      }
+    },
+    "slot_sha256": "120c86e23611115f47082af61997eafebb0acb28bcc7801d7112e94f347cce36",
+    "common_prompt": 22,
+    "followup": {
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 43,
+        "total_tokens": 45,
+        "prompt_tokens_details": {
+          "cached_tokens": 23
+        }
+      },
+      "answer": "40",
+      "first_s": 4.100244836001366,
+      "wall_s": 4.100288718000229,
+      "finish_reason": "stop"
+    },
+    "end": 1797646764.7409606,
+    "vmhwm_kib": 17589880,
+    "proc_read_bytes": 38648913920,
+    "gpu_peak_mib": 6114,
+    "gpu_peak_c": 64,
+    "plan": {
+      "task": "read",
+      "decode": "cost_dp",
+      "tail": "clip",
+      "ordered": false,
+      "context": 16384,
+      "group": 4096,
+      "micro": 512,
+      "cache_mib": 11264,
+      "cpu_roles": {
+        "compute": [
+          0,
+          2,
+          4,
+          6,
+          8,
+          10,
+          1,
+          3,
+          5,
+          7
+        ],
+        "gpu": [
+          12,
+          13
+        ],
+        "io": [
+          14,
+          15
+        ]
+      },
+      "history_width": null,
+      "ram_available_mib": 25208,
+      "cuda0_free_mib": 7077,
+      "shards": 5,
+      "host": "127.0.0.1",
+      "port": 47973,
+      "resources_ready": true
+    },
+    "binary_sha256": "960642871628f2257a0efd1970c2747b60eeee9f7fcf32cb11393eb966cdb135"
+  },
+  "windows": {
+    "pid": 11,
+    "plan": {
+      "task": "read",
+      "decode": "plain",
+      "tail": "clip",
+      "ordered": false,
+      "context": 132096,
+      "group": 8192,
+      "micro": 1024,
+      "cache_mib": 11264,
+      "cpu_roles": null,
+      "history_width": null,
+      "ram_available_mib": 25304,
+      "cuda0_free_mib": 7008,
+      "shards": 5,
+      "host": "127.0.0.1",
+      "port": 18821,
+      "resources_ready": true
+    },
+    "options": {
+      "GGML_FA_SPARSE_IDX": "1",
+      "INFERSSD_PAIR_ROWS": "1024",
+      "INFERSSD_ADAPT_READERS": "1",
+      "INFERSSD_PAIR_REFIT": "1",
+      "INFERSSD_PREFILL_HISTORY": "half",
+      "INFERSSD_ONLINE_PLAN": "1"
+    },
+    "binary": "960642871628f2257a0efd1970c2747b60eeee9f7fcf32cb11393eb966cdb135",
+    "start_to_health": 24.06842589378357,
+    "health": {
+      "status": "ok"
+    },
+    "response": {
+      "usage": {
+        "completion_tokens": 2,
+        "prompt_tokens": 16,
+        "total_tokens": 18,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        }
+      },
+      "answer": "42",
+      "first_s": 10.328000000001339,
+      "wall_s": 10.328000000001339,
+      "finish_reason": "stop"
+    },
+    "returncode": 0
+  },
+  "events": {
+    "ssd_wait_cost": [
+      {
+        "samples": "1578",
+        "tail_splits": "55",
+        "partial_deferrals": "69"
+      }
+    ],
+    "ssd_cpu_roles": [
+      {
+        "gpu_cpus": "12,13",
+        "applied": "1"
+      }
+    ],
+    "engram_window": [
+      {
+        "advised_runs": "2208",
+        "expired_runs": "0",
+        "deferred": "0"
+      }
+    ],
+    "ssd_draft_cost": [
+      {
+        "policy": "cost_dp",
+        "capacity": "5"
+      },
+      {
+        "source": "plain",
+        "proposed": "0",
+        "accepted": "0",
+        "step_ms": "710.090",
+        "draft_ms": "1.493",
+        "plain_ms": "0.000",
+        "row_ms": "0.000",
+        "cutoff": "0.0000",
+        "skip": "0",
+        "cursor": "0"
+      },
+      {
+        "source": "plain",
+        "proposed": "0",
+        "accepted": "0",
+        "step_ms": "544.485",
+        "draft_ms": "0.016",
+        "plain_ms": "0.000",
+        "row_ms": "0.000",
+        "cutoff": "0.0000",
+        "skip": "0",
+        "cursor": "0"
+      }
+    ]
+  },
+  "source_paths": [
+    "service-final-v28",
+    "serve-windows-v28"
+  ],
+  "raw": {
+    "service-final-v28/followup/request.json": "01d12dffb3f9a9ac00b937dbea6c598cb4261941858d46d62ff3d7a34cfac984",
+    "service-final-v28/followup/response.sse": "fb3b34afafdb32c8a43ce504335a9fa1e62796bb83fc2168ab8e7fa9c48028a1",
+    "service-final-v28/gpu.csv": "dcb72fc213ae17e577b6bdf9b5350672962e1f96e7265cddccafd8b29377abd9",
+    "service-final-v28/plan.txt": "7426b04c8874dc5f58f64c017c7388f927787153f0e1a70b7e691f081e8d973c",
+    "service-final-v28/request.json": "36880d1e150ca9742492f43be0665e17bdfc1c26b3921c5fc4f86a4d8a832297",
+    "service-final-v28/response.sse": "7b2f642625b7546f14bae64948fd4d28115ca2ae78d8c7b2b2529f49197b7e39",
+    "service-final-v28/server.log": "147fabff1d0439755ce372aa60eabd203e094a96c1d1c80a02c3d0a77b0e67a4",
+    "service-final-v28/slots/probe.bin": "120c86e23611115f47082af61997eafebb0acb28bcc7801d7112e94f347cce36",
+    "service-final-v28/verified.json": "564dbec3dfb3e4ffadd64e321018187f58d995eb52112085d6bd34c0c2124118",
+    "serve-windows-v28/launcher.txt": "212c8255c26ca962e45fdfef59e66bdeaaaf7a21b4e987ff21bd575b00519ce1",
+    "serve-windows-v28/request.json": "0625635e46f0155fea9b875e779984614faf33d27f3a19c5fe46b28107b739b6",
+    "serve-windows-v28/response.sse": "ec590755e9642daf48019fd39ae4614769dfd57eca1d6676c9a9ad96ec61045c",
+    "serve-windows-v28/server.log": "350ee6cd264967f87eb651de54c6ffeec5f0b06bc831c015143f481052698e34",
+    "serve-windows-v28/verified.json": "2b71da28cd93e56fd00439c2c972e7ea4928bebcdc32dc628f1f300c81bf6c29"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "run": "p01-v18-check-20261218T203812Z.log",
+  "weights": [
+    {
+      "path": "ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf",
+      "sha256": "db57d7c49eae10aeb69c8b15ebfe103716b22e8bebe247de19456f3396f8c6e8",
+      "size": 5782365
+    },
+    {
+      "path": "ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00002-of-00005.gguf",
+      "sha256": "ca57e3c3ff9bb4181b349c55e8da6ccba8ee25fa8ae5366801a3c35d227a95c5",
+      "size": 49120285760
+    },
+    {
+      "path": "ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00003-of-00005.gguf",
+      "sha256": "dc2afbeda2a6ffc1fa8a214efd8517c7f0a709885e1ae9cd8357dc29183231ce",
+      "size": 48899707968
+    },
+    {
+      "path": "ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00004-of-00005.gguf",
+      "sha256": "389ee98fcaa99d103585c9bd869b8fbf9469b968697466a9b74333a79948481c",
+      "size": 24358546240
+    },
+    {
+      "path": "ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00005-of-00005.gguf",
+      "sha256": "64315411878314acf0910127e2c8693ad854d37517953218bf9570ac8bff5371",
+      "size": 110595290592
+    },
+    {
+      "path": "drafts/MicaQuant-MRE/DeepSeek-V4.1-Flash-1214-DSpark-MRE-IQ2_XXS.gguf",
+      "sha256": "7e530a859c04fc5bbfd2854034a78b083ff289bc47fad6045c04cd7323318942",
+      "size": 4139505728
+    }
+  ],
+  "packages": 20,
+  "package_bytes": 1098862079,
+  "versions": {
+    "toolroot/usr/bin/cmake": "cmake version 4.5.1\n\nCMake suite maintained and supported by Kitware (kitware.com/cmake).",
+    "toolroot/usr/bin/ninja": "1.13.2",
+    "gcc14-host": "x86_64-linux-gnu-g++-14 (Debian 14.2.0-19) 14.2.0\nCopyright (C) 2024 Free Software Foundation, Inc.\nThis is free software; see the source for copying conditions.  There is NO\nwarranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.",
+    "cuda-12.9.1/bin/nvcc": "nvcc: NVIDIA (R) Cuda compiler driver\nCopyright (c) 2005-2025 NVIDIA Corporation\nBuilt on Tue_May_27_02:21:03_PDT_2025\nCuda compilation tools, release 12.9, V12.9.86\nBuild cuda_12.9.r12.9/compiler.36037853_0"
+  },
+  "matching_tools": {
+    "toolroot/usr/bin/cmake": "766cf9dc7135a414247773372c8b4a6f2d4ecc1c4fc1758ba56f2f9ec48258c9",
+    "toolroot/usr/bin/ninja": "386e7381e7664302b9add6890de5f09a37513bb8c1d034210ac757332898f5ab",
+    "cuda-12.9.1/bin/nvcc": "df9974db233a0b7a6c6d59c0e5d74e011566104098bcb3553495ff1b95bdeaf6",
+    "gcc14-debian/usr/bin/x86_64-linux-gnu-g++-14": "6b3696e4dcb85e1c949c732a02befa50e3983ecf94ce7e8e58d9d503b954b79d"
+  }
+}

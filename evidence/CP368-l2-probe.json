@@ -1,0 +1,914 @@
+{
+  "s5Whln": {
+    "hc_attn_pre-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "3cf192b3106c3791"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "98c0aad9c2d3d125"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "3f0eff65028da839"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "616f03a6f4b85101"
+      }
+    ],
+    "attn_norm-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "c65ebd02416c8c55"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "c37c96bf5cf7b00a"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "c665bf9c824dcd14"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "570985f7a2572087"
+      }
+    ],
+    "qr-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "2621440",
+        "hash": "ea3f9803b9b93709"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "2621440",
+        "hash": "35e25850b66d39a1"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "2621440",
+        "hash": "a2065e7d71256c7a"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "2621440",
+        "hash": "976200c0a4dca1a3"
+      }
+    ],
+    "q-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "66e6a9bf4355bd75"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "96ff0ddf9fe50218"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "7a472f5e95d11b5d"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "56dd735335d11aa5"
+      }
+    ],
+    "kv-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "858fae01158f0daa"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "cfad65e9d57510a3"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "27c124b61e219e54"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "7fb84ff761bcb77f"
+      }
+    ],
+    "k_all-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "046143af882874a0"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "3e49965b3308793e"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "44b1e1185db6b932"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "ef385d855ac91d7e"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "7c1d0fd6948ce7f5"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "0a255f8cc893e920"
+      }
+    ],
+    "comp_top_k_mask-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "314a83eda9b77325"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "90b5f0c73e0f7325"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "e3e7148c6ecb4435"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "71cfd9d5a7fa12d5"
+      }
+    ],
+    "kq_mask-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "3145728",
+        "hash": "3e8ba5050fe77725"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "3145728",
+        "hash": "ad7b36e768fb7325"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "3145728",
+        "hash": "962745d537e62435"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "3145728",
+        "hash": "7bb809a75101d2d5"
+      }
+    ],
+    "__fattn__-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "c661b9b8294c5c31"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "9dfe34fc38b52a36"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "fbbcf6841782b21e"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "8e1f08a30de566ef"
+      }
+    ],
+    "attn_out_raw-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "c661b9b8294c5c31"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "9dfe34fc38b52a36"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "fbbcf6841782b21e"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "8e1f08a30de566ef"
+      }
+    ],
+    "attn_derope-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "4f87e13bbe4dc022"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "96cccd06bb0f9103"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "9d976be6e7efc942"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "f69fd5bae9c311b9"
+      }
+    ],
+    "attn_wo_a-2": [
+      {
+        "device": "CUDA0",
+        "groups": "8",
+        "bytes": "16777216",
+        "hash": "84144f9c5b103c35"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "8",
+        "bytes": "16777216",
+        "hash": "553df6f430ea1f8b"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "8",
+        "bytes": "16777216",
+        "hash": "ba306a755bdd91eb"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "8",
+        "bytes": "16777216",
+        "hash": "550ff42ab0558289"
+      }
+    ],
+    "attn_out-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "5e7d6b4e16b5edf3"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "e33bc1134b299d49"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "885acbcd05e8897e"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "2c6db8d1137c6d3e"
+      }
+    ],
+    "hc_attn_post-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "41943040",
+        "hash": "9ac963b1ce31ee09"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "41943040",
+        "hash": "179f891695f63a12"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "41943040",
+        "hash": "24a76d97dd47b47f"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "41943040",
+        "hash": "5c624f6b2c487c61"
+      }
+    ],
+    "hc_ffn_pre-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "78e28ec412608474"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "195ca683d9e7d789"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "e6b6135e3f512abf"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "907d9db9f20e466a"
+      }
+    ],
+    "ffn_norm-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "02a135339ebe5d2a"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "ad975015553daa8a"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "84b967fa9e8aed39"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "150a5ed16038faf7"
+      }
+    ],
+    "ffn_moe_logits-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "786432",
+        "hash": "ae8aa5311acf337f"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "786432",
+        "hash": "6e829b4650ad21b0"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "786432",
+        "hash": "241d2d682e501a31"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "786432",
+        "hash": "132e766ebb816ffd"
+      }
+    ]
+  },
+  "split": {
+    "hc_attn_pre-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "3cf192b3106c3791"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "98c0aad9c2d3d125"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "3f0eff65028da839"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "616f03a6f4b85101"
+      }
+    ],
+    "attn_norm-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "c65ebd02416c8c55"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "c37c96bf5cf7b00a"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "c665bf9c824dcd14"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "570985f7a2572087"
+      }
+    ],
+    "kv-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "858fae01158f0daa"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "cfad65e9d57510a3"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "27c124b61e219e54"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "7fb84ff761bcb77f"
+      }
+    ],
+    "qr-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "2621440",
+        "hash": "ea3f9803b9b93709"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "2621440",
+        "hash": "35e25850b66d39a1"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "2621440",
+        "hash": "a2065e7d71256c7a"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "2621440",
+        "hash": "976200c0a4dca1a3"
+      }
+    ],
+    "q-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "66e6a9bf4355bd75"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "96ff0ddf9fe50218"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "7a472f5e95d11b5d"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "56dd735335d11aa5"
+      }
+    ],
+    "k_all-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "046143af882874a0"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "3e49965b3308793e"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "44b1e1185db6b932"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "ef385d855ac91d7e"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "7c1d0fd6948ce7f5"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "524288",
+        "hash": "0a255f8cc893e920"
+      }
+    ],
+    "comp_top_k_mask-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "314a83eda9b77325"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "90b5f0c73e0f7325"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "e3e7148c6ecb4435"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "1048576",
+        "hash": "71cfd9d5a7fa12d5"
+      }
+    ],
+    "kq_mask-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "3145728",
+        "hash": "3e8ba5050fe77725"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "3145728",
+        "hash": "ad7b36e768fb7325"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "3145728",
+        "hash": "962745d537e62435"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "3145728",
+        "hash": "7bb809a75101d2d5"
+      }
+    ],
+    "__fattn__-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "c661b9b8294c5c31"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "9dfe34fc38b52a36"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "fbbcf6841782b21e"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "8e1f08a30de566ef"
+      }
+    ],
+    "attn_out_raw-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "c661b9b8294c5c31"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "9dfe34fc38b52a36"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "fbbcf6841782b21e"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "8e1f08a30de566ef"
+      }
+    ],
+    "attn_derope-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "4f87e13bbe4dc022"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "96cccd06bb0f9103"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "9d976be6e7efc942"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "67108864",
+        "hash": "f69fd5bae9c311b9"
+      }
+    ],
+    "attn_wo_a-2": [
+      {
+        "device": "CUDA0",
+        "groups": "8",
+        "bytes": "16777216",
+        "hash": "84144f9c5b103c35"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "8",
+        "bytes": "16777216",
+        "hash": "553df6f430ea1f8b"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "8",
+        "bytes": "16777216",
+        "hash": "ba306a755bdd91eb"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "8",
+        "bytes": "16777216",
+        "hash": "550ff42ab0558289"
+      }
+    ],
+    "attn_out-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "5e7d6b4e16b5edf3"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "e33bc1134b299d49"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "885acbcd05e8897e"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "2c6db8d1137c6d3e"
+      }
+    ],
+    "hc_attn_post-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "41943040",
+        "hash": "9ac963b1ce31ee09"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "41943040",
+        "hash": "179f891695f63a12"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "41943040",
+        "hash": "24a76d97dd47b47f"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "41943040",
+        "hash": "5c624f6b2c487c61"
+      }
+    ],
+    "hc_ffn_pre-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "78e28ec412608474"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "195ca683d9e7d789"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "e6b6135e3f512abf"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "907d9db9f20e466a"
+      }
+    ],
+    "ffn_norm-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "02a135339ebe5d2a"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "ad975015553daa8a"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "84b967fa9e8aed39"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "10485760",
+        "hash": "150a5ed16038faf7"
+      }
+    ],
+    "ffn_moe_logits-2": [
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "786432",
+        "hash": "ae8aa5311acf337f"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "786432",
+        "hash": "6e829b4650ad21b0"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "786432",
+        "hash": "241d2d682e501a31"
+      },
+      {
+        "device": "CUDA0",
+        "groups": "1",
+        "bytes": "786432",
+        "hash": "132e766ebb816ffd"
+      }
+    ]
+  }
+}

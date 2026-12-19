@@ -1,0 +1,177 @@
+[
+  {
+    "run": "spec-code-unique2048-none-20261218T185952Z-8SRZnr",
+    "unique_prefill": 7948,
+    "unique_decode": 3956,
+    "source": {
+      "new": {
+        "misses": 697,
+        "first_two": 30,
+        "estimate": 5315744290.133331
+      },
+      "prefill_direct": {
+        "misses": 874,
+        "first_two": 90,
+        "estimate": 6577595665.066663
+      },
+      "prefill_cached": {
+        "misses": 502,
+        "first_two": 49,
+        "estimate": 3696438272.0
+      },
+      "decode_again": {
+        "misses": 759,
+        "first_two": 0,
+        "estimate": 5720046796.799993
+      }
+    },
+    "original_demand": 21309825024,
+    "passes": 86,
+    "prefetch": 33159372800,
+    "generated": 87,
+    "recent": 8,
+    "recent_estimate": 55397034.666666664,
+    "ever_vram": 5,
+    "ever_vram_estimate": 34618641.06666666
+  },
+  {
+    "run": "spec-code-unique2048-draft-dspark-20261218T190056Z-Pp0CWL",
+    "unique_prefill": 7989,
+    "unique_decode": 4352,
+    "source": {
+      "new": {
+        "misses": 1102,
+        "first_two": 264,
+        "estimate": 8450469241.545813
+      },
+      "prefill_direct": {
+        "misses": 1558,
+        "first_two": 517,
+        "estimate": 11692088001.566246
+      },
+      "prefill_cached": {
+        "misses": 738,
+        "first_two": 236,
+        "estimate": 5547352025.106293
+      },
+      "decode_again": {
+        "misses": 1556,
+        "first_two": 0,
+        "estimate": 11876014059.78171
+      }
+    },
+    "original_demand": 37565923328,
+    "passes": 16,
+    "prefetch": 10407149568,
+    "generated": 82,
+    "recent": 995,
+    "recent_estimate": 7624996775.324369,
+    "ever_vram": 57,
+    "ever_vram_estimate": 420492899.46370065
+  },
+  {
+    "run": "spec-copy-exact2048-suffix-20261218T180640Z-FGZT39",
+    "unique_prefill": 7274,
+    "unique_decode": 3796,
+    "source": {
+      "new": {
+        "misses": 252,
+        "first_two": 188,
+        "estimate": 2058983577.7525783
+      },
+      "prefill_direct": {
+        "misses": 1600,
+        "first_two": 1306,
+        "estimate": 12145017966.689035
+      },
+      "prefill_cached": {
+        "misses": 1153,
+        "first_two": 972,
+        "estimate": 8728275394.440464
+      },
+      "decode_again": {
+        "misses": 2083,
+        "first_two": 689,
+        "estimate": 15901358389.118114
+      }
+    },
+    "original_demand": 38833635328,
+    "passes": 4,
+    "prefetch": 2526322688,
+    "generated": 128,
+    "recent": 2083,
+    "recent_estimate": 15901358389.118114,
+    "ever_vram": 0,
+    "ever_vram_estimate": 0
+  },
+  {
+    "run": "spec-math-batch-steps2048-none-20261218T191759Z-shwgd4",
+    "unique_prefill": 7981,
+    "unique_decode": 2537,
+    "source": {
+      "new": {
+        "misses": 229,
+        "first_two": 17,
+        "estimate": 1734582135.4666672
+      },
+      "prefill_direct": {
+        "misses": 581,
+        "first_two": 76,
+        "estimate": 4290636663.466665
+      },
+      "prefill_cached": {
+        "misses": 343,
+        "first_two": 67,
+        "estimate": 2559427447.466666
+      },
+      "decode_again": {
+        "misses": 107,
+        "first_two": 0,
+        "estimate": 784392601.6
+      }
+    },
+    "original_demand": 9369038848,
+    "passes": 43,
+    "prefetch": 15753777152,
+    "generated": 44,
+    "recent": 1,
+    "recent_estimate": 6922240.0,
+    "ever_vram": 1,
+    "ever_vram_estimate": 6924288.0
+  },
+  {
+    "run": "spec-lookup-alt8192-none-20261218T194136Z-rmBZ3w",
+    "unique_prefill": 8122,
+    "unique_decode": 999,
+    "source": {
+      "new": {
+        "misses": 59,
+        "first_two": 16,
+        "estimate": 467529454.9333333
+      },
+      "prefill_direct": {
+        "misses": 124,
+        "first_two": 32,
+        "estimate": 942693649.0666665
+      },
+      "prefill_cached": {
+        "misses": 196,
+        "first_two": 65,
+        "estimate": 1423553535.9999995
+      },
+      "decode_again": {
+        "misses": 0,
+        "first_two": 0,
+        "estimate": 0.0
+      }
+    },
+    "original_demand": 2833776640,
+    "passes": 11,
+    "prefetch": 4773220352,
+    "generated": 12,
+    "recent": 0,
+    "recent_estimate": 0,
+    "ever_vram": 0,
+    "ever_vram_estimate": 0
+  }
+]

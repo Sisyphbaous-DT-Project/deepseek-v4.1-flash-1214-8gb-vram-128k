@@ -1,0 +1,584 @@
+{
+  "runs": [
+    {
+      "name": "p04-multiturn-20261218T193449Z-LCQjEK",
+      "mode": "wide",
+      "rows": 2048,
+      "micro": 512,
+      "events": [],
+      "joins": [],
+      "counts": [
+        [
+          0,
+          2048
+        ],
+        [
+          1,
+          2048
+        ],
+        [
+          2,
+          2048
+        ],
+        [
+          3,
+          2048
+        ],
+        [
+          4,
+          2048
+        ],
+        [
+          5,
+          2048
+        ],
+        [
+          6,
+          2048
+        ],
+        [
+          7,
+          2048
+        ],
+        [
+          8,
+          2048
+        ],
+        [
+          9,
+          2048
+        ],
+        [
+          10,
+          2048
+        ],
+        [
+          11,
+          2048
+        ],
+        [
+          12,
+          2048
+        ],
+        [
+          13,
+          2048
+        ],
+        [
+          14,
+          2048
+        ],
+        [
+          15,
+          2048
+        ],
+        [
+          16,
+          2048
+        ],
+        [
+          17,
+          2048
+        ],
+        [
+          18,
+          2048
+        ],
+        [
+          19,
+          2048
+        ],
+        [
+          20,
+          2048
+        ],
+        [
+          21,
+          2048
+        ],
+        [
+          22,
+          2048
+        ],
+        [
+          23,
+          2034
+        ],
+        [
+          24,
+          1907
+        ],
+        [
+          25,
+          1780
+        ],
+        [
+          26,
+          1653
+        ],
+        [
+          27,
+          1526
+        ],
+        [
+          28,
+          1399
+        ],
+        [
+          29,
+          1272
+        ],
+        [
+          30,
+          1145
+        ],
+        [
+          31,
+          1018
+        ],
+        [
+          32,
+          891
+        ],
+        [
+          33,
+          764
+        ],
+        [
+          34,
+          637
+        ],
+        [
+          35,
+          510
+        ],
+        [
+          36,
+          383
+        ],
+        [
+          37,
+          256
+        ],
+        [
+          38,
+          129
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "partitions": [],
+      "bootstrap_records": 80,
+      "gpu_routes": 386454,
+      "request_read": 53433790464,
+      "ttft": 21.279157541999666,
+      "wall": 23.6460224880002,
+      "pp": 96.26295730897654,
+      "tg": 2.1125097333885963,
+      "slots": 386454,
+      "unique_requests": 7951,
+      "resources": {
+        "run": "p04-multiturn-20261218T193449Z-LCQjEK",
+        "task": null,
+        "content_correct": null,
+        "total": null,
+        "stop_type": null,
+        "text_preview": "",
+        "prompt_n": null,
+        "predicted_n": null,
+        "prompt_ms": null,
+        "predicted_ms": null,
+        "prompt_per_second": null,
+        "predicted_per_second": null,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "wall_s": null,
+        "first_token_s": null,
+        "spec_stats": [],
+        "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_ATTN_UBATCH=0 INFERSSD_AUDIT_LOGITS_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T193449Z-LCQjEK/logits.f32 INFERSSD_AUDIT_ROUTE_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T193449Z-LCQjEK/routes.bin INFERSSD_EXPERT_UBATCH=512 INFERSSD_FA_WHOLE_TILES=1 INFERSSD_PAIRED_PREFILL=wide INFERSSD_PAIR_FIRST=39 INFERSSD_PAIR_ROWS=512 INFERSSD_PREFILL_AUDIT_ROWS=512 INFERSSD_PREFILL_ORDER=gpu LLAMA_SPEC_CONF_LOG=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 INFERSSD_VRAM_PRIME_MIB=2816 INFERSSD_VRAM_WARM_FIRST_USE=0 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_FA_CPU_DECODE=1 LLAMA_SPEC_DIFF_ROLLBACK=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=0 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T193449Z-LCQjEK/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T193449Z-LCQjEK/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 4096 -b 2048 -ub 2048 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --device CUDA0 --split-mode none -ngl 9 -fa on",
+        "spec_type": null,
+        "prefill_read_bytes": 57040625664,
+        "prefill_events": 120,
+        "decode_read_bytes": 2602463232,
+        "decode_events": 160,
+        "decode_demand_bytes": 7213703168,
+        "decode_vram_hits": 154,
+        "decode_cache_hits": 457,
+        "other_place_events": 120,
+        "decode_tokens_seen": 4,
+        "prefetch_present": true,
+        "prefetch_topk": 8,
+        "prefetch_predicted": 936,
+        "prefetch_skip_vram": 140,
+        "prefetch_skip_cached": 147,
+        "prefetch_no_slot": 0,
+        "prefetch_issued": 334,
+        "prefetch_ready": 326,
+        "prefetch_cancelled": 8,
+        "prefetch_failed": 0,
+        "prefetch_carried": 83,
+        "prefetch_activated": 69,
+        "prefetch_hits": 240,
+        "prefetch_unused": 0,
+        "prefetch_declined": 315,
+        "prefetch_reader_bytes": 2464800768,
+        "prefetch_useful": 228,
+        "prefetch_timely": 159,
+        "prefetch_timely_share": 0.69737,
+        "prefetch_useful_per_issue": 0.68263,
+        "lookahead_reader_bytes": 0,
+        "lookahead_used_bytes": null,
+        "lookahead_used": null,
+        "lookahead_landed": null,
+        "prefill_total_read_bytes": 57040625664,
+        "expert_total_read_bytes": 62107889664,
+        "prefetch_ready_rate": 0.976,
+        "prefetch_hit_rate_issued": 0.7186,
+        "prefetch_no_slot_rate": 0.0,
+        "prefetch_reader_busy_s": 1.0,
+        "prefetch_spill_s": 0.018,
+        "prefetch_window_p50_ms": 6.25,
+        "decode_total_read_bytes": 5067264000,
+        "decode_total_gb_per_token": null,
+        "prefetch_amplification": 1.947,
+        "decode_wait_io_s": 0.63,
+        "decode_wait_io_ms_per_token": null,
+        "ram_cache_hits": 457,
+        "ram_cache_misses": 349,
+        "ram_cache_admitted_gb": 2.6,
+        "ram_cache_evictions": 675,
+        "ram_cache_pressure_stops": 0,
+        "ram_cache_prefill_hits": 794,
+        "ram_cache_prefill_hit_gb": 5.96,
+        "mem_available_min_gib": 12.25,
+        "vmhwm_max_gib": 17.14,
+        "proc_io_read_gb": 75.5,
+        "proc_io_minus_expert_gb": 13.391,
+        "proc_io_minus_telemetry_gb": 13.39,
+        "gpu_used_peak_mib": 5409
+      },
+      "route_sha": "87899d09fe2cbf28078ca2326f57941d7889b2f1b600334495914179cbe90128",
+      "startup": 10.088355779647827,
+      "total": 33.86891293525696
+    },
+    {
+      "name": "p04-multiturn-20261218T193524Z-QhS5yq",
+      "mode": "fallback",
+      "rows": 2048,
+      "micro": 512,
+      "events": [
+        {
+          "event": "decline",
+          "reason": "join",
+          "rows": "2048"
+        }
+      ],
+      "joins": [],
+      "counts": [
+        [
+          0,
+          2048
+        ],
+        [
+          1,
+          2048
+        ],
+        [
+          2,
+          2048
+        ],
+        [
+          3,
+          2048
+        ],
+        [
+          4,
+          2048
+        ],
+        [
+          5,
+          2048
+        ],
+        [
+          6,
+          2048
+        ],
+        [
+          7,
+          2048
+        ],
+        [
+          8,
+          2048
+        ],
+        [
+          9,
+          2048
+        ],
+        [
+          10,
+          2048
+        ],
+        [
+          11,
+          2048
+        ],
+        [
+          12,
+          2048
+        ],
+        [
+          13,
+          2048
+        ],
+        [
+          14,
+          2048
+        ],
+        [
+          15,
+          2048
+        ],
+        [
+          16,
+          2048
+        ],
+        [
+          17,
+          2048
+        ],
+        [
+          18,
+          2048
+        ],
+        [
+          19,
+          2048
+        ],
+        [
+          20,
+          2048
+        ],
+        [
+          21,
+          2048
+        ],
+        [
+          22,
+          2048
+        ],
+        [
+          23,
+          2034
+        ],
+        [
+          24,
+          1907
+        ],
+        [
+          25,
+          1780
+        ],
+        [
+          26,
+          1653
+        ],
+        [
+          27,
+          1526
+        ],
+        [
+          28,
+          1399
+        ],
+        [
+          29,
+          1272
+        ],
+        [
+          30,
+          1145
+        ],
+        [
+          31,
+          1018
+        ],
+        [
+          32,
+          891
+        ],
+        [
+          33,
+          764
+        ],
+        [
+          34,
+          637
+        ],
+        [
+          35,
+          510
+        ],
+        [
+          36,
+          383
+        ],
+        [
+          37,
+          256
+        ],
+        [
+          38,
+          129
+        ],
+        [
+          39,
+          1
+        ]
+      ],
+      "partitions": [],
+      "bootstrap_records": 80,
+      "gpu_routes": 386454,
+      "request_read": 53433790464,
+      "ttft": 21.353836565000165,
+      "wall": 23.661444557999857,
+      "pp": 95.92752525580165,
+      "tg": 2.1667908960113715,
+      "slots": 386454,
+      "unique_requests": 7951,
+      "resources": {
+        "run": "p04-multiturn-20261218T193524Z-QhS5yq",
+        "task": null,
+        "content_correct": null,
+        "total": null,
+        "stop_type": null,
+        "text_preview": "",
+        "prompt_n": null,
+        "predicted_n": null,
+        "prompt_ms": null,
+        "predicted_ms": null,
+        "prompt_per_second": null,
+        "predicted_per_second": null,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "wall_s": null,
+        "first_token_s": null,
+        "spec_stats": [],
+        "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_ATTN_UBATCH=0 INFERSSD_AUDIT_LOGITS_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T193524Z-QhS5yq/logits.f32 INFERSSD_AUDIT_ROUTE_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T193524Z-QhS5yq/routes.bin INFERSSD_EXPERT_UBATCH=512 INFERSSD_FA_WHOLE_TILES=1 INFERSSD_PAIRED_PREFILL=shared INFERSSD_PAIR_FIRST=39 INFERSSD_PAIR_ROWS=512 INFERSSD_PREFILL_AUDIT_ROWS=512 INFERSSD_PREFILL_ORDER=gpu LLAMA_SPEC_CONF_LOG=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 INFERSSD_VRAM_PRIME_MIB=2816 INFERSSD_VRAM_WARM_FIRST_USE=0 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_FA_CPU_DECODE=1 LLAMA_SPEC_DIFF_ROLLBACK=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=0 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T193524Z-QhS5yq/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T193524Z-QhS5yq/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 4096 -b 2048 -ub 2048 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --device CUDA0 --split-mode none -ngl 9 -fa on",
+        "spec_type": null,
+        "prefill_read_bytes": 57040625664,
+        "prefill_events": 120,
+        "decode_read_bytes": 2708271104,
+        "decode_events": 160,
+        "decode_demand_bytes": 7213703168,
+        "decode_vram_hits": 154,
+        "decode_cache_hits": 443,
+        "other_place_events": 120,
+        "decode_tokens_seen": 4,
+        "prefetch_present": true,
+        "prefetch_topk": 8,
+        "prefetch_predicted": 936,
+        "prefetch_skip_vram": 140,
+        "prefetch_skip_cached": 141,
+        "prefetch_no_slot": 0,
+        "prefetch_issued": 320,
+        "prefetch_ready": 310,
+        "prefetch_cancelled": 10,
+        "prefetch_failed": 0,
+        "prefetch_carried": 76,
+        "prefetch_activated": 63,
+        "prefetch_hits": 226,
+        "prefetch_unused": 0,
+        "prefetch_declined": 335,
+        "prefetch_reader_bytes": 2352893952,
+        "prefetch_useful": 216,
+        "prefetch_timely": 153,
+        "prefetch_timely_share": 0.70833,
+        "prefetch_useful_per_issue": 0.675,
+        "lookahead_reader_bytes": 0,
+        "lookahead_used_bytes": null,
+        "lookahead_used": null,
+        "lookahead_landed": null,
+        "prefill_total_read_bytes": 57040625664,
+        "expert_total_read_bytes": 62101790720,
+        "prefetch_ready_rate": 0.9688,
+        "prefetch_hit_rate_issued": 0.7063,
+        "prefetch_no_slot_rate": 0.0,
+        "prefetch_reader_busy_s": 0.95,
+        "prefetch_spill_s": 0.013,
+        "prefetch_window_p50_ms": 6.11,
+        "decode_total_read_bytes": 5061165056,
+        "decode_total_gb_per_token": null,
+        "prefetch_amplification": 1.869,
+        "decode_wait_io_s": 0.66,
+        "decode_wait_io_ms_per_token": null,
+        "ram_cache_hits": 443,
+        "ram_cache_misses": 363,
+        "ram_cache_admitted_gb": 2.71,
+        "ram_cache_evictions": 673,
+        "ram_cache_pressure_stops": 0,
+        "ram_cache_prefill_hits": 794,
+        "ram_cache_prefill_hit_gb": 5.96,
+        "mem_available_min_gib": 12.23,
+        "vmhwm_max_gib": 17.15,
+        "proc_io_read_gb": 75.49,
+        "proc_io_minus_expert_gb": 13.391,
+        "proc_io_minus_telemetry_gb": 13.39,
+        "gpu_used_peak_mib": 5493
+      },
+      "route_sha": "87899d09fe2cbf28078ca2326f57941d7889b2f1b600334495914179cbe90128",
+      "startup": 10.08278512954712,
+      "total": 33.88259673118591
+    }
+  ],
+  "comparisons": [
+    {
+      "shape": [],
+      "diff": {},
+      "logits": {
+        "ids_equal": true,
+        "top_equal": true,
+        "all_equal": true,
+        "rows": [
+          {
+            "i": 0,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "e7090317cd00eb7b5fdce52e231ec1811659a23d9612de8af370a7dcc2f8af6f",
+            "sha256_b": "e7090317cd00eb7b5fdce52e231ec1811659a23d9612de8af370a7dcc2f8af6f"
+          },
+          {
+            "i": 1,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "254d0e179f3455dd3f487825d65d37832aff24d4d2b16fade11c53646f7ea7c1",
+            "sha256_b": "254d0e179f3455dd3f487825d65d37832aff24d4d2b16fade11c53646f7ea7c1"
+          },
+          {
+            "i": 2,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "88584a6bda920f21af6b391b33338873f7f298ed706115c8d4f7f4c7e085058c",
+            "sha256_b": "88584a6bda920f21af6b391b33338873f7f298ed706115c8d4f7f4c7e085058c"
+          },
+          {
+            "i": 3,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "7cba5161fb47e2a545884809b935095dc4827a13fb80a8d54b1a43f24295a197",
+            "sha256_b": "7cba5161fb47e2a545884809b935095dc4827a13fb80a8d54b1a43f24295a197"
+          },
+          {
+            "i": 4,
+            "vocab": 129280,
+            "exact": true,
+            "sha256_a": "1ba7bd771d49e59c4b4ffbaa72ea545776de9f522d3f385bb310516958bca9ec",
+            "sha256_b": "1ba7bd771d49e59c4b4ffbaa72ea545776de9f522d3f385bb310516958bca9ec"
+          }
+        ]
+      }
+    }
+  ]
+}

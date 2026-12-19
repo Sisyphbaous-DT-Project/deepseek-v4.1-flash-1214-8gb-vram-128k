@@ -1,0 +1,2072 @@
+{
+  "runs": [
+    {
+      "name": "p04-multiturn-20261218T172635Z-KW5su3",
+      "events": [
+        {
+          "event": "submit",
+          "mode": "serial",
+          "rows": "2048",
+          "micro": "1024",
+          "paired": "31",
+          "nodes": "7918"
+        },
+        {
+          "event": "finish",
+          "status": "0",
+          "rows": "2048"
+        }
+      ],
+      "paired": [
+        {
+          "mode": "serial",
+          "layer": "0",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "1",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "2",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "3",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "4",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "5",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "6",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "7",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "8",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "9",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "10",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "11",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "12",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "13",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "14",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "15",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "16",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "17",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "18",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "19",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "20",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "21",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "22",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "23",
+          "a": "1010",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "24",
+          "a": "883",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "25",
+          "a": "756",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "26",
+          "a": "629",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "27",
+          "a": "502",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "28",
+          "a": "375",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "29",
+          "a": "248",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "serial",
+          "layer": "30",
+          "a": "121",
+          "b": "1024",
+          "ranks": "6"
+        }
+      ],
+      "routes": [
+        {
+          "layer": "0",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "325",
+          "union": "182",
+          "ids": "19b204f820234a10",
+          "weights": "5c0178304935aac8"
+        },
+        {
+          "layer": "0",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "337",
+          "union": "207",
+          "ids": "ab74aa89ee0b232e",
+          "weights": "f7ad240341fea1bc"
+        },
+        {
+          "layer": "1",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "335",
+          "union": "195",
+          "ids": "18a833d0d0c4d8b4",
+          "weights": "91d73a0a381d453d"
+        },
+        {
+          "layer": "1",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "355",
+          "union": "213",
+          "ids": "3a165adb3342cd8f",
+          "weights": "2b503049dd08f3e6"
+        },
+        {
+          "layer": "2",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "223",
+          "union": "141",
+          "ids": "0c1a52201878025d",
+          "weights": "e72d21690cdb8bbc"
+        },
+        {
+          "layer": "2",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "233",
+          "union": "141",
+          "ids": "34e6fa18e01bb2d1",
+          "weights": "ea6b7a91fbed6452"
+        },
+        {
+          "layer": "3",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "267",
+          "union": "167",
+          "ids": "b443fee261d6aa54",
+          "weights": "2bfbd8a2154a6e0f"
+        },
+        {
+          "layer": "3",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "259",
+          "union": "158",
+          "ids": "306285909b39f11e",
+          "weights": "20e04b761ab14cae"
+        },
+        {
+          "layer": "4",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "256",
+          "union": "168",
+          "ids": "e49e49b422aaadad",
+          "weights": "994b9b8bb2b0e133"
+        },
+        {
+          "layer": "4",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "241",
+          "union": "150",
+          "ids": "933c8d3a11fa8d69",
+          "weights": "3b97873ce5a680e8"
+        },
+        {
+          "layer": "5",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "288",
+          "union": "179",
+          "ids": "d10a4f22941476e6",
+          "weights": "c5f8206af58161c3"
+        },
+        {
+          "layer": "5",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "277",
+          "union": "167",
+          "ids": "fe057ed412c4ef50",
+          "weights": "bb6aa203c3d8f21e"
+        },
+        {
+          "layer": "6",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "229",
+          "union": "140",
+          "ids": "d55338bea574f649",
+          "weights": "9770cdd4e79017de"
+        },
+        {
+          "layer": "6",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "236",
+          "union": "151",
+          "ids": "f69cc1846f156107",
+          "weights": "e69c9faf66689bb8"
+        },
+        {
+          "layer": "7",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "284",
+          "union": "179",
+          "ids": "6bedb0668f5340a4",
+          "weights": "80f74a87b7c912de"
+        },
+        {
+          "layer": "7",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "304",
+          "union": "186",
+          "ids": "a03aaeb7e17d30be",
+          "weights": "bbf228e53c8b0f15"
+        },
+        {
+          "layer": "8",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "223",
+          "union": "141",
+          "ids": "eef9680f07367633",
+          "weights": "2b02226ed03ec5af"
+        },
+        {
+          "layer": "8",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "237",
+          "union": "150",
+          "ids": "0a6295903624cfbb",
+          "weights": "1a52c2914657af42"
+        },
+        {
+          "layer": "9",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "261",
+          "union": "163",
+          "ids": "750acc7a1431b3d2",
+          "weights": "68586c52abbf61b1"
+        },
+        {
+          "layer": "9",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "233",
+          "union": "145",
+          "ids": "2893ced6c9cf1cd1",
+          "weights": "55a848e33d843d5f"
+        },
+        {
+          "layer": "10",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "230",
+          "union": "147",
+          "ids": "9cceb68155854caf",
+          "weights": "b3e626c07699e8cd"
+        },
+        {
+          "layer": "10",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "204",
+          "union": "126",
+          "ids": "1a26f7090ea113ba",
+          "weights": "15243beae0097549"
+        },
+        {
+          "layer": "11",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "259",
+          "union": "167",
+          "ids": "00ed9741cc65ee22",
+          "weights": "c4054950ae8c128d"
+        },
+        {
+          "layer": "11",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "227",
+          "union": "142",
+          "ids": "dcd481b87293812e",
+          "weights": "f5de5a4bfb8b9406"
+        },
+        {
+          "layer": "12",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "292",
+          "union": "185",
+          "ids": "3842812f5e8307b0",
+          "weights": "14c264ec1ab88a3a"
+        },
+        {
+          "layer": "12",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "265",
+          "union": "163",
+          "ids": "92ba862842ce3d37",
+          "weights": "d211fc4dc14c4c0f"
+        },
+        {
+          "layer": "13",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "356",
+          "union": "217",
+          "ids": "f69091a0afa4a637",
+          "weights": "cc62f44fdb1472e2"
+        },
+        {
+          "layer": "13",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "339",
+          "union": "206",
+          "ids": "7d70765514e6961e",
+          "weights": "aa6272c4dc90a859"
+        },
+        {
+          "layer": "14",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "251",
+          "union": "155",
+          "ids": "bdf73168a3abb584",
+          "weights": "53cde7c64b3a71db"
+        },
+        {
+          "layer": "14",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "241",
+          "union": "150",
+          "ids": "ac8e781242523433",
+          "weights": "62dbf88ea81b3854"
+        },
+        {
+          "layer": "15",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "320",
+          "union": "189",
+          "ids": "4aea894d350ace8e",
+          "weights": "d1673cd789231515"
+        },
+        {
+          "layer": "15",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "318",
+          "union": "190",
+          "ids": "962129644f80c377",
+          "weights": "35574fa5b2448bee"
+        },
+        {
+          "layer": "16",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "263",
+          "union": "166",
+          "ids": "1e888ec4e7201b72",
+          "weights": "c918d59e098b72c2"
+        },
+        {
+          "layer": "16",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "261",
+          "union": "158",
+          "ids": "d40ca3aea1f34820",
+          "weights": "f5b9d596cfd60f78"
+        },
+        {
+          "layer": "17",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "349",
+          "union": "214",
+          "ids": "76038b11cdfe3543",
+          "weights": "0860ec195a90b7db"
+        },
+        {
+          "layer": "17",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "350",
+          "union": "206",
+          "ids": "c84eb5f17c266420",
+          "weights": "be2934f4f5c91561"
+        },
+        {
+          "layer": "18",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "288",
+          "union": "173",
+          "ids": "b1393903e661ba61",
+          "weights": "e9936c3889d0c36f"
+        },
+        {
+          "layer": "18",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "303",
+          "union": "177",
+          "ids": "e475f77cff153510",
+          "weights": "443729fd8a374670"
+        },
+        {
+          "layer": "19",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "420",
+          "union": "249",
+          "ids": "deb08e9c07e3744e",
+          "weights": "76cd4721567b425a"
+        },
+        {
+          "layer": "19",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "420",
+          "union": "249",
+          "ids": "4f8c3a75b168aa70",
+          "weights": "2d1a85295a8ae796"
+        },
+        {
+          "layer": "20",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "222",
+          "union": "145",
+          "ids": "3902b8b9421ec513",
+          "weights": "26e60f35e64700bf"
+        },
+        {
+          "layer": "20",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "211",
+          "union": "140",
+          "ids": "eeb8af5043f5db79",
+          "weights": "c769da11745dd708"
+        },
+        {
+          "layer": "21",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "244",
+          "union": "158",
+          "ids": "56d5c6c6e7b3c967",
+          "weights": "14e9fb12b1e9bbcf"
+        },
+        {
+          "layer": "21",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "236",
+          "union": "154",
+          "ids": "2e66d795721d2058",
+          "weights": "1886d125e12b3ac5"
+        },
+        {
+          "layer": "22",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "290",
+          "union": "181",
+          "ids": "6a83db5a5061d9f1",
+          "weights": "42592310a1843687"
+        },
+        {
+          "layer": "22",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "301",
+          "union": "185",
+          "ids": "e704949906660fae",
+          "weights": "e777371ec90a38fa"
+        },
+        {
+          "layer": "23",
+          "rows": "1010",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6060",
+          "separate": "346",
+          "union": "206",
+          "ids": "1f37df24a5fff3c3",
+          "weights": "ae5f6c545517056b"
+        },
+        {
+          "layer": "23",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "346",
+          "union": "216",
+          "ids": "cf864c50ccfce0f3",
+          "weights": "618b53247a893168"
+        },
+        {
+          "layer": "24",
+          "rows": "883",
+          "tile": "512",
+          "ranks": "6",
+          "live": "5298",
+          "separate": "273",
+          "union": "168",
+          "ids": "37dd178690785b3f",
+          "weights": "92516374af9efd0b"
+        },
+        {
+          "layer": "24",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "307",
+          "union": "189",
+          "ids": "cace91a209ca43e5",
+          "weights": "9421a07ae0109313"
+        },
+        {
+          "layer": "25",
+          "rows": "756",
+          "tile": "512",
+          "ranks": "6",
+          "live": "4536",
+          "separate": "337",
+          "union": "203",
+          "ids": "7f8dcea152354438",
+          "weights": "a8f6922842775e39"
+        },
+        {
+          "layer": "25",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "393",
+          "union": "232",
+          "ids": "3564ec5cb0f6591c",
+          "weights": "79bca5220af07239"
+        },
+        {
+          "layer": "26",
+          "rows": "629",
+          "tile": "512",
+          "ranks": "6",
+          "live": "3774",
+          "separate": "262",
+          "union": "176",
+          "ids": "c31f1270b63288b0",
+          "weights": "b4d4e047c46c9b2b"
+        },
+        {
+          "layer": "26",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "342",
+          "union": "205",
+          "ids": "929940a0ea92dea8",
+          "weights": "896633e956ea640b"
+        },
+        {
+          "layer": "27",
+          "rows": "502",
+          "tile": "512",
+          "ranks": "6",
+          "live": "3012",
+          "separate": "210",
+          "union": "210",
+          "ids": "91b2f4e1eb7306d6",
+          "weights": "2cdc6b48d37dd2b8"
+        },
+        {
+          "layer": "27",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "413",
+          "union": "241",
+          "ids": "8e2d710ada5bac17",
+          "weights": "f311cad9bf0f3303"
+        },
+        {
+          "layer": "28",
+          "rows": "375",
+          "tile": "512",
+          "ranks": "6",
+          "live": "2250",
+          "separate": "139",
+          "union": "139",
+          "ids": "a66037f390dcc324",
+          "weights": "f36c0212e55c66fb"
+        },
+        {
+          "layer": "28",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "329",
+          "union": "201",
+          "ids": "6179e470634d4114",
+          "weights": "6bd292f4ca67a7cf"
+        },
+        {
+          "layer": "29",
+          "rows": "248",
+          "tile": "512",
+          "ranks": "6",
+          "live": "1488",
+          "separate": "134",
+          "union": "134",
+          "ids": "7bf0d6caac19b303",
+          "weights": "695304ccd80d2355"
+        },
+        {
+          "layer": "29",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "341",
+          "union": "208",
+          "ids": "70f6a1e27f32f493",
+          "weights": "95562c69a62cdbd2"
+        },
+        {
+          "layer": "30",
+          "rows": "121",
+          "tile": "512",
+          "ranks": "6",
+          "live": "726",
+          "separate": "97",
+          "union": "97",
+          "ids": "4950fd473a84bdd9",
+          "weights": "d58f8ded37790da7"
+        },
+        {
+          "layer": "30",
+          "rows": "1024",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6144",
+          "separate": "341",
+          "union": "207",
+          "ids": "e1fdc890af4bfdef",
+          "weights": "d3d20a2e4032d249"
+        },
+        {
+          "layer": "31",
+          "rows": "1018",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6108",
+          "separate": "371",
+          "union": "221",
+          "ids": "ee98892c9eaff7e1",
+          "weights": "e8a2223c74597ad4"
+        },
+        {
+          "layer": "32",
+          "rows": "891",
+          "tile": "512",
+          "ranks": "6",
+          "live": "5346",
+          "separate": "321",
+          "union": "199",
+          "ids": "8261f2007830c71c",
+          "weights": "7b543636b44d9941"
+        },
+        {
+          "layer": "33",
+          "rows": "764",
+          "tile": "512",
+          "ranks": "6",
+          "live": "4584",
+          "separate": "323",
+          "union": "203",
+          "ids": "336b7125ca6372b2",
+          "weights": "c4091d58cfa0f4e8"
+        },
+        {
+          "layer": "34",
+          "rows": "637",
+          "tile": "512",
+          "ranks": "6",
+          "live": "3822",
+          "separate": "298",
+          "union": "193",
+          "ids": "3d2efb96c0f711a5",
+          "weights": "ca4ff01f7a1f4b3b"
+        },
+        {
+          "layer": "35",
+          "rows": "510",
+          "tile": "512",
+          "ranks": "6",
+          "live": "3060",
+          "separate": "162",
+          "union": "162",
+          "ids": "bebfc20943762ad9",
+          "weights": "3d7afc98973a9bd8"
+        },
+        {
+          "layer": "36",
+          "rows": "383",
+          "tile": "512",
+          "ranks": "6",
+          "live": "2298",
+          "separate": "113",
+          "union": "113",
+          "ids": "f40a34bebc38ab4d",
+          "weights": "1d1c1be8c0646ed7"
+        },
+        {
+          "layer": "37",
+          "rows": "256",
+          "tile": "512",
+          "ranks": "6",
+          "live": "1536",
+          "separate": "130",
+          "union": "130",
+          "ids": "4f3accf8ad45f5c9",
+          "weights": "ca9111dda8212483"
+        },
+        {
+          "layer": "38",
+          "rows": "129",
+          "tile": "512",
+          "ranks": "6",
+          "live": "774",
+          "separate": "136",
+          "union": "136",
+          "ids": "80916ec2d5f14abf",
+          "weights": "cdfd16579f2a6acf"
+        },
+        {
+          "layer": "39",
+          "rows": "1",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6",
+          "separate": "6",
+          "union": "6",
+          "ids": "e80ae4ad7a084bcd",
+          "weights": "7b3bad1284a849b4"
+        }
+      ],
+      "window": {
+        "rows": 2048,
+        "cases": {
+          "root": {
+            "tokens": [
+              1646,
+              58,
+              15,
+              1002,
+              31
+            ],
+            "text": " QX-17=",
+            "cache_n": 0,
+            "prompt_n": 2048,
+            "predicted_n": 5,
+            "draft_n": null,
+            "draft_n_accepted": null,
+            "id_slot": 0,
+            "tokens_cached": 2052,
+            "stop_type": "limit",
+            "first_token_s": 31.830707595000604,
+            "wall_s": 34.09892252900045,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 2048,
+              "prompt_ms": 31824.888,
+              "prompt_per_token_ms": 15.53949609375,
+              "prompt_per_second": 64.3521510586306,
+              "predicted_n": 5,
+              "predicted_ms": 2267.974,
+              "predicted_per_token_ms": 453.5948,
+              "predicted_per_second": 2.2046108112350495
+            }
+          }
+        },
+        "actions": {},
+        "records": [
+          {
+            "name": "early",
+            "key": "QX-17",
+            "value": "662141",
+            "start": 102,
+            "end": 117
+          },
+          {
+            "name": "boundary",
+            "key": "QX-34",
+            "value": "322526",
+            "start": 508,
+            "end": 523
+          },
+          {
+            "name": "middle",
+            "key": "QX-51",
+            "value": "207855",
+            "start": 1024,
+            "end": 1039
+          },
+          {
+            "name": "late",
+            "key": "QX-68",
+            "value": "295046",
+            "start": 1945,
+            "end": 1960
+          }
+        ]
+      },
+      "statistics": {
+        "run": "p04-multiturn-20261218T172635Z-KW5su3",
+        "task": null,
+        "content_correct": null,
+        "total": null,
+        "stop_type": null,
+        "text_preview": "",
+        "prompt_n": null,
+        "predicted_n": null,
+        "prompt_ms": null,
+        "predicted_ms": null,
+        "prompt_per_second": null,
+        "predicted_per_second": null,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "wall_s": null,
+        "first_token_s": null,
+        "spec_stats": [],
+        "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_ATTN_UBATCH=0 INFERSSD_AUDIT_LOGITS_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T172635Z-KW5su3/logits.f32 INFERSSD_FA_WHOLE_TILES=1 INFERSSD_PAIRED_PREFILL=serial INFERSSD_PAIR_ROWS=1024 INFERSSD_PREFILL_AUDIT_ROWS=512 LLAMA_SPEC_CONF_LOG=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 INFERSSD_VRAM_PRIME_MIB=2816 INFERSSD_VRAM_WARM_FIRST_USE=0 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_FA_CPU_DECODE=1 LLAMA_SPEC_DIFF_ROLLBACK=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=0 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T172635Z-KW5su3/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T172635Z-KW5su3/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 4096 -b 2048 -ub 2048 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --device CUDA0 --split-mode none -ngl 9 -fa on",
+        "spec_type": null,
+        "prefill_read_bytes": 85344034816,
+        "prefill_events": 151,
+        "decode_read_bytes": 2560901120,
+        "decode_events": 160,
+        "decode_demand_bytes": 7213744128,
+        "decode_vram_hits": 164,
+        "decode_cache_hits": 453,
+        "other_place_events": 151,
+        "decode_tokens_seen": 4,
+        "prefetch_present": true,
+        "prefetch_topk": 8,
+        "prefetch_predicted": 936,
+        "prefetch_skip_vram": 133,
+        "prefetch_skip_cached": 159,
+        "prefetch_no_slot": 0,
+        "prefetch_issued": 348,
+        "prefetch_ready": 332,
+        "prefetch_cancelled": 16,
+        "prefetch_failed": 0,
+        "prefetch_carried": 86,
+        "prefetch_activated": 64,
+        "prefetch_hits": 236,
+        "prefetch_unused": 0,
+        "prefetch_declined": 296,
+        "prefetch_reader_bytes": 2519322624,
+        "prefetch_useful": 227,
+        "prefetch_timely": 163,
+        "prefetch_timely_share": 0.71806,
+        "prefetch_useful_per_issue": 0.6523,
+        "lookahead_reader_bytes": 0,
+        "lookahead_used_bytes": null,
+        "lookahead_used": null,
+        "lookahead_landed": null,
+        "prefill_total_read_bytes": 85344034816,
+        "expert_total_read_bytes": 90424258560,
+        "prefetch_ready_rate": 0.954,
+        "prefetch_hit_rate_issued": 0.6782,
+        "prefetch_no_slot_rate": 0.0,
+        "prefetch_reader_busy_s": 1.02,
+        "prefetch_spill_s": 0.03,
+        "prefetch_window_p50_ms": 6.11,
+        "decode_total_read_bytes": 5080223744,
+        "decode_total_gb_per_token": null,
+        "prefetch_amplification": 1.984,
+        "decode_wait_io_s": 0.59,
+        "decode_wait_io_ms_per_token": null,
+        "ram_cache_hits": 453,
+        "ram_cache_misses": 343,
+        "ram_cache_admitted_gb": 2.56,
+        "ram_cache_evictions": 675,
+        "ram_cache_pressure_stops": 0,
+        "ram_cache_prefill_hits": 1232,
+        "ram_cache_prefill_hit_gb": 9.12,
+        "mem_available_min_gib": 12.25,
+        "vmhwm_max_gib": 17.12,
+        "proc_io_read_gb": 103.82,
+        "proc_io_minus_expert_gb": 13.391,
+        "proc_io_minus_telemetry_gb": 13.39,
+        "gpu_used_peak_mib": 5476
+      },
+      "launch_s": 11.096364259719849,
+      "total_s": 45.34505534172058,
+      "ssd_routes": 342198,
+      "slots": 386454,
+      "unions": 12310,
+      "io_s": 11.472283,
+      "gpu_nontransient_only": 0,
+      "gpu_routes_including_transient": 341595,
+      "prefill_main_read": 81737199616
+    },
+    {
+      "name": "p04-multiturn-20261218T172722Z-tnMt4l",
+      "events": [
+        {
+          "event": "submit",
+          "mode": "shared",
+          "rows": "2048",
+          "micro": "1024",
+          "paired": "31",
+          "nodes": "8290"
+        },
+        {
+          "event": "finish",
+          "status": "0",
+          "rows": "2048"
+        }
+      ],
+      "paired": [
+        {
+          "mode": "shared",
+          "layer": "0",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "1",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "2",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "3",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "4",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "5",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "6",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "7",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "8",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "9",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "10",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "11",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "12",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "13",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "14",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "15",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "16",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "17",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "18",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "19",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "20",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "21",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "22",
+          "a": "1024",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "23",
+          "a": "1010",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "24",
+          "a": "883",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "25",
+          "a": "756",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "26",
+          "a": "629",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "27",
+          "a": "502",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "28",
+          "a": "375",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "29",
+          "a": "248",
+          "b": "1024",
+          "ranks": "6"
+        },
+        {
+          "mode": "shared",
+          "layer": "30",
+          "a": "121",
+          "b": "1024",
+          "ranks": "6"
+        }
+      ],
+      "routes": [
+        {
+          "layer": "0",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "662",
+          "union": "230",
+          "ids": "4de7882eef40b703",
+          "weights": "19ea1dbe7578136d"
+        },
+        {
+          "layer": "1",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "692",
+          "union": "237",
+          "ids": "6b0f0f7d8003d6a3",
+          "weights": "a14d0579e8b3abd8"
+        },
+        {
+          "layer": "2",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "457",
+          "union": "177",
+          "ids": "ab82fc279ce4f118",
+          "weights": "e6decd0dccf27143"
+        },
+        {
+          "layer": "3",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "528",
+          "union": "196",
+          "ids": "ef28bae372b80767",
+          "weights": "901ffeaf4aa542ea"
+        },
+        {
+          "layer": "4",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "497",
+          "union": "196",
+          "ids": "68e4741bf84e95bc",
+          "weights": "27f8f794f8d1b585"
+        },
+        {
+          "layer": "5",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "569",
+          "union": "214",
+          "ids": "ec9b7fc8c471b0fa",
+          "weights": "cc91ab8ff57674f3"
+        },
+        {
+          "layer": "6",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "469",
+          "union": "180",
+          "ids": "7c73a62f8f07f754",
+          "weights": "bf740cc8604c1c95"
+        },
+        {
+          "layer": "7",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "588",
+          "union": "216",
+          "ids": "69ce4cb0188e5676",
+          "weights": "e883b12f2d1b666d"
+        },
+        {
+          "layer": "8",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "462",
+          "union": "184",
+          "ids": "b7075c5992baf192",
+          "weights": "8925e720dd460731"
+        },
+        {
+          "layer": "9",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "492",
+          "union": "189",
+          "ids": "40c2885836c88d41",
+          "weights": "a889d263a2770ff8"
+        },
+        {
+          "layer": "10",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "424",
+          "union": "165",
+          "ids": "f2cd6f2a20a17c2c",
+          "weights": "8f8dfbdda2bd1ff2"
+        },
+        {
+          "layer": "11",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "493",
+          "union": "191",
+          "ids": "18c711932f8a537d",
+          "weights": "e95d9a19912681ff"
+        },
+        {
+          "layer": "12",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "549",
+          "union": "199",
+          "ids": "cfc99e65914151f8",
+          "weights": "a1e792625211c4d1"
+        },
+        {
+          "layer": "13",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "678",
+          "union": "237",
+          "ids": "b7aa5ca2b9f1db96",
+          "weights": "39dc11072fbc499c"
+        },
+        {
+          "layer": "14",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "488",
+          "union": "183",
+          "ids": "11f3991d4e3f9572",
+          "weights": "14473e6499a99504"
+        },
+        {
+          "layer": "15",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "636",
+          "union": "225",
+          "ids": "3e9bf8186aeebd74",
+          "weights": "db39dd38c4b2a2d5"
+        },
+        {
+          "layer": "16",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "515",
+          "union": "190",
+          "ids": "d1bb957c541d994e",
+          "weights": "0e78d008c1c40c46"
+        },
+        {
+          "layer": "17",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "698",
+          "union": "238",
+          "ids": "f47f9acfd18bdf90",
+          "weights": "da38fc1d08ffdfdf"
+        },
+        {
+          "layer": "18",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "594",
+          "union": "200",
+          "ids": "46f9579e553218bc",
+          "weights": "fcfa1639e29cc2ea"
+        },
+        {
+          "layer": "19",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "848",
+          "union": "280",
+          "ids": "f77a242b69b1b8d3",
+          "weights": "26c4e2b7cea1c141"
+        },
+        {
+          "layer": "20",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "442",
+          "union": "182",
+          "ids": "bfedf75919d8c7d0",
+          "weights": "78c059925f7b6c6c"
+        },
+        {
+          "layer": "21",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "489",
+          "union": "203",
+          "ids": "c3d035d550177020",
+          "weights": "6f9ad61859018628"
+        },
+        {
+          "layer": "22",
+          "rows": "2048",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12288",
+          "separate": "585",
+          "union": "218",
+          "ids": "431f550ec1859e74",
+          "weights": "8c7b81fa5f612719"
+        },
+        {
+          "layer": "23",
+          "rows": "2034",
+          "tile": "512",
+          "ranks": "6",
+          "live": "12204",
+          "separate": "694",
+          "union": "249",
+          "ids": "3d0afc20e3839f71",
+          "weights": "31d5883064fd1f1e"
+        },
+        {
+          "layer": "24",
+          "rows": "1907",
+          "tile": "512",
+          "ranks": "6",
+          "live": "11442",
+          "separate": "609",
+          "union": "213",
+          "ids": "5ceca4ef0f8559cf",
+          "weights": "fd9bd3b176823f3a"
+        },
+        {
+          "layer": "25",
+          "rows": "1780",
+          "tile": "512",
+          "ranks": "6",
+          "live": "10680",
+          "separate": "739",
+          "union": "255",
+          "ids": "be48b40347c7ef80",
+          "weights": "0455e09a80a832fa"
+        },
+        {
+          "layer": "26",
+          "rows": "1653",
+          "tile": "512",
+          "ranks": "6",
+          "live": "9918",
+          "separate": "617",
+          "union": "232",
+          "ids": "1229f4ac53336113",
+          "weights": "c977d946808eac75"
+        },
+        {
+          "layer": "27",
+          "rows": "1526",
+          "tile": "512",
+          "ranks": "6",
+          "live": "9156",
+          "separate": "618",
+          "union": "253",
+          "ids": "8868a942c7707eef",
+          "weights": "883c04989bff0cc6"
+        },
+        {
+          "layer": "28",
+          "rows": "1399",
+          "tile": "512",
+          "ranks": "6",
+          "live": "8394",
+          "separate": "502",
+          "union": "221",
+          "ids": "71cc5f41780cb342",
+          "weights": "6c2d8fa3be89ec1d"
+        },
+        {
+          "layer": "29",
+          "rows": "1272",
+          "tile": "512",
+          "ranks": "6",
+          "live": "7632",
+          "separate": "488",
+          "union": "219",
+          "ids": "d743f109feefd05f",
+          "weights": "82dcfe924a322d99"
+        },
+        {
+          "layer": "30",
+          "rows": "1145",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6870",
+          "separate": "458",
+          "union": "212",
+          "ids": "e905730a96d65a86",
+          "weights": "94a1bccd771bdded"
+        },
+        {
+          "layer": "31",
+          "rows": "1018",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6108",
+          "separate": "371",
+          "union": "216",
+          "ids": "fec505c2ded28f39",
+          "weights": "775a39f883bdec5c"
+        },
+        {
+          "layer": "32",
+          "rows": "891",
+          "tile": "512",
+          "ranks": "6",
+          "live": "5346",
+          "separate": "331",
+          "union": "201",
+          "ids": "afd2a92f7b7492e2",
+          "weights": "9726cd87737692d2"
+        },
+        {
+          "layer": "33",
+          "rows": "764",
+          "tile": "512",
+          "ranks": "6",
+          "live": "4584",
+          "separate": "326",
+          "union": "205",
+          "ids": "1027ede380075ae2",
+          "weights": "5c5f2515650960b8"
+        },
+        {
+          "layer": "34",
+          "rows": "637",
+          "tile": "512",
+          "ranks": "6",
+          "live": "3822",
+          "separate": "303",
+          "union": "204",
+          "ids": "5a0fa187f01285e0",
+          "weights": "bf1679275bf43aec"
+        },
+        {
+          "layer": "35",
+          "rows": "510",
+          "tile": "512",
+          "ranks": "6",
+          "live": "3060",
+          "separate": "170",
+          "union": "170",
+          "ids": "c3169a3837a7ab0a",
+          "weights": "5cc6d5937ecc1f99"
+        },
+        {
+          "layer": "36",
+          "rows": "383",
+          "tile": "512",
+          "ranks": "6",
+          "live": "2298",
+          "separate": "119",
+          "union": "119",
+          "ids": "5c4e55018f997ea6",
+          "weights": "1d6c18390d11fe51"
+        },
+        {
+          "layer": "37",
+          "rows": "256",
+          "tile": "512",
+          "ranks": "6",
+          "live": "1536",
+          "separate": "133",
+          "union": "133",
+          "ids": "22a48a306438bedc",
+          "weights": "7fa0686d1018f2d7"
+        },
+        {
+          "layer": "38",
+          "rows": "129",
+          "tile": "512",
+          "ranks": "6",
+          "live": "774",
+          "separate": "135",
+          "union": "135",
+          "ids": "1341ab78d861a744",
+          "weights": "08579cf3a6e08473"
+        },
+        {
+          "layer": "39",
+          "rows": "1",
+          "tile": "512",
+          "ranks": "6",
+          "live": "6",
+          "separate": "6",
+          "union": "6",
+          "ids": "92dc96aefc5ed1a9",
+          "weights": "ec016f42e67159f7"
+        }
+      ],
+      "window": {
+        "rows": 2048,
+        "cases": {
+          "root": {
+            "tokens": [
+              1646,
+              58,
+              15,
+              1002,
+              31
+            ],
+            "text": " QX-17=",
+            "cache_n": 0,
+            "prompt_n": 2048,
+            "predicted_n": 5,
+            "draft_n": null,
+            "draft_n_accepted": null,
+            "id_slot": 0,
+            "tokens_cached": 2052,
+            "stop_type": "limit",
+            "first_token_s": 21.522808485000496,
+            "wall_s": 23.72861888100033,
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 2048,
+              "prompt_ms": 21518.679,
+              "prompt_per_token_ms": 10.50716748046875,
+              "prompt_per_second": 95.1731284248443,
+              "predicted_n": 5,
+              "predicted_ms": 2205.199,
+              "predicted_per_token_ms": 441.0398,
+              "predicted_per_second": 2.267369067372151
+            }
+          }
+        },
+        "actions": {},
+        "records": [
+          {
+            "name": "early",
+            "key": "QX-17",
+            "value": "662141",
+            "start": 102,
+            "end": 117
+          },
+          {
+            "name": "boundary",
+            "key": "QX-34",
+            "value": "322526",
+            "start": 508,
+            "end": 523
+          },
+          {
+            "name": "middle",
+            "key": "QX-51",
+            "value": "207855",
+            "start": 1024,
+            "end": 1039
+          },
+          {
+            "name": "late",
+            "key": "QX-68",
+            "value": "295046",
+            "start": 1945,
+            "end": 1960
+          }
+        ]
+      },
+      "statistics": {
+        "run": "p04-multiturn-20261218T172722Z-tnMt4l",
+        "task": null,
+        "content_correct": null,
+        "total": null,
+        "stop_type": null,
+        "text_preview": "",
+        "prompt_n": null,
+        "predicted_n": null,
+        "prompt_ms": null,
+        "predicted_ms": null,
+        "prompt_per_second": null,
+        "predicted_per_second": null,
+        "draft_n": null,
+        "draft_n_accepted": null,
+        "wall_s": null,
+        "first_token_s": null,
+        "spec_stats": [],
+        "command": "env LD_LIBRARY_PATH=/home/user/ds1214-lab/cuda-12.9.1/lib:/usr/lib/wsl/lib INFERSSD_ATTN_UBATCH=0 INFERSSD_AUDIT_LOGITS_PATH=/data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T172722Z-tnMt4l/logits.f32 INFERSSD_FA_WHOLE_TILES=1 INFERSSD_PAIRED_PREFILL=shared INFERSSD_PAIR_ROWS=1024 INFERSSD_PREFILL_AUDIT_ROWS=512 LLAMA_SPEC_CONF_LOG=1 INFERSSD_P02_REQUEST_LAYERS=20 INFERSSD_P02_REQUEST_GPU=1 LLAMA_GRAPH_REUSE_DISABLE=1 INFERSSD_VRAM_PRIME_MIB=2816 INFERSSD_VRAM_WARM_FIRST_USE=0 INFERSSD_VRAM_UPLOAD_BATCH=1 INFERSSD_FA_CPU_DECODE=1 LLAMA_SPEC_DIFF_ROLLBACK=1 LLAMA_SPEC_AUDIT=1 GGML_FA_SPARSE_IDX=0 /home/user/ds1214-lab/p01-paired/build-linux-cuda/bin/inferssd-server -m /home/user/models/ds1214/UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf --ssd-settings /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T172722Z-tnMt4l/settings.ssd --ssd-telemetry /data/ds1214/benchmarks/wsl-baseline/p04-multiturn-20261218T172722Z-tnMt4l/telemetry.jsonl --host 127.0.0.1 --port 18821 -np 1 -c 4096 -b 2048 -ub 2048 -t 10 -tb 10 --mmap --defer-experts --no-repack --no-warmup --fit off --cache-ram 0 --device CUDA0 --split-mode none -ngl 9 -fa on",
+        "spec_type": null,
+        "prefill_read_bytes": 57194823680,
+        "prefill_events": 120,
+        "decode_read_bytes": 2475069440,
+        "decode_events": 160,
+        "decode_demand_bytes": 7213641728,
+        "decode_vram_hits": 159,
+        "decode_cache_hits": 469,
+        "other_place_events": 120,
+        "decode_tokens_seen": 4,
+        "prefetch_present": true,
+        "prefetch_topk": 8,
+        "prefetch_predicted": 936,
+        "prefetch_skip_vram": 129,
+        "prefetch_skip_cached": 146,
+        "prefetch_no_slot": 0,
+        "prefetch_issued": 343,
+        "prefetch_ready": 330,
+        "prefetch_cancelled": 13,
+        "prefetch_failed": 0,
+        "prefetch_carried": 90,
+        "prefetch_activated": 73,
+        "prefetch_hits": 251,
+        "prefetch_unused": 0,
+        "prefetch_declined": 318,
+        "prefetch_reader_bytes": 2514554880,
+        "prefetch_useful": 242,
+        "prefetch_timely": 169,
+        "prefetch_timely_share": 0.69835,
+        "prefetch_useful_per_issue": 0.70554,
+        "lookahead_reader_bytes": 0,
+        "lookahead_used_bytes": null,
+        "lookahead_used": null,
+        "lookahead_landed": null,
+        "prefill_total_read_bytes": 57194823680,
+        "expert_total_read_bytes": 62184448000,
+        "prefetch_ready_rate": 0.9621,
+        "prefetch_hit_rate_issued": 0.7318,
+        "prefetch_no_slot_rate": 0.0,
+        "prefetch_reader_busy_s": 1.0,
+        "prefetch_spill_s": 0.022,
+        "prefetch_window_p50_ms": 5.98,
+        "decode_total_read_bytes": 4989624320,
+        "decode_total_gb_per_token": null,
+        "prefetch_amplification": 2.016,
+        "decode_wait_io_s": 0.59,
+        "decode_wait_io_ms_per_token": null,
+        "ram_cache_hits": 469,
+        "ram_cache_misses": 332,
+        "ram_cache_admitted_gb": 2.48,
+        "ram_cache_evictions": 662,
+        "ram_cache_pressure_stops": 0,
+        "ram_cache_prefill_hits": 800,
+        "ram_cache_prefill_hit_gb": 6.0,
+        "mem_available_min_gib": 12.25,
+        "vmhwm_max_gib": 17.12,
+        "proc_io_read_gb": 75.58,
+        "proc_io_minus_expert_gb": 13.391,
+        "proc_io_minus_telemetry_gb": 13.39,
+        "gpu_used_peak_mib": 5486
+      },
+      "launch_s": 10.088803052902222,
+      "total_s": 33.949936866760254,
+      "ssd_routes": 341839,
+      "slots": 386454,
+      "unions": 7973,
+      "io_s": 7.629947,
+      "gpu_nontransient_only": 0,
+      "gpu_routes_including_transient": 358320,
+      "prefill_main_read": 53588000768
+    }
+  ],
+  "compare": {
+    "ids_equal": true,
+    "top_equal": false,
+    "all_equal": false,
+    "rows": [
+      {
+        "i": 0,
+        "vocab": 129280,
+        "exact": false,
+        "sha256_a": "e04edfcf5489d3a65e5217527f5162c46e5e36615adeb7cc5d377bf130bd1ae5",
+        "sha256_b": "62b613bd54f76dd6baf57369c3aa7d6d9644e6ada0676431b227925278f2e0fd",
+        "different_bits_count_values": 129280,
+        "max_abs": 1.8574442863464355,
+        "mean_abs": 0.3360341306882714
+      },
+      {
+        "i": 1,
+        "vocab": 129280,
+        "exact": false,
+        "sha256_a": "2de44e74b9f3308f2abb5e57d67051d293c56815c334a601ece491dd88bed4a8",
+        "sha256_b": "2b5ec666f10ee311fc84caa9f76ae5233cac496a1511d43c6256e4a1ae769fe8",
+        "different_bits_count_values": 129280,
+        "max_abs": 1.5356545448303223,
+        "mean_abs": 0.23840563417323588
+      },
+      {
+        "i": 2,
+        "vocab": 129280,
+        "exact": false,
+        "sha256_a": "a82d44e4925d2e4928b9389504233f892ebc314d2dd159af244b9d2780219529",
+        "sha256_b": "21c880fd468548c0254c06466ab293303aaebd66519895e0f3b3b51929436781",
+        "different_bits_count_values": 129280,
+        "max_abs": 2.071427345275879,
+        "mean_abs": 0.35220715367764877
+      },
+      {
+        "i": 3,
+        "vocab": 129280,
+        "exact": false,
+        "sha256_a": "14ebd6275724a9135b72f9eb17d0c02d77d7b3d494d62400f13501ea01aeef22",
+        "sha256_b": "08950a68f0d1fcb08225b9527269fa07c4ff474fd3146d7e21b72ccf59ae902b",
+        "different_bits_count_values": 129280,
+        "max_abs": 36.031280517578125,
+        "mean_abs": 1.1738637123051754
+      },
+      {
+        "i": 4,
+        "vocab": 129280,
+        "exact": false,
+        "sha256_a": "64bde26642f060a56abf6fa8f1c514ead7d02775e879ae61c449787e706455a3",
+        "sha256_b": "c3b0935fb5b2ef6321021837bb986cdfbafeb6f73c473635366e25eefaa6d917",
+        "different_bits_count_values": 129280,
+        "max_abs": 1.6613554954528809,
+        "mean_abs": 0.24538304411879935
+      }
+    ]
+  }
+}

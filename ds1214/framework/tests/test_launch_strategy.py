@@ -1,0 +1,919 @@
+"""The machine profile and the launch strategy in inferssd launch.
+
+Recorded dry-runs use a real characteristics fixture and a synthetic GGUF
+header; live paths use fake hosts and fake probes. Nothing here runs a probe,
+a server or nvidia-smi.
+"""
+
+from __future__ import annotations
+
+import json
+from dataclasses import asdict, replace
+from functools import partial
+from pathlib import Path
+
+import pytest
+from test_engine_runtime import Effects, Owner, policy
+from test_launch_platforms import golden
+from test_machine_identity import FakeHost, linux_tree, nvme_key, write
+from test_machine_probes import CPU_REPORT, PATHS, FakeRunner, replies
+from test_machine_profile import Clock, linux_machine
+from test_strategy_inputs import (
+    Q8_0,
+    SMI_APPS,
+    SMI_GPUS,
+    EngineHost,
+    RuntimeHost,
+    deepseek_like,
+    engine_facts,
+    moe,
+    muse_like,
+    recorded_facts,
+)
+from test_typed_launch import session, setup
+
+from inferssd.configuration.settings import parse
+from inferssd.contracts import ContractError
+from inferssd.engine import command as engine_command
+from inferssd.engine import runtime
+from inferssd.launch import machine as launch_machine
+from inferssd.launch.live import LiveArtifacts, expert_formats
+from inferssd.launch.machine import MachineSource, characteristics
+from inferssd.launch.prepare import prepare
+from inferssd.launch.recorded import RecordedArtifacts
+from inferssd.launch.resources import EngineResources, probe_paths
+from inferssd.launch.typed import LaunchSpec, resolve_typed
+from inferssd.launch.typed_command import main
+from inferssd.launch.types import Fact, LaunchInput, Reply, Threads
+from inferssd.machine.characteristics import dumps, load
+from inferssd.machine.identity import Command
+from inferssd.machine.probes import Completed
+from inferssd.machine.profile import lacking_formats
+from inferssd.machine.store import LockBusy, default_path
+from inferssd.strategy.weights import dense_weights
+
+MACHINES = Path(__file__).parent / "fixtures" / "machine"
+X86_FILE = MACHINES / "linux-x86-rtx5090.json"
+X86 = json.loads(X86_FILE.read_text())
+X86_GPU = "GPU-00000000-0000-4000-8000-000000000016"
+X86_DRIVE = X86["storage"][0]["drive_key"]
+# What only a strategy asks; every launch asks the model's facts.
+STRATEGY_FACTS = {"machine_characteristics", "model_drive_key", "runtime_facts"}
+
+
+def runtime_record(cpus=range(61), gpus=((X86_GPU, 30 << 30, 0),)):
+    rows = [{"uuid": u, "free_bytes": free, "processes": n} for u, free, n in gpus]
+    return {"cpus": list(cpus), "gpus": rows, "available_bytes": 48 << 30}
+
+
+def strategic(tmp_path, **runtime_options):
+    """The typed-launch fixture, recorded on the x86 machine with its characteristics."""
+    inputs, spec, host, adapter, out = setup(tmp_path)
+    host.update(
+        machine_characteristics=X86,
+        runtime_facts=runtime_record(**runtime_options),
+        model_drive_key=X86_DRIVE,
+    )
+    return inputs, replace(spec, strategy=True), host, adapter, out
+
+
+def resolved(inputs, spec, adapter, out, platform="linux"):
+    outputs = []
+    result = prepare(
+        inputs,
+        resolver=partial(
+            resolve_typed, spec=spec, platform=platform, directory=str(out), memory=4 << 30
+        ),
+        observe=adapter,
+        emit=outputs.append,
+    )
+    stdout = [json.loads(o.text) for o in outputs if o.channel == "stdout"]
+    stderr = "".join(o.text for o in outputs if o.channel == "stderr")
+    return result, (stdout[-1] if stdout else None), stderr
+
+
+def native(out, spec):
+    text = (out / "settings.ssd").read_text()
+    return parse(text, "settings.ssd", overrides=spec.overrides, platform="linux")
+
+
+def test_recorded_strategy_fills_what_the_user_left_unset(tmp_path):
+    inputs, spec, _, adapter, out = strategic(tmp_path)
+    result, line, stderr = resolved(inputs, spec, adapter, out)
+    assert result.code == 0 and stderr == ""
+    assert STRATEGY_FACTS <= {fact.name for fact in result.observations}
+    argv = list(result.argv)
+    # 61 uniform CPUs, one token measured on 1 and 61 threads: decode on 61, prefill on 60
+    # unpinned threads, one left for the I/O thread.
+    assert argv[argv.index("-t") : argv.index("-t") + 4] == ["-t", "61", "-tb", "60"]
+    assert "-C" not in argv and argv[-2:] == ["--ctx-checkpoints", "1"]
+    # A prompt is prefilled in one pass as large as the context.
+    assert argv[argv.index("-c") : argv.index("-c") + 6] == [
+        "-c",
+        "0",
+        "-b",
+        "1048576",
+        "-ub",
+        "1048576",
+    ]
+    settings = native(out, spec)
+    for key in ("cpu.io_cpus", "cpu.decode_participants", "place.costs"):
+        item = settings.at(key)
+        assert item.origin == "file" and item.receipt.startswith(" source=strategy; input=")
+    assert sorted(dict(settings.at("place.costs").value)) == [
+        "cpu_fixed_us",
+        "cpu_route_us",
+        "dram_gbps",
+        "drive_gbps",
+        "link_gbps",
+        "pageable_gbps",
+    ]
+    # The GPU is usable: vram.budget keeps its default, and the CLI's prefetch.depth stays.
+    assert settings.at("vram.budget").origin == "default"
+    assert settings.at("prefetch.depth").origin == "cli"
+    receipt = json.loads((out / "strategy.json").read_text())
+    assert line["strategy"] == receipt
+    assert (line["launch"]["decode_threads"], line["launch"]["batch_threads"]) == (61, 60)
+    assert receipt["inputs"]["model_drive"] == X86_DRIVE
+    assert receipt["inputs"]["model_paths"] == [spec.model]
+    assert sorted(receipt["chosen"]["settings"]) == [
+        "cpu.decode_participants",
+        "cpu.io_cpus",
+        "place.costs",
+    ]
+    # Every pass takes the engine's SSD sink.
+    assert any(note.startswith("prefill: the SSD sink for every pass") for note in receipt["notes"])
+    assert receipt["chosen"]["threads"] == {"decode": 61, "batch": 60}
+    assert receipt["chosen"]["server_args"] == ["--ctx-checkpoints", "1"]
+    assert any(note.startswith("prefill: one pass a prompt") for note in receipt["notes"])
+    # The context is the engine's: the largest that fits memory (0); one pass, as large as it.
+    assert (line["launch"]["context"], line["launch"]["batch"], line["launch"]["ubatch"]) == (
+        0,
+        1048576,
+        1048576,
+    )
+    assert (receipt["kept"], receipt["dropped"]) == ([], [])
+    assert any(note.startswith("threads: all placement") for note in receipt["notes"])
+
+
+def test_cli_file_and_thread_values_win(tmp_path):
+    inputs, spec, _, adapter, out = strategic(tmp_path)
+    settings_file = Path(spec.settings_file)
+    settings_file.write_text(settings_file.read_text() + 'place.costs = "drive_gbps=3" # mine\n')
+    spec = replace(
+        spec,
+        overrides=spec.overrides + (("cpu.decode_participants", "2"),),
+        threads=Threads(cpus=(0, 1, 2, 3)),
+    )
+    # The launcher refuses -ctxcp (it would read as -c); the long option is the user's.
+    inputs = replace(inputs, extra=("--ctx-checkpoints", "2"))
+    result, line, _ = resolved(inputs, spec, adapter, out)
+    argv = list(result.argv)
+    # The user's four strict CPUs size both pools; the strategy's 60 threads do not fit them.
+    assert argv[argv.index("-t") : argv.index("-t") + 6] == ["-t", "4", "-tb", "4", "-C", "0xf"]
+    assert argv[argv.index("--ssd-cpu-decode-participants") + 1] == "2"
+    assert argv.count("--ctx-checkpoints") == 1 and argv[-2:] == ["--ctx-checkpoints", "2"]
+    settings = native(out, spec)
+    assert (settings.at("place.costs").value, settings.at("place.costs").receipt) == (
+        (("drive_gbps", 3.0),),
+        " mine",
+    )
+    assert settings.at("cpu.io_cpus").receipt.startswith(" source=strategy")
+    receipt = line["strategy"]
+    # The strategy proposed no CPU set here, so the user's replaced none.
+    assert receipt["kept"] == [
+        "cpu.decode_participants",
+        "place.costs",
+        "server --ctx-checkpoints",
+    ]
+    assert receipt["dropped"] == ["threads.decode", "threads.batch"]
+    assert list(receipt["chosen"]["settings"]) == ["cpu.io_cpus"]
+    assert receipt["chosen"]["threads"] == {} and receipt["chosen"]["server_args"] == []
+
+
+def test_the_servers_own_checkpoint_variable_wins(tmp_path):
+    inputs, spec, _, adapter, out = strategic(tmp_path)
+    inputs = replace(inputs, environment=inputs.environment + (("LLAMA_ARG_CTX_CHECKPOINTS", "4"),))
+    result, line, _ = resolved(inputs, spec, adapter, out)
+    assert "--ctx-checkpoints" not in result.argv
+    assert line["strategy"]["kept"] == ["server --ctx-checkpoints"]
+
+
+def test_without_a_usable_gpu_the_budget_is_zero_and_no_gpu_is_checked(tmp_path):
+    inputs, spec, host, adapter, out = strategic(tmp_path, gpus=())
+    del host["gpu_available"], host["gpu_processes"]
+    result, line, _ = resolved(inputs, spec, adapter, out)
+    assert result.code == 0
+    assert not {"gpu_available", "gpu_processes"} & {fact.name for fact in result.observations}
+    budget = native(out, spec).at("vram.budget")
+    assert (budget.value, budget.receipt) == (
+        0,
+        " source=strategy; input=no CUDA GPU is usable now, although the machine has 1",
+    )
+    assert "link_gbps" not in line["strategy"]["chosen"]["settings"]["place.costs"]["value"]
+
+
+def test_user_launch_checks_still_apply_to_the_merged_result(tmp_path):
+    inputs, spec, host, adapter, out = strategic(tmp_path)
+    host["gpu_available"] = False
+    with pytest.raises(ValueError, match="requires the GPUs' driver"):
+        resolved(inputs, spec, adapter, out)
+
+
+def test_a_gpu_with_other_compute_processes_still_launches(tmp_path):
+    inputs, spec, host, adapter, out = strategic(tmp_path)
+    host["gpu_processes"] = "4242, other"
+    result, _, _ = resolved(inputs, spec, adapter, out)
+    assert result.code == 0
+    assert "gpu_processes" not in {fact.name for fact in result.observations}
+
+
+@pytest.mark.parametrize(
+    ("processes", "file_reserve", "cli_reserve", "reserve_mib", "split"),
+    [
+        (0, None, None, 0, "layer"),
+        (1, None, None, 1024, "none"),
+        (0, 512, None, 512, "none"),
+        (1, 0, None, 0, "layer"),
+        (1, 1024, 0, 0, "layer"),
+        (0, 0, 512, 512, "none"),
+    ],
+)
+def test_cuda_placement_leaves_the_effective_reserve_on_every_card(
+    tmp_path, processes, file_reserve, cli_reserve, reserve_mib, split
+):
+    second = "GPU-00000000-0000-4000-8000-000000000017"
+    inputs, spec, host, adapter, out = strategic(
+        tmp_path, gpus=[(X86_GPU, 512 << 20, 0), (second, 8 << 30, processes)]
+    )
+    machine = json.loads(X86_FILE.read_text())
+    machine["gpus"].append({**machine["gpus"][0], "uuid": second, "index": 1})
+    host["machine_characteristics"] = machine
+    host["model_facts"] = recorded_facts(*muse_like(), path=spec.model)
+    if file_reserve is not None:
+        with Path(spec.settings_file).open("a") as stream:
+            stream.write(f"vram.reserve_mib = {file_reserve}\n")
+    if cli_reserve is not None:
+        spec = replace(spec, overrides=(*spec.overrides, ("vram.reserve_mib", str(cli_reserve))))
+    result, _, _ = resolved(inputs, spec, adapter, out)
+    assert native(out, spec).at("vram.reserve_mib").value == reserve_mib
+    assert result.argv[result.argv.index("--split-mode") + 1] == split
+    if split == "none":
+        assert result.argv[result.argv.index("--main-gpu") + 1] == "1"
+
+
+@pytest.mark.parametrize(
+    ("mask", "readings", "winner"),
+    [
+        (None, (2, 1, 0), "0"),
+        ("2,0", (2, 0), "1"),
+        ("uuid", (0, 2), "1"),
+        ("pci", (2, 0, 1), "2"),
+        ("live", (0, 1, 2), "2"),  # current driver order overrides a stale profile
+        ("unreadable", (2, 1, 0), None),
+        ("missing", (2, 1, 0), None),
+    ],
+)
+def test_main_gpu_uses_the_visible_cuda_ordinal(tmp_path, mask, readings, winner):
+    uuids = [X86_GPU[:-2] + str(n) for n in (16, 17, 18)]
+    inputs, spec, host, adapter, out = strategic(
+        tmp_path, gpus=[(uuids[i], (8192 if i == 0 else 512) << 20, 0) for i in readings]
+    )
+    machine = json.loads(X86_FILE.read_text())
+    gpu = machine["gpus"][0]
+    machine["gpus"] = [
+        dict(gpu, index=i, uuid=uuids[i], pci_bus_id=f"0000:0{3 - i}:00.0") for i in (2, 0, 1)
+    ]
+    host["machine_characteristics"] = machine
+    host["model_facts"] = recorded_facts(*muse_like(), path=spec.model)
+    spec = replace(spec, overrides=(*spec.overrides, ("vram.reserve_mib", "1024")))
+    if mask == "missing":
+        machine["gpus"].pop(0)
+    elif mask in ("live", "unreadable"):
+        host["runtime_facts"]["cuda_uuids"] = list(reversed(uuids)) if mask == "live" else []
+    elif mask == "pci":
+        inputs = replace(
+            inputs, environment=(*inputs.environment, ("CUDA_DEVICE_ORDER", "PCI_BUS_ID"))
+        )
+    elif mask is not None:
+        visible = ",".join((uuids[2], uuids[0])) if mask == "uuid" else mask
+        inputs = replace(
+            inputs, environment=(*inputs.environment, ("CUDA_VISIBLE_DEVICES", visible))
+        )
+    result, _, _ = resolved(inputs, spec, adapter, out)
+    if winner is None:
+        assert "--main-gpu" not in result.argv and "--split-mode" not in result.argv
+    else:
+        assert result.argv[result.argv.index("--main-gpu") + 1] == winner
+
+
+@pytest.mark.parametrize(
+    ("peer_free", "explicit", "mode"),
+    [(4 << 30, None, "layer"), (0, None, "none"), (4 << 30, "3,1", "layer")],
+)
+def test_kimi_native_fit_owns_automatic_layer_counts(tmp_path, peer_free, explicit, mode):
+    second = "GPU-00000000-0000-4000-8000-000000000017"
+    inputs, spec, host, adapter, out = strategic(
+        tmp_path, gpus=[(X86_GPU, 4 << 30, 0), (second, peer_free, 0)]
+    )
+    machine = json.loads(X86_FILE.read_text())
+    machine["gpus"].append(dict(machine["gpus"][0], uuid=second, index=1))
+    host["machine_characteristics"] = machine
+    host["model_facts"] = recorded_facts(
+        *moe(
+            "kimi-k3",
+            layers=8,
+            experts=128,
+            used=8,
+            latent=2048,
+            hidden=2048,
+            gate=Q8_0,
+            up=Q8_0,
+            down=Q8_0,
+        ),
+        path=spec.model,
+    )
+    result, _, _ = resolved(
+        replace(inputs, profile=""), replace(spec, tensor_split=explicit), adapter, out
+    )
+    argv = result.argv
+    assert argv[argv.index("--fit") + 1] == "on" and argv[argv.index("-ngl") + 1] == "auto"
+    assert argv[argv.index("--split-mode") + 1] == mode and argv.count("--split-mode") == 1
+    if explicit:
+        assert (
+            argv[argv.index("--tensor-split") + 1] == explicit and argv.count("--tensor-split") == 1
+        )
+    else:
+        assert "--tensor-split" not in argv
+    if mode == "none":
+        assert argv[argv.index("--main-gpu") + 1] == "0"
+
+
+def test_without_characteristics_the_strategy_is_skipped(tmp_path):
+    inputs, spec, host, adapter, out = strategic(tmp_path)
+    del host["machine_characteristics"]
+    result, line, stderr = resolved(inputs, spec, adapter, out)
+    assert stderr == "inferssd launch: no launch strategy: no machine characteristics\n"
+    assert line["strategy"] == {"skipped": "no machine characteristics"}
+    # Everything else is the launch without a strategy.
+    plain_out = tmp_path / "plain"
+    plain_out.mkdir()
+    plain, plain_line, _ = resolved(inputs, replace(spec, strategy=False), adapter, plain_out)
+    assert [arg.replace(str(out), "RUN") for arg in result.argv] == [
+        arg.replace(str(plain_out), "RUN") for arg in plain.argv
+    ]
+    assert (out / "settings.ssd").read_text() == (plain_out / "settings.ssd").read_text()
+    assert "strategy" not in plain_line and not (plain_out / "strategy.json").exists()
+    assert not STRATEGY_FACTS & {fact.name for fact in plain.observations}
+
+
+def test_a_strategy_that_cannot_be_derived_is_skipped(tmp_path):
+    inputs, spec, host, adapter, out = strategic(tmp_path, cpus=[99])
+    result, line, stderr = resolved(inputs, spec, adapter, out)
+    assert result.code == 0 and "none of the CPUs" in line["strategy"]["skipped"]
+    assert "no launch strategy: none of the CPUs" in stderr
+
+
+def render_golden(case, strategy):
+    """A golden case resolved with canned host facts (see test_launch_platforms)."""
+    files, written, outputs = set(case["files"]), {}, []
+
+    def observe(fact):
+        name, arguments = fact.name, fact.arguments
+        if name == "resolved_path":
+            return Reply(arguments[0])
+        if name in ("is_file", "is_executable"):
+            return Reply(arguments[0] in files)
+        if name == "read_text":
+            return Reply(case["settings"])
+        if name == "mkdir":
+            return Reply()
+        if name == "write_exclusive":
+            written[arguments[0]] = arguments[1]
+            return Reply()
+        if name in ("engine_gpu_backends", "machine_characteristics"):
+            return Reply(case["host"].get(name))
+        return Reply(case["host"][name])
+
+    pools = case["threads"]
+    spec = LaunchSpec(
+        case["model"],
+        8080,
+        case["settings_file"],
+        tuple((key, value) for key, value in case["overrides"]),
+        threads=Threads(pools.get("decode"), pools.get("batch"), tuple(pools.get("cpus", ()))),
+        strategy=strategy,
+    )
+    result = prepare(
+        LaunchInput(case["repo"], (), (), case["profile"]),
+        resolver=partial(
+            resolve_typed,
+            spec=spec,
+            platform=case["platform"],
+            directory=case["directory"],
+            memory=16 << 30,
+        ),
+        observe=observe,
+        emit=outputs.append,
+    )
+    assert result.code == 0
+    return result, written, outputs
+
+
+@pytest.mark.parametrize("name", ["windows-qwen4exp", "windows-dsv"])
+def test_windows_without_characteristics_skips_the_strategy_with_a_note(name):
+    expected = golden(name)
+    result, written, outputs = render_golden(expected["case"], strategy=True)
+    # Nothing new is asked, and the command is the golden one.
+    assert list(result.argv) == expected["argv"] and list(result.scope) == expected["scope"]
+    assert {path: text for path, text in written.items() if path.endswith(".ssd")} == (
+        expected["settings"]
+    )
+    (receipt,) = [text for path, text in written.items() if path.endswith("strategy.json")]
+    reason = "no machine characteristics"
+    assert json.loads(receipt) == {"skipped": reason}
+    assert [o.text for o in outputs if o.channel == "stderr"] == [
+        f"inferssd launch: no launch strategy: {reason}\n"
+    ]
+
+
+@pytest.mark.parametrize("name", ["linux-dsv", "linux-muse", "darwin-muse", "linux-qwen4exp"])
+def test_goldens_without_a_strategy_ask_nothing_new(name):
+    expected = golden(name)
+    result, written, outputs = render_golden(expected["case"], strategy=False)
+    assert list(result.argv) == expected["argv"] and written == expected["settings"]
+    assert not STRATEGY_FACTS & {fact.name for fact in result.observations}
+    assert [o.channel for o in outputs] == ["stdout"]
+    assert "strategy" not in json.loads(outputs[0].text)
+
+
+def recorded(host):
+    return RecordedArtifacts(LaunchInput("", ()), host)
+
+
+def test_recorded_engine_gpu_backends():
+    fact = Fact("engine_gpu_backends", ("server",))
+    # Recordings made before the fact existed: the engine's backends are unknown.
+    assert recorded({})(fact).value is None
+    assert recorded({"engine_gpu_backends": ["Metal"]})(fact).value == ["Metal"]
+    assert recorded({"engine_gpu_backends": ["ROCm"]})(fact).value == ["ROCm"]
+    for value in (["OpenCL"], "CUDA", ["CUDA", "CUDA"]):
+        with pytest.raises(ValueError, match="engine_gpu_backends"):
+            recorded({"engine_gpu_backends": value})(fact)
+
+
+def test_recorded_machine_characteristics(tmp_path):
+    canonical = dumps(load(X86_FILE))
+    assert recorded({"machine_characteristics": X86})(Fact("machine_characteristics")).value == (
+        canonical
+    )
+    text = X86_FILE.read_text()
+    assert recorded({"machine_characteristics": text})(Fact("machine_characteristics")).value == (
+        canonical
+    )
+    assert recorded({})(Fact("machine_characteristics")).value is None
+    broken = dict(X86, schema="inferssd-machine/0")
+    with pytest.raises(ValueError, match="Recorded host fact machine_characteristics: schema"):
+        recorded({"machine_characteristics": broken})(Fact("machine_characteristics"))
+
+
+def test_recorded_model_runtime_and_drive_facts(tmp_path):
+    model = str(tmp_path / "dsv.gguf")
+    facts = recorded_facts(*deepseek_like(), path=model)
+    # A recorded launch never starts the engine: the model's facts are recorded too.
+    with pytest.raises(ValueError, match="Missing recorded host fact: model_facts"):
+        recorded({})(Fact("model_facts", ("/bin/server", model)))
+    stored = dict(facts, dense_bytes=7)
+    assert recorded({"model_facts": stored})(Fact("model_facts", ("/bin/server", model))).value == (
+        stored
+    )
+    partial = {key: value for key, value in facts.items() if key != "layer_format_bytes"}
+    with pytest.raises(ValueError, match="model_facts.layer_format_bytes is required"):
+        recorded({"model_facts": partial})(Fact("model_facts", ("/bin/server", model)))
+    runtime_value = recorded({"runtime_facts": runtime_record()})(Fact("runtime_facts")).value
+    # A record made before GPUs carried their backend came from nvidia-smi: CUDA's.
+    gpus = [dict(row, backend="CUDA") for row in runtime_record()["gpus"]]
+    assert runtime_value == dict(runtime_record(), gpus=gpus, memory_budget_bytes=None)
+    with pytest.raises(ValueError, match="Missing recorded host fact: runtime_facts"):
+        recorded({})(Fact("runtime_facts"))
+    with pytest.raises(ValueError, match="must not repeat a CPU"):
+        recorded({"runtime_facts": runtime_record(cpus=[1, 1])})(Fact("runtime_facts"))
+    assert recorded({})(Fact("model_drive_key", (model,))).value is None
+    assert recorded({"model_drive_key": "k"})(Fact("model_drive_key", (model,))).value == "k"
+    with pytest.raises(ValueError, match="expected text or null"):
+        recorded({"model_drive_key": 5})(Fact("model_drive_key", (model,)))
+
+
+def test_live_strategy_facts(tmp_path):
+    root = tmp_path / "root"
+    commands = {
+        SMI_GPUS: Command(0, "0, GPU-aaaa, 30000\n"),
+        SMI_APPS: Command(0, ""),
+    }
+    commands.update(linux_tree(root, gpu=False))
+    write(root, "/proc/meminfo", "MemTotal: 64000000 kB\nMemAvailable: 1000 kB\n")
+    model = tmp_path / "models" / "m.gguf"
+    model.parent.mkdir()
+    model.write_bytes(b"x" * 100)
+    host = RuntimeHost(
+        root,
+        affinity=(0, 1),
+        commands=commands,
+        devices={str(tmp_path / "models"): (259, 2)},
+    )
+    adapter = LiveArtifacts(
+        LaunchInput("", (("PATH", "/bin"),)),
+        host=None,
+        machine="CHARACTERISTICS",
+        strategy_host=host,
+    )
+    assert host.calls == []  # constructing the adapter observes nothing
+    assert adapter(Fact("machine_characteristics")).value == "CHARACTERISTICS"
+    assert adapter(Fact("runtime_facts")).value == {
+        "cpus": [0, 1],
+        "gpus": [
+            {"uuid": "GPU-aaaa", "free_bytes": 30000 << 20, "processes": 0, "backend": "CUDA"}
+        ],
+        "available_bytes": 1000 * 1024,
+        "memory_budget_bytes": None,
+    }
+    assert adapter(Fact("model_drive_key", (str(model),))).value == nvme_key()
+    plain = LiveArtifacts(LaunchInput("", ()), host=None)
+    assert plain(Fact("machine_characteristics")).value is None
+
+
+def test_live_model_facts_are_the_engines(tmp_path):
+    model = str(tmp_path / "dsv.gguf")
+    printed = {"model": json.dumps(engine_facts(*deepseek_like(), path=model))}
+    asked = []
+
+    class EngineHost:
+        def command(self, argv, timeout=10):
+            asked.append((list(argv), timeout))
+            if printed["model"] is None:
+                return Command(1, "", "error: " + model + ": no such file\n")
+            return Command(0, printed["model"])
+
+    adapter = LiveArtifacts(LaunchInput("", ()), host=EngineHost())
+    # The server the launch starts reads the model; the strategy takes its facts, with what a
+    # token reads whole for its estimates.
+    read = dense_weights(engine_facts(*deepseek_like(), path=model)).active_bytes
+    assert adapter(Fact("model_facts", ("/bin/server", model))).value == dict(
+        recorded_facts(*deepseek_like(), path=model), dense_read_bytes=read
+    )
+    assert asked == [(["/bin/server", "--ssd-model-facts", model], 120.0)]
+    # the model's --shard/--ple values reach the engine as the server takes them
+    asked.clear()
+    adapter(Fact("model_facts", ("/bin/server", model, "/t/table.gguf", "a.gguf,b.gguf")))
+    assert asked == [
+        (
+            ["/bin/server", "--ssd-model-facts", model]
+            + ["--shard", "/t/table.gguf", "--shard", "a.gguf,b.gguf"],
+            120.0,
+        )
+    ]
+    printed["model"] = None
+    with pytest.raises(ValueError, match="the engine cannot read the model .*: no such file"):
+        adapter(Fact("model_facts", ("/bin/server", model)))
+
+
+def profile_launch(tmp_path, source=MachineSource(), probes=None, runner=None, **options):
+    lines = []
+    host, files = options.pop("machine", None) or linux_machine(tmp_path)
+    text = characteristics(
+        source,
+        options.pop("platform", "linux"),
+        files[0],
+        dict(PATHS) if probes is None else probes,
+        host=host,
+        runner=runner or FakeRunner(replies()),
+        environ={},
+        home=tmp_path / "home",
+        clock=Clock(),
+        progress=lines.append,
+        formats=options.pop("formats", ()),
+    )
+    return text, lines, default_path("linux", {}, tmp_path / "home")
+
+
+def test_first_launch_profiles_and_later_launches_reuse_the_file(tmp_path):
+    machine = linux_machine(tmp_path)
+    runner = FakeRunner(replies())
+    text, lines, path = profile_launch(tmp_path, runner=runner, machine=machine)
+    assert text == path.read_text() and len(runner.calls) == 3
+    assert lines[:2] == [
+        "measuring this machine before its first launch",
+        f"later launches reuse {path}",
+    ]
+    assert "storage:" + nvme_key() in json.loads(text)["sections"]
+    unused = FakeRunner({})
+    again, quiet, _ = profile_launch(tmp_path, runner=unused, machine=machine)
+    assert again == text and unused.calls == [] and quiet == []
+    remeasured = FakeRunner(replies())
+    _, lines, _ = profile_launch(
+        tmp_path, MachineSource(reprofile=True), runner=remeasured, machine=machine
+    )
+    assert len(remeasured.calls) == 3 and lines[0] == "measuring this machine again"
+
+
+def test_a_models_unmeasured_weight_formats_are_measured_at_launch_and_kept(tmp_path):
+    machine = linux_machine(tmp_path)
+    text, _, path = profile_launch(tmp_path, runner=FakeRunner(replies()), machine=machine)
+    have = {row["format"] for row in json.loads(text)["compute"]["cpu"]}
+    # A model whose experts use measured formats measures nothing more.
+    unused = FakeRunner({})
+    again, quiet, _ = profile_launch(tmp_path, runner=unused, machine=machine, formats=sorted(have))
+    assert again == text and unused.calls == [] and quiet == []
+    # A format the profile lacks is measured alone, with the probe's usual passes, and kept.
+    row = dict(CPU_REPORT["compute"][0], format="IQ1_M")
+    probe = Completed(0, json.dumps(dict(CPU_REPORT, compute=[row])))
+    runner = FakeRunner(replies(**{"inferssd-cpuprobe": probe}))
+    added, lines, _ = profile_launch(
+        tmp_path, runner=runner, machine=machine, formats=[*sorted(have), "iq1_m"]
+    )
+    assert lines[0] == "measuring this machine's CPU on the model's weight formats IQ1_M"
+    assert runner.calls and all(
+        argv[argv.index("--formats") + 1] == "IQ1_M" for argv, _ in runner.calls
+    )
+    assert {row["format"] for row in json.loads(added)["compute"]["cpu"]} == have | {"IQ1_M"}
+    assert added == path.read_text()
+    kept, quiet, _ = profile_launch(tmp_path, runner=unused, machine=machine, formats=["IQ1_M"])
+    assert kept == added and unused.calls == [] and quiet == []
+
+
+def test_failed_format_probe_keeps_the_saved_profile_and_decode_cache_key(tmp_path):
+    machine = linux_machine(tmp_path)
+    before, _, path = profile_launch(tmp_path, machine=machine)
+    failing = FakeRunner(replies(**{"inferssd-cpuprobe": Completed(1, "", "no such type")}))
+    same, lines, _ = profile_launch(tmp_path, runner=failing, machine=machine, formats=["IQ2_XXS"])
+    assert same == before == path.read_text()
+    assert any("the CPU probe failed for IQ2_XXS" in line for line in lines)
+
+
+def test_missing_memory_probe_does_not_prevent_measuring_cpu_formats(tmp_path):
+    machine = linux_machine(tmp_path)
+    probes = dict(PATHS)
+    del probes["memory"]
+    before, _, path = profile_launch(tmp_path, machine=machine, probes=probes)
+    assert json.loads(before)["sections"]["gpus"]["status"] == "failed"
+    row = dict(CPU_REPORT["compute"][0], format="IQ1_M")
+    probe = Completed(0, json.dumps(dict(CPU_REPORT, compute=[row], skipped=[])))
+    runner = FakeRunner({"inferssd-cpuprobe": probe})
+    added, _, _ = profile_launch(
+        tmp_path, machine=machine, probes=probes, runner=runner, formats=["IQ1_M"]
+    )
+    assert added == path.read_text()
+    assert json.loads(added)["compute"]["cpu"] == json.loads(before)["compute"]["cpu"] + [row]
+
+
+def test_lacking_formats_only_of_a_profile_with_cpu_measurements(tmp_path):
+    text, _, _ = profile_launch(tmp_path, runner=FakeRunner(replies()))
+    saved = json.loads(text)
+    have = sorted({row["format"] for row in saved["compute"]["cpu"]})
+    assert lacking_formats(saved, [have[0].lower(), "IQ1_M", "iq1_m"]) == ("IQ1_M",)
+    assert lacking_formats(None, ["IQ1_M"]) == ()
+    # A profile whose CPU probe failed has no rows at all: its compute section is retried whole.
+    assert lacking_formats(dict(saved, compute={"cpu": []}), ["IQ1_M"]) == ()
+
+
+def test_expert_formats_are_the_engines_routed_weight_types():
+    model = "/models/model.gguf"
+    host = EngineHost(engine_facts(*deepseek_like(), path=model))
+    run = partial(host.command, timeout=120.0)
+    assert expert_formats("/bin/server", model, run) == ("MXFP4",)
+    assert host.asked == [["/bin/server", "--ssd-model-facts", model]]
+
+    class Unreadable:
+        def command(self, argv, timeout=10):
+            return Command(1, "", "error: no such file\n")
+
+    assert expert_formats("/bin/server", model, partial(Unreadable().command, timeout=1)) == ()
+
+
+def test_missing_probes_warn_and_the_launch_continues(tmp_path):
+    text, lines, path = profile_launch(tmp_path, probes={}, runner=FakeRunner({}))
+    assert text == path.read_text()
+    assert sum("was not found next to the server" in line for line in lines) == 3
+    statuses = {name: row["status"] for name, row in json.loads(text)["sections"].items()}
+    assert statuses["compute"] == "failed" and statuses["storage:" + nvme_key()] == "failed"
+    assert any(line.startswith("warning: compute failed: ") for line in lines)
+
+
+def test_only_the_probes_a_run_needs_are_reported_missing(tmp_path):
+    # Without an NVIDIA GPU the memory probe has nothing to measure.
+    machine = linux_machine(tmp_path, gpu=False)
+    _, lines, _ = profile_launch(tmp_path, probes={}, runner=FakeRunner({}), machine=machine)
+    missing = [line.split()[1] for line in lines if "was not found next to the server" in line]
+    assert missing == ["inferssd-ssdprobe", "inferssd-cpuprobe"]
+    # Retrying only what failed for want of a probe measures nothing and says so once.
+    runner = FakeRunner({})
+    _, again, _ = profile_launch(tmp_path, probes={}, runner=runner, machine=machine)
+    assert runner.calls == [] and again == [
+        "warning: inferssd-cpuprobe, inferssd-ssdprobe still not found; launching with the "
+        "saved profile, which lacks what they measure"
+    ]
+    # Once the probes are there, the failed sections are measured again.
+    found = FakeRunner(replies())
+    _, lines, _ = profile_launch(tmp_path, runner=found, machine=machine)
+    assert len(found.calls) == 2 and lines[0] == "measuring what changed on this machine"
+
+
+def test_a_busy_profile_lock_uses_the_saved_profile(tmp_path, monkeypatch):
+    machine = linux_machine(tmp_path)
+    text, _, _ = profile_launch(tmp_path, machine=machine)
+
+    def busy(path, wait_s=0.0):
+        raise LockBusy("busy")
+
+    monkeypatch.setattr(launch_machine, "exclusive", busy)
+    again, lines, _ = profile_launch(tmp_path, machine=machine)
+    assert again == text and "another inferssd profile is measuring" in lines[0]
+    nothing, _, _ = profile_launch(tmp_path / "fresh", machine=linux_machine(tmp_path / "fresh"))
+    assert nothing is None
+
+
+def test_a_profiling_error_warns_and_keeps_the_saved_profile(tmp_path):
+    host, _ = linux_machine(tmp_path)
+    text, lines, _ = profile_launch(tmp_path, machine=(host, [str(tmp_path / "absent.gguf")]))
+    assert text is None and "could not be profiled" in lines[0]
+
+
+def test_an_explicit_machine_file_is_used_as_it_is(tmp_path):
+    source = MachineSource(path=X86_FILE)
+    text, lines, path = profile_launch(tmp_path, source, machine=(None, ["/unused.gguf"]))
+    assert text == dumps(load(X86_FILE)) and lines == [] and not path.exists()
+    broken = tmp_path / "broken.json"
+    broken.write_text("{}")
+    with pytest.raises(ContractError):
+        profile_launch(tmp_path, MachineSource(path=broken), machine=(None, ["/unused.gguf"]))
+
+
+def test_unprofiled_platforms_launch_without_characteristics(tmp_path):
+    machine = (FakeHost(tmp_path, "linux"), [str(tmp_path / "model.gguf")])
+    for platform in ("windows", "darwin"):
+        text, lines, _ = profile_launch(tmp_path, machine=machine, platform=platform)
+        assert text is None and "not supported" in lines[0]
+
+
+def test_probe_lookup_order():
+    present = {
+        "/opt/server/bin/inferssd-cpuprobe",
+        "/res/ssd",
+        "/res/cpu",
+        "/repo/build-linux-cpu/bin/inferssd-ssdprobe",
+        "/repo/build/bin/inferssd-memprobe",
+        "/repo/build-linux-cpu/bin/inferssd-memprobe",
+    }
+    resources = EngineResources("/x", (), (("ssd", "/res/ssd"), ("cpu", "/res/cpu")))
+    found = probe_paths(
+        "linux", "/opt/server/bin/inferssd-server", resources, "/repo", present.__contains__
+    )
+    # Next to the server first, then the descriptor, then the checkout's builds in their order.
+    assert found == {
+        "cpu": "/opt/server/bin/inferssd-cpuprobe",
+        "ssd": "/res/ssd",
+        "memory": "/repo/build-linux-cpu/bin/inferssd-memprobe",
+    }
+    assert probe_paths("linux", None, None, "", present.__contains__) == {}
+    windows = {"C:\\engine\\bin\\inferssd-ssdprobe.exe"}
+    assert probe_paths(
+        "windows", "C:\\engine\\bin\\inferssd-server.exe", None, "", windows.__contains__
+    ) == {"ssd": "C:\\engine\\bin\\inferssd-ssdprobe.exe"}
+
+
+def test_runtime_measures_once_before_the_run_directory(tmp_path, monkeypatch):
+    inputs, spec, _, adapter, out = strategic(tmp_path)
+    effects, calls, adapters = Effects(), [], []
+    owner = Owner(effects)
+
+    def measured(source, platform, model, probes, formats=()):
+        calls.append((source, platform, model, probes, list(effects.events)))
+        assert formats == ("MXFP4",)  # the model's routed expert formats, for the machine check
+        return dumps(load(X86_FILE))
+
+    def live(*args, **options):
+        adapters.append(options)
+        return adapter
+
+    monkeypatch.setattr(runtime, "machine_characteristics", measured)
+    monkeypatch.setattr(runtime, "LiveArtifacts", live)
+    monkeypatch.setattr(runtime, "NativeEffects", lambda _address, **_kw: effects)
+    monkeypatch.setattr(runtime, "OwnedProcess", lambda *a, **k: owner)
+    monkeypatch.setattr(effects, "reservation", object(), raising=False)
+    source = MachineSource(reprofile=True)
+    host = EngineHost(engine_facts(*deepseek_like(), path=spec.model))
+    value = runtime.Runtime(
+        inputs,
+        policy(tmp_path, "linux"),
+        host=host,
+        emit=lambda _: None,
+        configuration=spec,
+        machine=source,
+    )
+    engine = value.engine(str(out), 8080, 0, "static", "", [])
+    assert engine.ok
+    # Measured once, before the port check, the run directory or the server log.
+    ((given, platform, model, probes, events),) = calls
+    assert (given, platform, model, probes, events) == (source, "linux", spec.model, {}, [])
+    assert adapters and all(options["machine"] == dumps(load(X86_FILE)) for options in adapters)
+    # Every model's launch checks the machine against it: before that the runtime asks the
+    # engine once, for the weight formats of the model's routed experts.
+    assert [argv[1:] for argv in host.asked] == [["--ssd-model-facts", spec.model]]
+    engine.stop()
+    plain = runtime.Runtime(
+        inputs, policy(tmp_path, "linux"), host=object(), emit=lambda _: None, machine=source
+    )
+    assert plain.characteristics(replace(spec, strategy=False)) is None and len(calls) == 1
+
+
+def launch_arguments(tmp_path, *extra):
+    inputs, spec, host, _, out = setup(tmp_path)
+    contract = tmp_path / "policy.json"
+    contract.write_text(json.dumps(asdict(policy(tmp_path, "linux"))))
+    host.update(runtime_facts=runtime_record(), model_drive_key=X86_DRIVE)
+    facts = tmp_path / "facts.json"
+    facts.write_text(json.dumps(host))
+    words = ["--platform", "linux", "--repo", inputs.repo, "--model", spec.model]
+    words += ["--profile", "muse"]
+    words += ["--binary", spec.binary, "--settings", spec.settings_file]
+    words += ["--runtime-policy", str(contract), "--output-dir", str(out)]
+    return words + list(extra), facts, out
+
+
+def test_dry_run_takes_characteristics_from_machine(tmp_path, monkeypatch):
+    words, facts, out = launch_arguments(tmp_path)
+    receipt = tmp_path / "resolution.json"
+    monkeypatch.setattr("os.environ", session({"PATH": "/bin"}, tmp_path))
+    command = words + ["--dry-run", "--host-facts", str(facts), "--machine", str(X86_FILE)]
+    assert main(command + ["--result", str(receipt)]) == 0
+    result = json.loads(receipt.read_text())
+    assert result["argv"][-2:] == ["--ctx-checkpoints", "1"]
+    assert json.loads((out / "strategy.json").read_text())["inputs"]["model_drive"] == X86_DRIVE
+
+
+def test_launch_warns_once_for_retired_setting(tmp_path, monkeypatch, capsys):
+    words, facts, _ = launch_arguments(tmp_path)
+    settings = Path(words[words.index("--settings") + 1])
+    settings.write_text("inferssd-settings 1\nprefill.cpu_max_tokens=8\n")
+    monkeypatch.setattr("os.environ", session({"PATH": "/bin"}, tmp_path))
+    assert main(words + ["--dry-run", "--host-facts", str(facts), "--machine", str(X86_FILE)]) == 0
+    warning = f"prefill.cpu_max_tokens ({settings}:2): ignoring retired setting"
+    assert capsys.readouterr().err.splitlines().count(warning) == 1
+
+
+def test_dry_run_without_characteristics_keeps_todays_resolution(tmp_path, monkeypatch):
+    words, facts, out = launch_arguments(tmp_path)
+    receipt = tmp_path / "resolution.json"
+    monkeypatch.setattr("os.environ", session({"PATH": "/bin"}, tmp_path))
+    assert main(words + ["--dry-run", "--host-facts", str(facts), "--result", str(receipt)]) == 0
+    result = json.loads(receipt.read_text())
+    assert not STRATEGY_FACTS & {fact["name"] for fact in result["observations"]}
+    assert "--ctx-checkpoints" not in result["argv"] and not (out / "strategy.json").exists()
+
+
+@pytest.mark.parametrize(
+    "extra, message",
+    [
+        (["--dry-run", "--reprofile"], "a dry-run never observes it"),
+        (["--execute", "--reprofile", "--machine", "m.json"], "--machine is used as it is"),
+    ],
+)
+def test_option_conflicts_are_refused(tmp_path, capsys, extra, message):
+    words, _, out = launch_arguments(tmp_path)
+    with pytest.raises(SystemExit) as error:
+        main(words + extra)
+    assert error.value.code == 2 and message in capsys.readouterr().err
+    assert not (out / "settings.ssd").exists()
+
+
+def test_execute_passes_the_machine_source_to_the_runtime(tmp_path, monkeypatch):
+    words, _, _ = launch_arguments(tmp_path)
+    captured = {}
+
+    class Engine:
+        ok = True
+
+        def alive(self):
+            return False
+
+        def stop(self):
+            pass
+
+    class Runtime:
+        def __init__(self, *args, **options):
+            captured.update(options)
+
+        def engine(self, *args):
+            return Engine()
+
+    monkeypatch.setattr(engine_command, "Runtime", Runtime)
+    assert main(words + ["--execute", "--port", "8080", "--reprofile"]) == 0
+    assert captured["machine"] == MachineSource(None, True)
+    assert captured["configuration"].strategy is True
+
+
+def test_help_names_the_machine_options(capsys):
+    with pytest.raises(SystemExit):
+        main(["--help"])
+    text = capsys.readouterr().out
+    assert "--reprofile" in text and "--machine PATH" in text

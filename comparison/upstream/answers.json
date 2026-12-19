@@ -1,0 +1,30 @@
+[
+  {
+    "name": "early",
+    "key": "QX-17",
+    "value": "662141",
+    "start": 3276,
+    "end": 3291
+  },
+  {
+    "name": "boundary",
+    "key": "QX-34",
+    "value": "322526",
+    "start": 3580,
+    "end": 3595
+  },
+  {
+    "name": "middle",
+    "key": "QX-51",
+    "value": "207855",
+    "start": 32768,
+    "end": 32783
+  },
+  {
+    "name": "late",
+    "key": "QX-68",
+    "value": "295046",
+    "start": 62259,
+    "end": 62274
+  }
+]

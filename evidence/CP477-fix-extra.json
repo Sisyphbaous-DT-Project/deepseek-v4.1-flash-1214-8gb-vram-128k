@@ -1,0 +1,24 @@
+[
+  {
+    "run": "spec-code-fix2048-draft-dspark-20261218T232501Z-E0QPih",
+    "format_ok": true,
+    "task": "code-fix",
+    "code_sha": "55b76e98b69bf421063fd9467a5f71ed4c471649b1dc1677bef456c1a84a2f14",
+    "suite_sha": "893567c4cefbaeb8628b608ae63ce462581edde20f6d5dc64b9d8c29a8128125",
+    "passed": 3408,
+    "total": 3408,
+    "error": "",
+    "evaluated": true
+  },
+  {
+    "run": "spec-code-fix2048-draft-dspark-20261218T232601Z-Vm2vIr",
+    "format_ok": true,
+    "task": "code-fix",
+    "code_sha": "55b76e98b69bf421063fd9467a5f71ed4c471649b1dc1677bef456c1a84a2f14",
+    "suite_sha": "893567c4cefbaeb8628b608ae63ce462581edde20f6d5dc64b9d8c29a8128125",
+    "passed": 3408,
+    "total": 3408,
+    "error": "",
+    "evaluated": true
+  }
+]
