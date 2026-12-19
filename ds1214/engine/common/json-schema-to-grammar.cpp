@@ -1,3 +1,4 @@
+// Modified for DS1214 v28 by Sisyphbaous-DT-Project. See the repository NOTICE.
 #include "json-schema-to-grammar.h"
 #include "common.h"
 
@@ -390,7 +391,16 @@ private:
     }
 
     std::string _visit_pattern(const std::string & pattern, const std::string & name) {
-        if (!(pattern.front() == '^' && pattern.back() == '$')) {
+        // 对 ^字面前缀.+ 使用 JSON 字符规则，保留非空后缀并正确处理转义。
+        if (pattern.size() >= 4 && pattern.front() == '^' && pattern.compare(pattern.size() - 2, 2, ".+") == 0) {
+            static const std::regex literal_prefix(R"(\^[A-Za-z0-9_:/-]+\.\+)");
+            if (std::regex_match(pattern, literal_prefix)) {
+                const auto prefix = pattern.substr(1, pattern.size() - 3);
+                const auto char_rule = _add_primitive("char", PRIMITIVE_RULES.at("char"));
+                return _add_rule(name, format_literal("\"" + prefix) + " " + char_rule + "+ \"\\\"\" space");
+            }
+        }
+        if (pattern.size() < 2 || pattern.front() != '^' || pattern.back() != '$') {
             _errors.push_back("Pattern must start with '^' and end with '$'");
             return "";
         }

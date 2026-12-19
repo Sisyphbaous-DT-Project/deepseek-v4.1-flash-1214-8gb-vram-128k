@@ -1,3 +1,4 @@
+// Modified for DS1214 v28 by Sisyphbaous-DT-Project. See the repository NOTICE.
 #ifdef NDEBUG
 #undef NDEBUG
 #endif
@@ -1164,6 +1165,13 @@ static void test_json_schema() {
             R"""(true)""",
             R"""(foo)""",
         }
+    );
+
+    test_schema(
+        "literal prefix with a nonempty JSON suffix",
+        R"({"type":"string","pattern":"^code:.+"})",
+        { R"("code:x")", R"("code:a/b")", R"("code:a\"b")" },
+        { R"("code:")", R"("other:x")", R"("xcode:x")", R"("code:a"b")" }
     );
 
     test_schema(

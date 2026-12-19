@@ -1,0 +1,2529 @@
+{
+  "base": {
+    "beta": 2.85,
+    "prior_cheap": 0.48,
+    "signal_accuracy": 0.87,
+    "observer_s": 0.008,
+    "loop_s": 0.196,
+    "draft_setup_s": 0.05,
+    "wg_s": 0.018,
+    "row_s": 0.028,
+    "cpu_group_s": 0.0002,
+    "cpu_full_call_s": 0.0013,
+    "rollback_fixed_s": 0.012,
+    "rollback_row_s": 0.009,
+    "pin_divisor": 1
+  },
+  "GB_per_key": 0.007516837,
+  "lookup_s": 0.002,
+  "ring_s": 0.006,
+  "common_depth": 5,
+  "task_weight": 0.16666666666666666,
+  "tasks": [
+    {
+      "name": "open_miss",
+      "match": 0,
+      "offer": 0,
+      "agree_after_df2": false,
+      "df2_score": 0.8,
+      "lookup_rates": [
+        [],
+        []
+      ],
+      "lookup_routes": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "copy_hot",
+      "match": 30,
+      "offer": 5,
+      "agree_after_df2": true,
+      "df2_score": 0.89,
+      "lookup_rates": [
+        [
+          0.88,
+          0.99,
+          0.98,
+          0.98,
+          0.97
+        ],
+        [
+          0.88,
+          0.98,
+          0.97,
+          0.96,
+          0.95
+        ]
+      ],
+      "lookup_routes": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "edit_mixed",
+      "match": 13,
+      "offer": 4,
+      "agree_after_df2": true,
+      "df2_score": 0.84,
+      "lookup_rates": [
+        [
+          0.88,
+          0.96,
+          0.86,
+          0.78
+        ],
+        [
+          0.88,
+          0.5,
+          0.27,
+          0.18
+        ]
+      ],
+      "lookup_routes": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "long_false_match",
+      "match": 28,
+      "offer": 5,
+      "agree_after_df2": true,
+      "df2_score": 0.9,
+      "lookup_rates": [
+        [
+          0.88,
+          0.2,
+          0.17,
+          0.12,
+          0.1
+        ],
+        [
+          0.88,
+          0.15,
+          0.12,
+          0.1,
+          0.08
+        ]
+      ],
+      "lookup_routes": [
+        1,
+        1
+      ]
+    },
+    {
+      "name": "retrieval_disagree",
+      "match": 17,
+      "offer": 5,
+      "agree_after_df2": false,
+      "df2_score": 0.93,
+      "lookup_rates": [
+        [
+          0.1,
+          0.97,
+          0.96,
+          0.95,
+          0.94
+        ],
+        [
+          0.1,
+          0.35,
+          0.3,
+          0.25,
+          0.2
+        ]
+      ],
+      "lookup_routes": [
+        0,
+        1
+      ]
+    },
+    {
+      "name": "copy_cold_union",
+      "match": 28,
+      "offer": 5,
+      "agree_after_df2": true,
+      "df2_score": 0.89,
+      "lookup_rates": [
+        [
+          0.88,
+          0.99,
+          0.98,
+          0.98,
+          0.97
+        ],
+        [
+          0.88,
+          0.98,
+          0.97,
+          0.96,
+          0.95
+        ]
+      ],
+      "lookup_routes": [
+        1,
+        1
+      ]
+    }
+  ],
+  "source_routes": {
+    "0": [
+      {
+        "last": 0,
+        "cold_keys": 180,
+        "cpu_calls": 20,
+        "survival": 1.0
+      },
+      {
+        "last": 1,
+        "cold_keys": 200,
+        "cpu_calls": 40,
+        "survival": 0.88
+      },
+      {
+        "last": 2,
+        "cold_keys": 210,
+        "cpu_calls": 60,
+        "survival": 0.8184
+      },
+      {
+        "last": 3,
+        "cold_keys": 210,
+        "cpu_calls": 80,
+        "survival": 0.7447440000000001
+      },
+      {
+        "last": 4,
+        "cold_keys": 220,
+        "cpu_calls": 100,
+        "survival": 0.64047984
+      },
+      {
+        "last": 5,
+        "cold_keys": 220,
+        "cpu_calls": 120,
+        "survival": 0.48676467840000004
+      }
+    ],
+    "1": [
+      {
+        "last": 0,
+        "cold_keys": 180,
+        "cpu_calls": 20,
+        "survival": 1.0
+      },
+      {
+        "last": 1,
+        "cold_keys": 200,
+        "cpu_calls": 40,
+        "survival": 0.88
+      },
+      {
+        "last": 2,
+        "cold_keys": 360,
+        "cpu_calls": 60,
+        "survival": 0.4048
+      },
+      {
+        "last": 3,
+        "cold_keys": 520,
+        "cpu_calls": 80,
+        "survival": 0.129536
+      },
+      {
+        "last": 4,
+        "cold_keys": 680,
+        "cpu_calls": 100,
+        "survival": 0.03238400000000001
+      },
+      {
+        "last": 5,
+        "cold_keys": 840,
+        "cpu_calls": 120,
+        "survival": 0.006476800000000001
+      }
+    ]
+  },
+  "wave05_parity": {
+    "fixed": {
+      "plan": {
+        "source": "D",
+        "k": 1,
+        "ends": [
+          1
+        ],
+        "signal": false,
+        "probe_lookup": false,
+        "run_df2": true,
+        "keep_ring": false,
+        "pretest": true
+      },
+      "seconds": 0.8600173333333334,
+      "tokens": 1.88,
+      "GB": 1.5033674000000004,
+      "cpu_group_keys": 20.0,
+      "cpu_full_calls": 40.0,
+      "wasted_rows": 0.12,
+      "rollback_s": 0.0025199999999999997,
+      "second_group": 0.0,
+      "df2_calls": 0.9999999999999998,
+      "lookup_round": 0.0,
+      "p95_s": 0.8784973333333335,
+      "tps": 2.1860024526637445,
+      "GB_per_token": 0.7996635106382981
+    },
+    "split_no_pretest": {
+      "plan": {
+        "source": "D",
+        "k": 2,
+        "ends": [
+          4
+        ],
+        "signal": false,
+        "probe_lookup": false,
+        "run_df2": true,
+        "keep_ring": false,
+        "pretest": false
+      },
+      "seconds": 1.4269241768789331,
+      "tokens": 3.2324338431999995,
+      "GB": 2.70070211589248,
+      "cpu_group_keys": 32.06656,
+      "cpu_full_calls": 84.13312,
+      "wasted_rows": 0.9742221567999999,
+      "rollback_s": 0.016876759372799997,
+      "second_group": 0.6033279999999999,
+      "df2_calls": 0.9999999999999998,
+      "lookup_round": 0.0,
+      "p95_s": 2.3374909333333336,
+      "tps": 2.2653157719075177,
+      "GB_per_token": 0.8355011260551823
+    },
+    "none": {
+      "plan": {
+        "source": "D",
+        "k": 2,
+        "ends": [
+          5
+        ],
+        "signal": false,
+        "probe_lookup": false,
+        "run_df2": true,
+        "keep_ring": false,
+        "pretest": true
+      },
+      "seconds": 1.3307295169175042,
+      "tokens": 3.4694488248319995,
+      "GB": 2.4347557974316416,
+      "cpu_group_keys": 28.4967168,
+      "cpu_full_calls": 85.4901504,
+      "wasted_rows": 0.805058695168,
+      "rollback_s": 0.014259442556927997,
+      "second_group": 0.42483584,
+      "df2_calls": 0.9999999999999998,
+      "lookup_round": 0.0,
+      "p95_s": 2.8134888,
+      "tps": 2.6071780784337113,
+      "GB_per_token": 0.7017702005013835
+    },
+    "signal": {
+      "plan": {
+        "source": "D",
+        "k": 1,
+        "ends": [
+          5,
+          1
+        ],
+        "signal": true,
+        "probe_lookup": false,
+        "run_df2": true,
+        "keep_ring": false,
+        "pretest": true
+      },
+      "seconds": 1.0239421747288475,
+      "tokens": 3.0422543489638407,
+      "GB": 1.686391436435328,
+      "cpu_group_keys": 27.382566399999998,
+      "cpu_full_calls": 69.5302656,
+      "wasted_rows": 0.43425893103616,
+      "rollback_s": 0.007333341082767359,
+      "second_group": 0.36912832,
+      "df2_calls": 1.0,
+      "lookup_round": 0.0,
+      "p95_s": 1.1952470666666668,
+      "tps": 2.9711192917407345,
+      "GB_per_token": 0.5543229602119544
+    }
+  },
+  "default": {
+    "cases": {
+      "open_miss": {
+        "target": {
+          "plan": {
+            "source": "T",
+            "k": 0,
+            "ends": [
+              0
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": false,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.7007475999999999,
+          "tokens": 0.9999999999999998,
+          "GB": 1.35303066,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 20.0,
+          "wasted_rows": 0.0,
+          "rollback_s": 0.0,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.0,
+          "p95_s": 0.7007475999999999,
+          "tps": 1.4270473420101615,
+          "GB_per_token": 1.3530306600000002
+        },
+        "legacy_no_skip": {
+          "plan": {
+            "source": "D",
+            "k": 2,
+            "ends": [
+              2
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.155006272,
+          "tokens": 2.483328,
+          "GB": 2.1648490560000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 59.99999999999999,
+          "wasted_rows": 0.516672,
+          "rollback_s": 0.009410111999999998,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 1.3654952,
+          "tps": 2.150055857012697,
+          "GB_per_token": 0.871753169939694
+        },
+        "legacy_skip8": {
+          "plan": {
+            "source": "D",
+            "k": 2,
+            "ends": [
+              2
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.155006272,
+          "tokens": 2.483328,
+          "GB": 2.1648490560000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 59.99999999999999,
+          "wasted_rows": 0.516672,
+          "rollback_s": 0.009410111999999998,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 1.3654952,
+          "tps": 2.150055857012697,
+          "GB_per_token": 0.871753169939694
+        },
+        "legacy_warm_skip8": {
+          "plan": {
+            "source": "D",
+            "k": 2,
+            "ends": [
+              2
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.155006272,
+          "tokens": 2.483328,
+          "GB": 2.1648490560000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 59.99999999999999,
+          "wasted_rows": 0.516672,
+          "rollback_s": 0.009410111999999998,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 1.3654952,
+          "tps": 2.150055857012697,
+          "GB_per_token": 0.871753169939694
+        },
+        "df2_fixed": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.8600173333333334,
+          "tokens": 1.88,
+          "GB": 1.5033674000000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 40.0,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 0.8784973333333335,
+          "tps": 2.1860024526637445,
+          "GB_per_token": 0.7996635106382981
+        },
+        "wave05_df2": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        },
+        "dual_fixed": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.8600173333333334,
+          "tokens": 1.88,
+          "GB": 1.5033674000000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 40.0,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 0.8784973333333335,
+          "tps": 2.1860024526637445,
+          "GB_per_token": 0.7996635106382981
+        },
+        "fusion": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        }
+      },
+      "copy_hot": {
+        "target": {
+          "plan": {
+            "source": "T",
+            "k": 0,
+            "ends": [
+              0
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": false,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.7007475999999999,
+          "tokens": 0.9999999999999998,
+          "GB": 1.35303066,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 20.0,
+          "wasted_rows": 0.0,
+          "rollback_s": 0.0,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.0,
+          "p95_s": 0.7007475999999999,
+          "tps": 1.4270473420101615,
+          "GB_per_token": 1.3530306600000002
+        },
+        "legacy_no_skip": {
+          "plan": {
+            "source": "L",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": true,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 1.1440393498082988,
+          "tokens": 5.196924830207999,
+          "GB": 1.65370414,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 120.0,
+          "wasted_rows": 0.8030751697920002,
+          "rollback_s": 0.009792283141632,
+          "second_group": 0.0,
+          "df2_calls": 1.0000000000000002,
+          "lookup_round": 1.0000000000000002,
+          "p95_s": 1.1912470666666666,
+          "tps": 4.542610209236966,
+          "GB_per_token": 0.3182082085135361
+        },
+        "legacy_skip8": {
+          "plan": {
+            "source": "L",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 1.0940393498082988,
+          "tokens": 5.196924830207999,
+          "GB": 1.65370414,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 120.0,
+          "wasted_rows": 0.8030751697920002,
+          "rollback_s": 0.009792283141632,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 1.0000000000000002,
+          "p95_s": 1.1412470666666668,
+          "tps": 4.750217468063303,
+          "GB_per_token": 0.3182082085135361
+        },
+        "legacy_warm_skip8": {
+          "plan": {
+            "source": "L",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 1.0940393498082988,
+          "tokens": 5.196924830207999,
+          "GB": 1.65370414,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 120.0,
+          "wasted_rows": 0.8030751697920002,
+          "rollback_s": 0.009792283141632,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 1.0000000000000002,
+          "p95_s": 1.1412470666666668,
+          "tps": 4.750217468063303,
+          "GB_per_token": 0.3182082085135361
+        },
+        "df2_fixed": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.8600173333333334,
+          "tokens": 1.88,
+          "GB": 1.5033674000000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 40.0,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 0.8784973333333335,
+          "tps": 2.1860024526637445,
+          "GB_per_token": 0.7996635106382981
+        },
+        "wave05_df2": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        },
+        "dual_fixed": {
+          "plan": {
+            "source": "L",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 1.0940393498082988,
+          "tokens": 5.196924830207999,
+          "GB": 1.65370414,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 120.0,
+          "wasted_rows": 0.8030751697920002,
+          "rollback_s": 0.009792283141632,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 1.0000000000000002,
+          "p95_s": 1.1412470666666668,
+          "tps": 4.750217468063303,
+          "GB_per_token": 0.3182082085135361
+        },
+        "fusion": {
+          "plan": {
+            "source": "L",
+            "k": 0,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 1.0614994138082987,
+          "tokens": 5.196924830207999,
+          "GB": 1.6176233224,
+          "cpu_group_keys": 37.599999999999994,
+          "cpu_full_calls": 108.0,
+          "wasted_rows": 0.20307516979200016,
+          "rollback_s": 0.002952283141632002,
+          "second_group": 0.8799999999999999,
+          "df2_calls": 0.0,
+          "lookup_round": 1.0000000000000002,
+          "p95_s": 1.1362470666666666,
+          "tps": 4.895833914371371,
+          "GB_per_token": 0.3112654839641498
+        }
+      },
+      "edit_mixed": {
+        "target": {
+          "plan": {
+            "source": "T",
+            "k": 0,
+            "ends": [
+              0
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": false,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.7007475999999999,
+          "tokens": 0.9999999999999998,
+          "GB": 1.35303066,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 20.0,
+          "wasted_rows": 0.0,
+          "rollback_s": 0.0,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.0,
+          "p95_s": 0.7007475999999999,
+          "tps": 1.4270473420101615,
+          "GB_per_token": 1.3530306600000002
+        },
+        "legacy_no_skip": {
+          "plan": {
+            "source": "L",
+            "k": 4,
+            "ends": [
+              4
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": true,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 1.7358647893461334,
+          "tokens": 3.2079452032,
+          "GB": 3.4517315504000003,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 100.00000000000001,
+          "wasted_rows": 1.7920547968000002,
+          "rollback_s": 0.024730912012799998,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999999,
+          "lookup_round": 0.9999999999999999,
+          "p95_s": 2.3414909333333336,
+          "tps": 1.8480386392354733,
+          "GB_per_token": 1.0759945484594993
+        },
+        "legacy_skip8": {
+          "plan": {
+            "source": "L",
+            "k": 4,
+            "ends": [
+              4
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 1.6858647893461334,
+          "tokens": 3.2079452032,
+          "GB": 3.4517315504000003,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 100.00000000000001,
+          "wasted_rows": 1.7920547968000002,
+          "rollback_s": 0.024730912012799998,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.9999999999999999,
+          "p95_s": 2.2914909333333338,
+          "tps": 1.9028484511170134,
+          "GB_per_token": 1.0759945484594993
+        },
+        "legacy_warm_skip8": {
+          "plan": {
+            "source": "L",
+            "k": 4,
+            "ends": [
+              4
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 1.6858647893461334,
+          "tokens": 3.2079452032,
+          "GB": 3.4517315504000003,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 100.00000000000001,
+          "wasted_rows": 1.7920547968000002,
+          "rollback_s": 0.024730912012799998,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.9999999999999999,
+          "p95_s": 2.2914909333333338,
+          "tps": 1.9028484511170134,
+          "GB_per_token": 1.0759945484594993
+        },
+        "df2_fixed": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.8600173333333334,
+          "tokens": 1.88,
+          "GB": 1.5033674000000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 40.0,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 0.8784973333333335,
+          "tps": 2.1860024526637445,
+          "GB_per_token": 0.7996635106382981
+        },
+        "wave05_df2": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        },
+        "dual_fixed": {
+          "plan": {
+            "source": "L",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 0.8180173333333336,
+          "tokens": 1.8800000000000001,
+          "GB": 1.5033674000000001,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 40.0,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.9999999999999999,
+          "p95_s": 0.8364973333333335,
+          "tps": 2.298239809099399,
+          "GB_per_token": 0.7996635106382979
+        },
+        "fusion": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        }
+      },
+      "long_false_match": {
+        "target": {
+          "plan": {
+            "source": "T",
+            "k": 0,
+            "ends": [
+              0
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": false,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.7007475999999999,
+          "tokens": 0.9999999999999998,
+          "GB": 1.35303066,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 20.0,
+          "wasted_rows": 0.0,
+          "rollback_s": 0.0,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.0,
+          "p95_s": 0.7007475999999999,
+          "tps": 1.4270473420101615,
+          "GB_per_token": 1.3530306600000002
+        },
+        "legacy_no_skip": {
+          "plan": {
+            "source": "L",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": true,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 2.8169594078464,
+          "tokens": 2.0585037056,
+          "GB": 6.314143079999999,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 120.0,
+          "wasted_rows": 3.9414962944000003,
+          "rollback_s": 0.047470607846400004,
+          "second_group": 0.0,
+          "df2_calls": 1.0,
+          "lookup_round": 1.0,
+          "p95_s": 2.8264888000000004,
+          "tps": 0.7307537694246548,
+          "GB_per_token": 3.067345986710085
+        },
+        "legacy_skip8": {
+          "plan": {
+            "source": "L",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 2.766959407846401,
+          "tokens": 2.0585037056,
+          "GB": 6.314143079999999,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 120.0,
+          "wasted_rows": 3.9414962944000003,
+          "rollback_s": 0.047470607846400004,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 1.0,
+          "p95_s": 2.7764888000000005,
+          "tps": 0.7439587656264857,
+          "GB_per_token": 3.067345986710085
+        },
+        "legacy_warm_skip8": {
+          "plan": {
+            "source": "L",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 2.766959407846401,
+          "tokens": 2.0585037056,
+          "GB": 6.314143079999999,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 120.0,
+          "wasted_rows": 3.9414962944000003,
+          "rollback_s": 0.047470607846400004,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 1.0,
+          "p95_s": 2.7764888000000005,
+          "tps": 0.7439587656264857,
+          "GB_per_token": 3.067345986710085
+        },
+        "df2_fixed": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.8600173333333334,
+          "tokens": 1.88,
+          "GB": 1.5033674000000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 40.0,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 0.8784973333333335,
+          "tps": 2.1860024526637445,
+          "GB_per_token": 0.7996635106382981
+        },
+        "wave05_df2": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        },
+        "dual_fixed": {
+          "plan": {
+            "source": "L",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 0.8180173333333336,
+          "tokens": 1.8800000000000001,
+          "GB": 1.5033674000000001,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 39.99999999999999,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 1.0,
+          "p95_s": 0.8364973333333335,
+          "tps": 2.298239809099399,
+          "GB_per_token": 0.7996635106382979
+        },
+        "fusion": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        }
+      },
+      "retrieval_disagree": {
+        "target": {
+          "plan": {
+            "source": "T",
+            "k": 0,
+            "ends": [
+              0
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": false,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.7007475999999999,
+          "tokens": 0.9999999999999998,
+          "GB": 1.35303066,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 20.0,
+          "wasted_rows": 0.0,
+          "rollback_s": 0.0,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.0,
+          "p95_s": 0.7007475999999999,
+          "tps": 1.4270473420101615,
+          "GB_per_token": 1.3530306600000002
+        },
+        "legacy_no_skip": {
+          "plan": {
+            "source": "D",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 2.0105035487969283,
+          "tokens": 3.4694488248319995,
+          "GB": 4.0771323888,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 119.99999999999999,
+          "wasted_rows": 2.5305511751679997,
+          "rollback_s": 0.031930780796927995,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 2.8204888000000006,
+          "tps": 1.7256616268636253,
+          "GB_per_token": 1.1751527676726652
+        },
+        "legacy_skip8": {
+          "plan": {
+            "source": "L",
+            "k": 4,
+            "ends": [
+              4
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 1.7062792368133335,
+          "tokens": 1.25874532,
+          "GB": 3.4517315504000003,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 100.0,
+          "wasted_rows": 3.7412546800000004,
+          "rollback_s": 0.045145359479999994,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.9999999999999999,
+          "p95_s": 2.2914909333333338,
+          "tps": 0.7377135540551072,
+          "GB_per_token": 2.7422001063725903
+        },
+        "legacy_warm_skip8": {
+          "plan": {
+            "source": "L",
+            "k": 4,
+            "ends": [
+              4
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 1.7062792368133335,
+          "tokens": 1.25874532,
+          "GB": 3.4517315504000003,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 100.0,
+          "wasted_rows": 3.7412546800000004,
+          "rollback_s": 0.045145359479999994,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.9999999999999999,
+          "p95_s": 2.2914909333333338,
+          "tps": 0.7377135540551072,
+          "GB_per_token": 2.7422001063725903
+        },
+        "df2_fixed": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.8600173333333334,
+          "tokens": 1.88,
+          "GB": 1.5033674000000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 40.0,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 0.8784973333333335,
+          "tps": 2.1860024526637445,
+          "GB_per_token": 0.7996635106382981
+        },
+        "wave05_df2": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        },
+        "dual_fixed": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.8600173333333334,
+          "tokens": 1.88,
+          "GB": 1.5033674000000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 40.0,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 0.8784973333333335,
+          "tps": 2.1860024526637445,
+          "GB_per_token": 0.7996635106382981
+        },
+        "fusion": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        }
+      },
+      "copy_cold_union": {
+        "target": {
+          "plan": {
+            "source": "T",
+            "k": 0,
+            "ends": [
+              0
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": false,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.7007475999999999,
+          "tokens": 0.9999999999999998,
+          "GB": 1.35303066,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 20.0,
+          "wasted_rows": 0.0,
+          "rollback_s": 0.0,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 0.0,
+          "p95_s": 0.7007475999999999,
+          "tps": 1.4270473420101615,
+          "GB_per_token": 1.3530306600000002
+        },
+        "legacy_no_skip": {
+          "plan": {
+            "source": "L",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": true,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 2.7792810831416324,
+          "tokens": 5.196924830207999,
+          "GB": 6.31414308,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 120.0,
+          "wasted_rows": 0.8030751697920002,
+          "rollback_s": 0.009792283141632,
+          "second_group": 0.0,
+          "df2_calls": 1.0000000000000002,
+          "lookup_round": 1.0000000000000002,
+          "p95_s": 2.8264888000000004,
+          "tps": 1.8698809781173773,
+          "GB_per_token": 1.2149767961425921
+        },
+        "legacy_skip8": {
+          "plan": {
+            "source": "L",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 2.729281083141632,
+          "tokens": 5.196924830207999,
+          "GB": 6.31414308,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 120.0,
+          "wasted_rows": 0.8030751697920002,
+          "rollback_s": 0.009792283141632,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 1.0000000000000002,
+          "p95_s": 2.7764888000000005,
+          "tps": 1.9041369034170352,
+          "GB_per_token": 1.2149767961425921
+        },
+        "legacy_warm_skip8": {
+          "plan": {
+            "source": "L",
+            "k": 5,
+            "ends": [
+              5
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 2.729281083141632,
+          "tokens": 5.196924830207999,
+          "GB": 6.31414308,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 120.0,
+          "wasted_rows": 0.8030751697920002,
+          "rollback_s": 0.009792283141632,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 1.0000000000000002,
+          "p95_s": 2.7764888000000005,
+          "tps": 1.9041369034170352,
+          "GB_per_token": 1.2149767961425921
+        },
+        "df2_fixed": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 0.8600173333333334,
+          "tokens": 1.88,
+          "GB": 1.5033674000000004,
+          "cpu_group_keys": 20.0,
+          "cpu_full_calls": 40.0,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.9999999999999998,
+          "lookup_round": 0.0,
+          "p95_s": 0.8784973333333335,
+          "tps": 2.1860024526637445,
+          "GB_per_token": 0.7996635106382981
+        },
+        "wave05_df2": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        },
+        "dual_fixed": {
+          "plan": {
+            "source": "L",
+            "k": 1,
+            "ends": [
+              1
+            ],
+            "signal": false,
+            "probe_lookup": true,
+            "run_df2": false,
+            "keep_ring": true,
+            "pretest": true
+          },
+          "seconds": 0.8180173333333335,
+          "tokens": 1.8800000000000003,
+          "GB": 1.5033674000000001,
+          "cpu_group_keys": 19.999999999999996,
+          "cpu_full_calls": 39.99999999999999,
+          "wasted_rows": 0.12,
+          "rollback_s": 0.0025199999999999997,
+          "second_group": 0.0,
+          "df2_calls": 0.0,
+          "lookup_round": 1.0000000000000002,
+          "p95_s": 0.8364973333333335,
+          "tps": 2.2982398090993996,
+          "GB_per_token": 0.7996635106382978
+        },
+        "fusion": {
+          "plan": {
+            "source": "D",
+            "k": 1,
+            "ends": [
+              5,
+              1
+            ],
+            "signal": true,
+            "probe_lookup": false,
+            "run_df2": true,
+            "keep_ring": false,
+            "pretest": true
+          },
+          "seconds": 1.0239421747288475,
+          "tokens": 3.0422543489638407,
+          "GB": 1.686391436435328,
+          "cpu_group_keys": 27.382566399999998,
+          "cpu_full_calls": 69.5302656,
+          "wasted_rows": 0.43425893103616,
+          "rollback_s": 0.007333341082767359,
+          "second_group": 0.36912832,
+          "df2_calls": 1.0,
+          "lookup_round": 0.0,
+          "p95_s": 1.1952470666666668,
+          "tps": 2.9711192917407345,
+          "GB_per_token": 0.5543229602119544
+        }
+      }
+    },
+    "mixture": {
+      "target": {
+        "seconds": 0.7007475999999999,
+        "tokens": 0.9999999999999998,
+        "GB": 1.35303066,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 20.0,
+        "wasted_rows": 0.0,
+        "rollback_s": 0.0,
+        "second_group": 0.0,
+        "df2_calls": 0.0,
+        "lookup_round": 0.0,
+        "p95_s": 0.7007475999999999,
+        "tps": 1.4270473420101615,
+        "GB_per_token": 1.3530306600000002
+      },
+      "legacy_no_skip": {
+        "seconds": 1.9402757418232321,
+        "tokens": 3.6021792323413333,
+        "GB": 3.9959505492,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 106.66666666666667,
+        "wasted_rows": 1.731154100992,
+        "rollback_s": 0.022187829823232,
+        "second_group": 0.0,
+        "df2_calls": 1.0,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 2.8204888000000006,
+        "tps": 1.8565295409798037,
+        "GB_per_token": 1.1093147485064823
+      },
+      "legacy_skip8": {
+        "seconds": 1.856238356492633,
+        "tokens": 3.233728648202667,
+        "GB": 3.8917170761333333,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 103.33333333333334,
+        "wasted_rows": 1.9329380184640002,
+        "rollback_s": 0.024390259603744,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 2.7674888000000006,
+        "tps": 1.7420869668444978,
+        "GB_per_token": 1.203476698113301
+      },
+      "legacy_warm_skip8": {
+        "seconds": 1.856238356492633,
+        "tokens": 3.233728648202667,
+        "GB": 3.8917170761333333,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 103.33333333333334,
+        "wasted_rows": 1.9329380184640002,
+        "rollback_s": 0.024390259603744,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 2.7674888000000006,
+        "tps": 1.7420869668444978,
+        "GB_per_token": 1.203476698113301
+      },
+      "df2_fixed": {
+        "seconds": 0.8600173333333333,
+        "tokens": 1.8799999999999997,
+        "GB": 1.5033674000000004,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 40.0,
+        "wasted_rows": 0.12000000000000001,
+        "rollback_s": 0.0025199999999999997,
+        "second_group": 0.0,
+        "df2_calls": 0.9999999999999998,
+        "lookup_round": 0.0,
+        "p95_s": 0.8784973333333335,
+        "tps": 2.1860024526637445,
+        "GB_per_token": 0.7996635106382982
+      },
+      "wave05_df2": {
+        "seconds": 1.0239421747288475,
+        "tokens": 3.0422543489638407,
+        "GB": 1.6863914364353279,
+        "cpu_group_keys": 27.382566399999995,
+        "cpu_full_calls": 69.5302656,
+        "wasted_rows": 0.43425893103616003,
+        "rollback_s": 0.007333341082767358,
+        "second_group": 0.36912832,
+        "df2_calls": 0.9999999999999999,
+        "lookup_round": 0.0,
+        "p95_s": 1.1952470666666668,
+        "tps": 2.9711192917407345,
+        "GB_per_token": 0.5543229602119543
+      },
+      "dual_fixed": {
+        "seconds": 0.8780210027458277,
+        "tokens": 2.432820805034667,
+        "GB": 1.5284235233333336,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 53.33333333333333,
+        "wasted_rows": 0.233845861632,
+        "rollback_s": 0.003732047190271999,
+        "second_group": 0.0,
+        "df2_calls": 0.33333333333333326,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 1.0842470666666668,
+        "tps": 2.7708002398878007,
+        "GB_per_token": 0.6282515835816169
+      },
+      "fusion": {
+        "seconds": 1.0302017145754228,
+        "tokens": 3.4013660958378673,
+        "GB": 1.6749300840961068,
+        "cpu_group_keys": 29.085471999999996,
+        "cpu_full_calls": 75.941888,
+        "wasted_rows": 0.3957283041621334,
+        "rollback_s": 0.006603164759244799,
+        "second_group": 0.4542736,
+        "df2_calls": 0.8333333333333333,
+        "lookup_round": 0.1666666666666667,
+        "p95_s": 1.1862470666666667,
+        "tps": 3.3016505871761948,
+        "GB_per_token": 0.4924286409938819
+      }
+    }
+  },
+  "sensitivities": {
+    "no_retention": {
+      "target": {
+        "seconds": 0.7007475999999999,
+        "tokens": 0.9999999999999998,
+        "GB": 1.35303066,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 20.0,
+        "wasted_rows": 0.0,
+        "rollback_s": 0.0,
+        "second_group": 0.0,
+        "df2_calls": 0.0,
+        "lookup_round": 0.0,
+        "p95_s": 0.7007475999999999,
+        "tps": 1.4270473420101615,
+        "GB_per_token": 1.3530306600000002
+      },
+      "legacy_no_skip": {
+        "seconds": 1.9402757418232321,
+        "tokens": 3.6021792323413333,
+        "GB": 3.9959505492,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 106.66666666666667,
+        "wasted_rows": 1.731154100992,
+        "rollback_s": 0.022187829823232,
+        "second_group": 0.0,
+        "df2_calls": 1.0,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 2.8204888000000006,
+        "tps": 1.8565295409798037,
+        "GB_per_token": 1.1093147485064823
+      },
+      "legacy_skip8": {
+        "seconds": 1.856238356492633,
+        "tokens": 3.233728648202667,
+        "GB": 3.8917170761333333,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 103.33333333333334,
+        "wasted_rows": 1.9329380184640002,
+        "rollback_s": 0.024390259603744,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 2.7674888000000006,
+        "tps": 1.7420869668444978,
+        "GB_per_token": 1.203476698113301
+      },
+      "legacy_warm_skip8": {
+        "seconds": 1.856238356492633,
+        "tokens": 3.233728648202667,
+        "GB": 3.8917170761333333,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 103.33333333333334,
+        "wasted_rows": 1.9329380184640002,
+        "rollback_s": 0.024390259603744,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 2.7674888000000006,
+        "tps": 1.7420869668444978,
+        "GB_per_token": 1.203476698113301
+      },
+      "df2_fixed": {
+        "seconds": 0.8600173333333333,
+        "tokens": 1.8799999999999997,
+        "GB": 1.5033674000000004,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 40.0,
+        "wasted_rows": 0.12000000000000001,
+        "rollback_s": 0.0025199999999999997,
+        "second_group": 0.0,
+        "df2_calls": 0.9999999999999998,
+        "lookup_round": 0.0,
+        "p95_s": 0.8784973333333335,
+        "tps": 2.1860024526637445,
+        "GB_per_token": 0.7996635106382982
+      },
+      "wave05_df2": {
+        "seconds": 1.1786232308469489,
+        "tokens": 3.0422543489638407,
+        "GB": 2.1272324463719174,
+        "cpu_group_keys": 27.382566399999995,
+        "cpu_full_calls": 69.5302656,
+        "wasted_rows": 0.43425893103616003,
+        "rollback_s": 0.007333341082767358,
+        "second_group": 0.36912832,
+        "df2_calls": 0.9999999999999999,
+        "lookup_round": 0.0,
+        "p95_s": 1.6436198000000002,
+        "tps": 2.581193267994304,
+        "GB_per_token": 0.6992289934917605
+      },
+      "dual_fixed": {
+        "seconds": 0.8780210027458277,
+        "tokens": 2.432820805034667,
+        "GB": 1.5284235233333336,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 53.33333333333333,
+        "wasted_rows": 0.233845861632,
+        "rollback_s": 0.003732047190271999,
+        "second_group": 0.0,
+        "df2_calls": 0.33333333333333326,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 1.0842470666666668,
+        "tps": 2.7708002398878007,
+        "GB_per_token": 0.6282515835816169
+      },
+      "fusion": {
+        "seconds": 1.1645259173405071,
+        "tokens": 3.4013660958378673,
+        "GB": 2.048311061976598,
+        "cpu_group_keys": 26.15213866666666,
+        "cpu_full_calls": 77.941888,
+        "wasted_rows": 0.4957283041621334,
+        "rollback_s": 0.007743164759244798,
+        "second_group": 0.30760693333333333,
+        "df2_calls": 0.8333333333333333,
+        "lookup_round": 0.1666666666666667,
+        "p95_s": 1.6346198000000003,
+        "tps": 2.9208161408771023,
+        "GB_per_token": 0.6022024693205017
+      }
+    },
+    "beta_2.28": {
+      "target": {
+        "seconds": 0.8194345,
+        "tokens": 0.9999999999999998,
+        "GB": 1.35303066,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 20.0,
+        "wasted_rows": 0.0,
+        "rollback_s": 0.0,
+        "second_group": 0.0,
+        "df2_calls": 0.0,
+        "lookup_round": 0.0,
+        "p95_s": 0.8194345000000001,
+        "tps": 1.2203537927680612,
+        "GB_per_token": 1.3530306600000002
+      },
+      "legacy_no_skip": {
+        "seconds": 2.2907977198232325,
+        "tokens": 3.6021792323413333,
+        "GB": 3.9959505492,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 106.66666666666667,
+        "wasted_rows": 1.731154100992,
+        "rollback_s": 0.022187829823232,
+        "second_group": 0.0,
+        "df2_calls": 1.0,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 3.3743610000000004,
+        "tps": 1.572456267600656,
+        "GB_per_token": 1.1093147485064823
+      },
+      "legacy_skip8": {
+        "seconds": 2.1976170473815224,
+        "tokens": 3.233728648202667,
+        "GB": 3.8917170761333333,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 103.33333333333334,
+        "wasted_rows": 1.9329380184640002,
+        "rollback_s": 0.024390259603744,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 3.321361000000001,
+        "tps": 1.4714704966707823,
+        "GB_per_token": 1.203476698113301
+      },
+      "legacy_warm_skip8": {
+        "seconds": 2.080132227048278,
+        "tokens": 3.1792354010026664,
+        "GB": 3.6712231907999997,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 96.66666666666667,
+        "wasted_rows": 1.6540979323306666,
+        "rollback_s": 0.021613283714943997,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 3.321361000000001,
+        "tps": 1.5283813979047014,
+        "GB_per_token": 1.1547503496099
+      },
+      "df2_fixed": {
+        "seconds": 0.9918916666666667,
+        "tokens": 1.8799999999999997,
+        "GB": 1.5033674000000004,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 40.0,
+        "wasted_rows": 0.12000000000000001,
+        "rollback_s": 0.0025199999999999997,
+        "second_group": 0.0,
+        "df2_calls": 0.9999999999999998,
+        "lookup_round": 0.0,
+        "p95_s": 1.010371666666667,
+        "tps": 1.895368277785712,
+        "GB_per_token": 0.7996635106382982
+      },
+      "wave05_df2": {
+        "seconds": 1.1718712481003675,
+        "tokens": 3.0422543489638407,
+        "GB": 1.6863914364353279,
+        "cpu_group_keys": 27.382566399999995,
+        "cpu_full_calls": 69.5302656,
+        "wasted_rows": 0.43425893103616003,
+        "rollback_s": 0.007333341082767358,
+        "second_group": 0.36912832,
+        "df2_calls": 0.9999999999999999,
+        "lookup_round": 0.0,
+        "p95_s": 1.3403088333333335,
+        "tps": 2.5960653560665565,
+        "GB_per_token": 0.5543229602119543
+      },
+      "dual_fixed": {
+        "seconds": 1.0120932416347166,
+        "tokens": 2.432820805034667,
+        "GB": 1.5284235233333336,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 53.33333333333333,
+        "wasted_rows": 0.233845861632,
+        "rollback_s": 0.003732047190271999,
+        "second_group": 0.0,
+        "df2_calls": 0.33333333333333326,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 1.2293088333333335,
+        "tps": 2.403751655435634,
+        "GB_per_token": 0.6282515835816169
+      },
+      "fusion": {
+        "seconds": 1.1771254061628005,
+        "tokens": 3.4013660958378673,
+        "GB": 1.6749300840961068,
+        "cpu_group_keys": 29.085471999999996,
+        "cpu_full_calls": 75.941888,
+        "wasted_rows": 0.3957283041621334,
+        "rollback_s": 0.006603164759244799,
+        "second_group": 0.4542736,
+        "df2_calls": 0.8333333333333333,
+        "lookup_round": 0.1666666666666667,
+        "p95_s": 1.3313088333333334,
+        "tps": 2.889552870093645,
+        "GB_per_token": 0.4924286409938819
+      }
+    },
+    "cpu_call_x3": {
+      "target": {
+        "seconds": 0.7527475999999999,
+        "tokens": 0.9999999999999998,
+        "GB": 1.35303066,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 20.0,
+        "wasted_rows": 0.0,
+        "rollback_s": 0.0,
+        "second_group": 0.0,
+        "df2_calls": 0.0,
+        "lookup_round": 0.0,
+        "p95_s": 0.7527476,
+        "tps": 1.3284665404446323,
+        "GB_per_token": 1.3530306600000002
+      },
+      "legacy_no_skip": {
+        "seconds": 2.2176090751565654,
+        "tokens": 3.6021792323413333,
+        "GB": 3.9959505492,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 106.66666666666667,
+        "wasted_rows": 1.731154100992,
+        "rollback_s": 0.022187829823232,
+        "second_group": 0.0,
+        "df2_calls": 1.0,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 3.1324888,
+        "tps": 1.6243526745519905,
+        "GB_per_token": 1.1093147485064823
+      },
+      "legacy_skip8": {
+        "seconds": 2.1249050231593,
+        "tokens": 3.233728648202667,
+        "GB": 3.8917170761333333,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 103.33333333333334,
+        "wasted_rows": 1.9329380184640002,
+        "rollback_s": 0.024390259603744,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 3.0794888000000005,
+        "tps": 1.5218226758176574,
+        "GB_per_token": 1.203476698113301
+      },
+      "legacy_warm_skip8": {
+        "seconds": 2.009428438381611,
+        "tokens": 3.1792354010026664,
+        "GB": 3.6712231907999997,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 96.66666666666667,
+        "wasted_rows": 1.6540979323306666,
+        "rollback_s": 0.021613283714943997,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 3.0794888000000005,
+        "tps": 1.5821590559170227,
+        "GB_per_token": 1.1547503496099
+      },
+      "df2_fixed": {
+        "seconds": 0.9640173333333333,
+        "tokens": 1.8799999999999997,
+        "GB": 1.5033674000000004,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 40.0,
+        "wasted_rows": 0.12000000000000001,
+        "rollback_s": 0.0025199999999999997,
+        "second_group": 0.0,
+        "df2_calls": 0.9999999999999998,
+        "lookup_round": 0.0,
+        "p95_s": 0.9824973333333334,
+        "tps": 1.9501724035390786,
+        "GB_per_token": 0.7996635106382982
+      },
+      "wave05_df2": {
+        "seconds": 1.2047208652888477,
+        "tokens": 3.0422543489638407,
+        "GB": 1.6863914364353279,
+        "cpu_group_keys": 27.382566399999995,
+        "cpu_full_calls": 69.5302656,
+        "wasted_rows": 0.43425893103616003,
+        "rollback_s": 0.007333341082767358,
+        "second_group": 0.36912832,
+        "df2_calls": 0.9999999999999999,
+        "lookup_round": 0.0,
+        "p95_s": 1.5072470666666666,
+        "tps": 2.525277378867693,
+        "GB_per_token": 0.5543229602119543
+      },
+      "dual_fixed": {
+        "seconds": 1.0166876694124942,
+        "tokens": 2.432820805034667,
+        "GB": 1.5284235233333336,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 53.33333333333333,
+        "wasted_rows": 0.233845861632,
+        "rollback_s": 0.003732047190271999,
+        "second_group": 0.0,
+        "df2_calls": 0.33333333333333326,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 1.3962470666666666,
+        "tps": 2.3928890634038114,
+        "GB_per_token": 0.6282515835816169
+      },
+      "fusion": {
+        "seconds": 1.2276506233754227,
+        "tokens": 3.4013660958378673,
+        "GB": 1.6749300840961068,
+        "cpu_group_keys": 29.085471999999996,
+        "cpu_full_calls": 75.941888,
+        "wasted_rows": 0.3957283041621334,
+        "rollback_s": 0.006603164759244799,
+        "second_group": 0.4542736,
+        "df2_calls": 0.8333333333333333,
+        "lookup_round": 0.1666666666666667,
+        "p95_s": 1.4982470666666667,
+        "tps": 2.770630365898254,
+        "GB_per_token": 0.4924286409938819
+      }
+    },
+    "p95_1.2_per_task": {
+      "target": {
+        "seconds": 0.7007475999999999,
+        "tokens": 0.9999999999999998,
+        "GB": 1.35303066,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 20.0,
+        "wasted_rows": 0.0,
+        "rollback_s": 0.0,
+        "second_group": 0.0,
+        "df2_calls": 0.0,
+        "lookup_round": 0.0,
+        "p95_s": 0.7007475999999999,
+        "tps": 1.4270473420101615,
+        "GB_per_token": 1.3530306600000002
+      },
+      "legacy_no_skip": {
+        "seconds": 1.9402757418232321,
+        "tokens": 3.6021792323413333,
+        "GB": 3.9959505492,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 106.66666666666667,
+        "wasted_rows": 1.731154100992,
+        "rollback_s": 0.022187829823232,
+        "second_group": 0.0,
+        "df2_calls": 1.0,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 2.8204888000000006,
+        "tps": 1.8565295409798037,
+        "GB_per_token": 1.1093147485064823
+      },
+      "legacy_skip8": {
+        "seconds": 1.856238356492633,
+        "tokens": 3.233728648202667,
+        "GB": 3.8917170761333333,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 103.33333333333334,
+        "wasted_rows": 1.9329380184640002,
+        "rollback_s": 0.024390259603744,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 2.7674888000000006,
+        "tps": 1.7420869668444978,
+        "GB_per_token": 1.203476698113301
+      },
+      "legacy_warm_skip8": {
+        "seconds": 1.856238356492633,
+        "tokens": 3.233728648202667,
+        "GB": 3.8917170761333333,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 103.33333333333334,
+        "wasted_rows": 1.9329380184640002,
+        "rollback_s": 0.024390259603744,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 2.7674888000000006,
+        "tps": 1.7420869668444978,
+        "GB_per_token": 1.203476698113301
+      },
+      "df2_fixed": {
+        "seconds": 0.8600173333333333,
+        "tokens": 1.8799999999999997,
+        "GB": 1.5033674000000004,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 40.0,
+        "wasted_rows": 0.12000000000000001,
+        "rollback_s": 0.0025199999999999997,
+        "second_group": 0.0,
+        "df2_calls": 0.9999999999999998,
+        "lookup_round": 0.0,
+        "p95_s": 0.8784973333333335,
+        "tps": 2.1860024526637445,
+        "GB_per_token": 0.7996635106382982
+      },
+      "wave05_df2": {
+        "seconds": 1.0239421747288475,
+        "tokens": 3.0422543489638407,
+        "GB": 1.6863914364353279,
+        "cpu_group_keys": 27.382566399999995,
+        "cpu_full_calls": 69.5302656,
+        "wasted_rows": 0.43425893103616003,
+        "rollback_s": 0.007333341082767358,
+        "second_group": 0.36912832,
+        "df2_calls": 0.9999999999999999,
+        "lookup_round": 0.0,
+        "p95_s": 1.1952470666666668,
+        "tps": 2.9711192917407345,
+        "GB_per_token": 0.5543229602119543
+      },
+      "dual_fixed": {
+        "seconds": 0.8780210027458277,
+        "tokens": 2.432820805034667,
+        "GB": 1.5284235233333336,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 53.33333333333333,
+        "wasted_rows": 0.233845861632,
+        "rollback_s": 0.003732047190271999,
+        "second_group": 0.0,
+        "df2_calls": 0.33333333333333326,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 1.0842470666666668,
+        "tps": 2.7708002398878007,
+        "GB_per_token": 0.6282515835816169
+      },
+      "fusion": {
+        "seconds": 1.0302017145754228,
+        "tokens": 3.4013660958378673,
+        "GB": 1.6749300840961068,
+        "cpu_group_keys": 29.085471999999996,
+        "cpu_full_calls": 75.941888,
+        "wasted_rows": 0.3957283041621334,
+        "rollback_s": 0.006603164759244799,
+        "second_group": 0.4542736,
+        "df2_calls": 0.8333333333333333,
+        "lookup_round": 0.1666666666666667,
+        "p95_s": 1.1862470666666667,
+        "tps": 3.3016505871761948,
+        "GB_per_token": 0.4924286409938819
+      }
+    },
+    "uninformative_signal": {
+      "target": {
+        "seconds": 0.7007475999999999,
+        "tokens": 0.9999999999999998,
+        "GB": 1.35303066,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 20.0,
+        "wasted_rows": 0.0,
+        "rollback_s": 0.0,
+        "second_group": 0.0,
+        "df2_calls": 0.0,
+        "lookup_round": 0.0,
+        "p95_s": 0.7007475999999999,
+        "tps": 1.4270473420101615,
+        "GB_per_token": 1.3530306600000002
+      },
+      "legacy_no_skip": {
+        "seconds": 1.9402757418232321,
+        "tokens": 3.6021792323413333,
+        "GB": 3.9959505492,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 106.66666666666667,
+        "wasted_rows": 1.731154100992,
+        "rollback_s": 0.022187829823232,
+        "second_group": 0.0,
+        "df2_calls": 1.0,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 2.8204888000000006,
+        "tps": 1.8565295409798037,
+        "GB_per_token": 1.1093147485064823
+      },
+      "legacy_skip8": {
+        "seconds": 1.856238356492633,
+        "tokens": 3.233728648202667,
+        "GB": 3.8917170761333333,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 103.33333333333334,
+        "wasted_rows": 1.9329380184640002,
+        "rollback_s": 0.024390259603744,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 2.7674888000000006,
+        "tps": 1.7420869668444978,
+        "GB_per_token": 1.203476698113301
+      },
+      "legacy_warm_skip8": {
+        "seconds": 1.856238356492633,
+        "tokens": 3.233728648202667,
+        "GB": 3.8917170761333333,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 103.33333333333334,
+        "wasted_rows": 1.9329380184640002,
+        "rollback_s": 0.024390259603744,
+        "second_group": 0.0,
+        "df2_calls": 0.16666666666666663,
+        "lookup_round": 0.8333333333333334,
+        "p95_s": 2.7674888000000006,
+        "tps": 1.7420869668444978,
+        "GB_per_token": 1.203476698113301
+      },
+      "df2_fixed": {
+        "seconds": 0.8600173333333333,
+        "tokens": 1.8799999999999997,
+        "GB": 1.5033674000000004,
+        "cpu_group_keys": 20.0,
+        "cpu_full_calls": 40.0,
+        "wasted_rows": 0.12000000000000001,
+        "rollback_s": 0.0025199999999999997,
+        "second_group": 0.0,
+        "df2_calls": 0.9999999999999998,
+        "lookup_round": 0.0,
+        "p95_s": 0.8784973333333335,
+        "tps": 2.1860024526637445,
+        "GB_per_token": 0.7996635106382982
+      },
+      "wave05_df2": {
+        "seconds": 1.3307295169175042,
+        "tokens": 3.4694488248319995,
+        "GB": 2.4347557974316416,
+        "cpu_group_keys": 28.4967168,
+        "cpu_full_calls": 85.4901504,
+        "wasted_rows": 0.805058695168,
+        "rollback_s": 0.014259442556928,
+        "second_group": 0.42483584,
+        "df2_calls": 0.9999999999999998,
+        "lookup_round": 0.0,
+        "p95_s": 2.8134888,
+        "tps": 2.6071780784337113,
+        "GB_per_token": 0.7017702005013835
+      },
+      "dual_fixed": {
+        "seconds": 0.8780210027458277,
+        "tokens": 2.432820805034667,
+        "GB": 1.5284235233333336,
+        "cpu_group_keys": 19.999999999999996,
+        "cpu_full_calls": 53.33333333333333,
+        "wasted_rows": 0.233845861632,
+        "rollback_s": 0.003732047190271999,
+        "second_group": 0.0,
+        "df2_calls": 0.33333333333333326,
+        "lookup_round": 0.6666666666666667,
+        "p95_s": 1.0842470666666668,
+        "tps": 2.7708002398878007,
+        "GB_per_token": 0.6282515835816169
+      },
+      "fusion": {
+        "seconds": 1.2488992263818526,
+        "tokens": 3.6665889282559996,
+        "GB": 2.240141287437841,
+        "cpu_group_keys": 30.71215786666667,
+        "cpu_full_calls": 85.88879360000001,
+        "wasted_rows": 0.627850751744,
+        "rollback_s": 0.011201623188224,
+        "second_group": 0.5356078933333334,
+        "df2_calls": 0.6666666666666665,
+        "lookup_round": 0.33333333333333337,
+        "p95_s": 1.810493066666667,
+        "tps": 2.9358565133220247,
+        "GB_per_token": 0.6109605770569314
+      }
+    }
+  },
+  "sampling": {
+    "deterministic_lookup": {
+      "P_A": "1/2",
+      "retained": "1/2"
+    },
+    "post_draw_gate": {
+      "naive": {
+        "P_A": "3/4",
+        "retained": "1/2"
+      },
+      "conditional": {
+        "P_A": "1/2",
+        "retained": "1/4"
+      },
+      "unified": {
+        "P_A": "1/2",
+        "retained": "1/2"
+      },
+      "match": {
+        "P_A": "1/2",
+        "retained": "1/4"
+      }
+    },
+    "wave05_joint_and_sequence": {
+      "binary": {
+        "naive": {
+          "A": "3/4",
+          "retained": "1/2"
+        },
+        "standard": {
+          "A": "1/2",
+          "retained": "1"
+        },
+        "conditional": {
+          "A": "1/2",
+          "retained": "1/4"
+        },
+        "unified": {
+          "A": "1/2",
+          "retained": "1/2"
+        },
+        "match": {
+          "A": "1/2",
+          "retained": "1/4"
+        }
+      },
+      "markov_6_token_TV": {
+        "naive": "3830685584/17795940687",
+        "standard": "0",
+        "conditional": "0",
+        "unified": "0",
+        "match": "0"
+      },
+      "two_token_joint": {
+        "target": {
+          "AA": "1/4",
+          "AB": "1/4",
+          "BA": "1/4",
+          "BB": "1/4"
+        },
+        "look_at_X2_then_replace": {
+          "AA": "3/8",
+          "AB": "1/8",
+          "BA": "3/8",
+          "BB": "1/8"
+        },
+        "causal_gate": {
+          "AA": "1/4",
+          "AB": "1/4",
+          "BA": "1/4",
+          "BB": "1/4"
+        }
+      }
+    },
+    "rollback": {
+      "before": [
+        [
+          1,
+          2
+        ],
+        2,
+        3
+      ],
+      "committed": [
+        [
+          3,
+          2
+        ],
+        3,
+        6
+      ],
+      "scratch": [
+        [
+          8,
+          9
+        ],
+        5,
+        23
+      ],
+      "length_only": [
+        [
+          8,
+          9
+        ],
+        3,
+        23
+      ],
+      "next_A_restored": "11/64",
+      "next_A_length_only": "5/8"
+    }
+  }
+}

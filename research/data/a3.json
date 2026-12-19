@@ -1,0 +1,32 @@
+{
+ "size": 64513919592,
+ "base": 192,
+ "metadata": {
+  "split.no": 2,
+  "split.tensors.count": 1043,
+  "split.count": 7
+ },
+ "hashes": {
+  "split.no": "455f21fac995e12873081a5280ba7bffdd44ee6a261f70f2911aa4444071b60a",
+  "split.tensors.count": "6d7cb3412cc00275a40cc4e0f1121ef485c078bda6835df2e7ea3f65d1b1f25d",
+  "split.count": "6f71032d81601564c41aa453e399575bc8e200f8f17f2c1310bc7f6443c2e00d"
+ },
+ "tensors": [
+  {
+   "name": "per_layer_token_embd.weight",
+   "shape": [
+    256,
+    768022850
+   ],
+   "q": 10,
+   "offset": 0,
+   "span": 64513919400,
+   "absolute": 192
+  }
+ ],
+ "header_sha256": "84c309e30a8421a3c685ff077f84815536dc17284ef50b798d223c2f9e746b6f",
+ "url": "https://hf-mirror.com/AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF/resolve/9fbb67c11e44cbc58506c69854b294bb7b890d38/IQ2_XS-Engram-Q2_K/DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ2_XS-Engram-Q2_K-00003-of-00007.gguf",
+ "repo_sha": "9fbb67c11e44cbc58506c69854b294bb7b890d38",
+ "received": 131072,
+ "commit": "9fbb67c11e44cbc58506c69854b294bb7b890d38"
+}

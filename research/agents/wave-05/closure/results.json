@@ -1,0 +1,109 @@
+{
+  "exhaustive_set_vs_graph_cases": 3048,
+  "witnesses": {
+    "lose_one_boundary": 8,
+    "last_logit_first_bad_raw_full": [
+      0,
+      1
+    ],
+    "last_logit_first_bad_raw_dropped": [
+      0,
+      0
+    ],
+    "candidate_blocks": [
+      0,
+      2
+    ],
+    "candidate_later_top1": 1,
+    "ring_expected_replaced_by": [
+      7,
+      13
+    ],
+    "C2_before_and_after_replacement": [
+      [
+        5,
+        5
+      ],
+      [
+        11,
+        12
+      ]
+    ]
+  },
+  "chunk_and_branch_checks": {
+    "all_chunk_partitions": 256,
+    "cutoff_plus_replacement": 2560
+  },
+  "N_131072": {
+    "last_only": {
+      "local_boundary": 2541,
+      "complete_rows": 24150,
+      "raw_dependencies": 26690,
+      "raw_new": 26690
+    },
+    "last_then_append_at_any_rewind": {
+      "local_boundary": 2546,
+      "complete_rows": 24245,
+      "raw_dependencies": 26790,
+      "raw_new": 26790
+    },
+    "last_and_134_raw": {
+      "local_boundary": 2547,
+      "complete_rows": 24264,
+      "raw_dependencies": 26810,
+      "raw_new": 26810
+    },
+    "all_rewind_logits_then_append": {
+      "local_boundary": 2547,
+      "complete_rows": 24270,
+      "raw_dependencies": 26810,
+      "raw_new": 26810
+    },
+    "logits_4095_and_last": {
+      "local_boundary": 5082,
+      "complete_rows": 48300,
+      "raw_dependencies": 53380,
+      "raw_new": 53380
+    },
+    "last_512_append_with_exact_cut": {
+      "local_boundary": 512,
+      "complete_rows": 8955,
+      "raw_dependencies": 11495,
+      "raw_new": 9466
+    }
+  },
+  "index_scores_last_plus_134_raw": {
+    "20": {
+      "queries": 2420,
+      "causal_dense": 314267250,
+      "causal_candidate": 314267250
+    },
+    "24": {
+      "queries": 1912,
+      "causal_dense": 248782748,
+      "causal_candidate": 31319516
+    },
+    "28": {
+      "queries": 1404,
+      "causal_dense": 183040182,
+      "causal_candidate": 22998230
+    },
+    "32": {
+      "queries": 896,
+      "causal_dense": 117039552,
+      "causal_candidate": 14676928
+    },
+    "36": {
+      "queries": 388,
+      "causal_dense": 50780858,
+      "causal_candidate": 6355642
+    }
+  },
+  "candidate_query_rows": 1912,
+  "index_score_totals": {
+    "causal_dense": 913910590,
+    "causal_candidate": 389617566
+  },
+  "full_C1_new_main_plus_index_rows": 262144,
+  "full_C2_main_plus_index_rows": 393216
+}

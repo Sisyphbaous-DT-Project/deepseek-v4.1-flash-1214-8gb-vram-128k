@@ -1,0 +1,32 @@
+{
+ "size": 110595290592,
+ "base": 192,
+ "metadata": {
+  "split.no": 4,
+  "split.count": 5,
+  "split.tensors.count": 1043
+ },
+ "hashes": {
+  "split.no": "75a0567b0faa3ab2cdc8bea9b3363b32d56a8a34f8684c0b5d86a9c5eba8fb49",
+  "split.count": "1de1e67967ac494f74b89862d04c056696bb5100c00045c03b30a74bc7c755f0",
+  "split.tensors.count": "6d7cb3412cc00275a40cc4e0f1121ef485c078bda6835df2e7ea3f65d1b1f25d"
+ },
+ "tensors": [
+  {
+   "name": "per_layer_token_embd.weight",
+   "shape": [
+    256,
+    768022850
+   ],
+   "q": 20,
+   "offset": 0,
+   "span": 110595290400,
+   "absolute": 192
+  }
+ ],
+ "header_sha256": "58ee62b2f4a4ad3ba1b23769a60b8e3b6f4f982f771c84e9d6dc2ed25f76980a",
+ "url": "https://hf-mirror.com/unsloth/DeepSeek-V4.1-Flash-1214-GGUF/resolve/d84dcdef7b153330554f89c54070152486b12b8f/UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00005-of-00005.gguf",
+ "repo_sha": "d84dcdef7b153330554f89c54070152486b12b8f",
+ "received": 131072,
+ "commit": "d84dcdef7b153330554f89c54070152486b12b8f"
+}

@@ -308,6 +308,31 @@
 +        last = source::plain;
 +    }
 +};
+--- a/engine/common/json-schema-to-grammar.cpp
++++ b/engine/common/json-schema-to-grammar.cpp
+@@ -1,3 +1,4 @@
++// Modified for DS1214 v28 by Sisyphbaous-DT-Project. See the repository NOTICE.
+ #include "json-schema-to-grammar.h"
+ #include "common.h"
+
+@@ -390,7 +391,16 @@
+     }
+
+     std::string _visit_pattern(const std::string & pattern, const std::string & name) {
+-        if (!(pattern.front() == '^' && pattern.back() == '$')) {
++        // 对 ^字面前缀.+ 使用 JSON 字符规则，保留非空后缀并正确处理转义。
++        if (pattern.size() >= 4 && pattern.front() == '^' && pattern.compare(pattern.size() - 2, 2, ".+") == 0) {
++            static const std::regex literal_prefix(R"(\^[A-Za-z0-9_:/-]+\.\+)");
++            if (std::regex_match(pattern, literal_prefix)) {
++                const auto prefix = pattern.substr(1, pattern.size() - 3);
++                const auto char_rule = _add_primitive("char", PRIMITIVE_RULES.at("char"));
++                return _add_rule(name, format_literal("\"" + prefix) + " " + char_rule + "+ \"\\\"\" space");
++            }
++        }
++        if (pattern.size() < 2 || pattern.front() != '^' || pattern.back() != '$') {
+             _errors.push_back("Pattern must start with '^' and end with '$'");
+             return "";
+         }
 --- a/engine/common/speculative-suffix.h
 +++ b/engine/common/speculative-suffix.h
 @@ -1,3 +1,4 @@
@@ -9722,6 +9747,27 @@
      learning_contract(); prefetch_contract(); placement_contract(); calibration_contract(); lane_window_contract();
      homing_margin_contract(); cost_filter_contract();
      std::puts("RUNTIME_POLICY_PASS learning placement prefetch calibration homing_margin cost_filter");
+--- a/engine/tests/test-grammar-integration.cpp
++++ b/engine/tests/test-grammar-integration.cpp
+@@ -1,3 +1,4 @@
++// Modified for DS1214 v28 by Sisyphbaous-DT-Project. See the repository NOTICE.
+ #ifdef NDEBUG
+ #undef NDEBUG
+ #endif
+@@ -1164,6 +1165,13 @@
+             R"""(true)""",
+             R"""(foo)""",
+         }
++    );
++
++    test_schema(
++        "literal prefix with a nonempty JSON suffix",
++        R"({"type":"string","pattern":"^code:.+"})",
++        { R"("code:x")", R"("code:a/b")", R"("code:a\"b")" },
++        { R"("code:")", R"("other:x")", R"("xcode:x")", R"("code:a"b")" }
+     );
+
+     test_schema(
 --- a/engine/tests/test-spec-adapt.cpp
 +++ b/engine/tests/test-spec-adapt.cpp
 @@ -1,3 +1,4 @@

@@ -1,0 +1,4887 @@
+{
+  "profile_sha256": "15551b34ceeba7f40ae60f982ec56cb5285f4885d4436e95791a308157b02a32",
+  "profile_selected": {
+    "layers": 40,
+    "experts": 384,
+    "topk": 6,
+    "ssd_random": 2.85,
+    "sustained": 0.8,
+    "qd": 8,
+    "amp": 1.002,
+    "ram_cache": 8,
+    "cache_eff": 0.93,
+    "overlap": 0.62,
+    "spec_len": 0,
+    "accept": 0.75,
+    "spec_union": 0,
+    "draft_s": 0.05
+  },
+  "params": {
+    "D0_GB": 1.80044,
+    "hit_at_depth0": 0.25,
+    "depth_max": 5,
+    "c0_s": 0.196,
+    "c_extra_stream_s": 0.07,
+    "c_extra_row_s": 0.028,
+    "sched_s": 0.002,
+    "round_cap_s": 1.35,
+    "relative_gain_floor": 0.02,
+    "seed": 121403,
+    "trials": 30000
+  },
+  "cases": {
+    "local_overlap": {
+      "inputs": [
+        {
+          "add": [
+            1,
+            1,
+            1,
+            2,
+            3
+          ],
+          "conf": [
+            0.92,
+            0.89,
+            0.8,
+            0.6,
+            0.35
+          ],
+          "offset": 0,
+          "shape": "nested",
+          "true": [
+            0.92,
+            0.89,
+            0.8,
+            0.6,
+            0.35
+          ],
+          "actual_add": [
+            1,
+            1,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "empirical_outputs_by_depth": [
+        [
+          1.0,
+          1.9202666666666666,
+          2.7372,
+          3.3897333333333335,
+          3.7828333333333335,
+          3.9191333333333334
+        ]
+      ],
+      "bandwidth": {
+        "short": {
+          "beta_GBs": 2.85,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6707476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.4908737653328912
+                ],
+                "batch_tps": 1.4908737653328912,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6707476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.4908737653328912
+                ],
+                "batch_tps": 1.4908737653328912,
+                "within_cap": true,
+                "mc_batch_tps": 1.4908737653328912
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.8542470666666668,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  2.2475933192161577
+                ],
+                "batch_tps": 2.2475933192161577,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.8542470666666668,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  2.2475933192161577
+                ],
+                "batch_tps": 2.2475933192161577,
+                "within_cap": true,
+                "mc_batch_tps": 2.2479054849549374
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9102470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7284822157442084
+                ],
+                "batch_tps": 3.7284822157442084,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9102470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7284822157442084
+                ],
+                "batch_tps": 3.7284822157442084,
+                "within_cap": true,
+                "mc_batch_tps": 3.7239706201378584
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 360,
+                "miss_keys": 300,
+                "physical_GB": 2.2550511,
+                "cycle_s": 1.177246,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  3.3335618893587236
+                ],
+                "batch_tps": 3.3335618893587236,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 360,
+                "miss_keys": 300,
+                "physical_GB": 2.2550511,
+                "cycle_s": 1.177246,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  3.3335618893587236
+                ],
+                "batch_tps": 3.3335618893587236,
+                "within_cap": true,
+                "mc_batch_tps": 3.3290691438606146
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9122470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7203079341225247
+                ],
+                "batch_tps": 3.7203079341225247,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9122470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7203079341225247
+                ],
+                "batch_tps": 3.7203079341225247,
+                "within_cap": true,
+                "mc_batch_tps": 3.715806229686607
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9122470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7203079341225247
+                ],
+                "batch_tps": 3.7203079341225247,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9122470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7203079341225247
+                ],
+                "batch_tps": 3.7203079341225247,
+                "within_cap": true,
+                "mc_batch_tps": 3.715806229686607
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9122470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7203079341225247
+                ],
+                "batch_tps": 3.7203079341225247,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9122470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7203079341225247
+                ],
+                "batch_tps": 3.7203079341225247,
+                "within_cap": true,
+                "mc_batch_tps": 3.715806229686607
+              }
+            }
+          },
+          "dynamic_scan": [
+            {
+              "depth": [
+                0
+              ],
+              "rows": 1,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.6727476,
+              "expected_by_stream": [
+                1
+              ],
+              "tps_by_stream": [
+                1.486441571846559
+              ],
+              "batch_tps": 1.486441571846559,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                1
+              ],
+              "rows": 2,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 0.8562470666666668,
+              "expected_by_stream": [
+                1.92
+              ],
+              "tps_by_stream": [
+                2.24234344822281
+              ],
+              "batch_tps": 2.24234344822281,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                2
+              ],
+              "rows": 3,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 0.8842470666666669,
+              "expected_by_stream": [
+                2.7388000000000003
+              ],
+              "tps_by_stream": [
+                3.0973243827931647
+              ],
+              "batch_tps": 3.0973243827931647,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                3
+              ],
+              "rows": 4,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 0.9122470666666668,
+              "expected_by_stream": [
+                3.39384
+              ],
+              "tps_by_stream": [
+                3.7203079341225247
+              ],
+              "batch_tps": 3.7203079341225247,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                4
+              ],
+              "rows": 5,
+              "union_keys": 320,
+              "miss_keys": 260,
+              "physical_GB": 1.95437762,
+              "cycle_s": 1.0457465333333333,
+              "expected_by_stream": [
+                3.7868640000000005
+              ],
+              "tps_by_stream": [
+                3.6212063624340334
+              ],
+              "batch_tps": 3.6212063624340334,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                5
+              ],
+              "rows": 6,
+              "union_keys": 360,
+              "miss_keys": 300,
+              "physical_GB": 2.2550511,
+              "cycle_s": 1.179246,
+              "expected_by_stream": [
+                3.9244224
+              ],
+              "tps_by_stream": [
+                3.3279081718318317
+              ],
+              "batch_tps": 3.3279081718318317,
+              "within_cap": true
+            }
+          ]
+        },
+        "sustained": {
+          "beta_GBs": 2.2800000000000002,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7894344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2667295386761033
+                ],
+                "batch_tps": 1.2667295386761033,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7894344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2667295386761033
+                ],
+                "batch_tps": 1.2667295386761033,
+                "within_cap": true,
+                "mc_batch_tps": 1.2667295386761033
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9993088333333333,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  1.9213279578401938
+                ],
+                "batch_tps": 1.9213279578401938,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9993088333333333,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  1.9213279578401938
+                ],
+                "batch_tps": 1.9213279578401938,
+                "within_cap": true,
+                "mc_batch_tps": 1.9215948089454493
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0553088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.2159685324343443
+                ],
+                "batch_tps": 3.2159685324343443,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0553088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.2159685324343443
+                ],
+                "batch_tps": 3.2159685324343443,
+                "within_cap": true,
+                "mc_batch_tps": 3.212077096546619
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 360,
+                "miss_keys": 300,
+                "physical_GB": 2.2550511,
+                "cycle_s": 1.3750575000000003,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  2.854006032475005
+                ],
+                "batch_tps": 2.854006032475005,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 360,
+                "miss_keys": 300,
+                "physical_GB": 2.2550511,
+                "cycle_s": 1.3750575000000003,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  2.854006032475005
+                ],
+                "batch_tps": 2.854006032475005,
+                "within_cap": false,
+                "mc_batch_tps": 2.8501595993864495
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0573088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.209885222750275
+                ],
+                "batch_tps": 3.209885222750275,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0573088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.209885222750275
+                ],
+                "batch_tps": 3.209885222750275,
+                "within_cap": true,
+                "mc_batch_tps": 3.2060011478828403
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0573088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.209885222750275
+                ],
+                "batch_tps": 3.209885222750275,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0573088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.209885222750275
+                ],
+                "batch_tps": 3.209885222750275,
+                "within_cap": true,
+                "mc_batch_tps": 3.2060011478828403
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0573088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.209885222750275
+                ],
+                "batch_tps": 3.209885222750275,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0573088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.209885222750275
+                ],
+                "batch_tps": 3.209885222750275,
+                "within_cap": true,
+                "mc_batch_tps": 3.2060011478828403
+              }
+            }
+          },
+          "dynamic_scan": [
+            {
+              "depth": [
+                0
+              ],
+              "rows": 1,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.7914344999999998,
+              "expected_by_stream": [
+                1
+              ],
+              "tps_by_stream": [
+                1.2635284410775627
+              ],
+              "batch_tps": 1.2635284410775627,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                1
+              ],
+              "rows": 2,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 1.0013088333333333,
+              "expected_by_stream": [
+                1.92
+              ],
+              "tps_by_stream": [
+                1.9174903247466275
+              ],
+              "batch_tps": 1.9174903247466275,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                2
+              ],
+              "rows": 3,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 1.0293088333333333,
+              "expected_by_stream": [
+                2.7388000000000003
+              ],
+              "tps_by_stream": [
+                2.660814627550235
+              ],
+              "batch_tps": 2.660814627550235,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                3
+              ],
+              "rows": 4,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 1.0573088333333334,
+              "expected_by_stream": [
+                3.39384
+              ],
+              "tps_by_stream": [
+                3.209885222750275
+              ],
+              "batch_tps": 3.209885222750275,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                4
+              ],
+              "rows": 5,
+              "union_keys": 320,
+              "miss_keys": 260,
+              "physical_GB": 1.95437762,
+              "cycle_s": 1.2171831666666668,
+              "expected_by_stream": [
+                3.7868640000000005
+              ],
+              "tps_by_stream": [
+                3.111170203224686
+              ],
+              "batch_tps": 3.111170203224686,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                5
+              ],
+              "rows": 6,
+              "union_keys": 360,
+              "miss_keys": 300,
+              "physical_GB": 2.2550511,
+              "cycle_s": 1.3770575000000003,
+              "expected_by_stream": [
+                3.9244224
+              ],
+              "tps_by_stream": [
+                2.849860953518643
+              ],
+              "batch_tps": 2.849860953518643,
+              "within_cap": false
+            }
+          ]
+        }
+      }
+    },
+    "disjoint_low": {
+      "inputs": [
+        {
+          "add": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "conf": [
+            0.65,
+            0.58,
+            0.45,
+            0.35,
+            0.25
+          ],
+          "offset": 0,
+          "shape": "disjoint",
+          "true": [
+            0.65,
+            0.58,
+            0.45,
+            0.35,
+            0.25
+          ],
+          "actual_add": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "empirical_outputs_by_depth": [
+        [
+          1.0,
+          1.6514333333333333,
+          2.0308,
+          2.199666666666667,
+          2.2583333333333333,
+          2.2734
+        ]
+      ],
+      "bandwidth": {
+        "short": {
+          "beta_GBs": 2.85,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6707476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.4908737653328912
+                ],
+                "batch_tps": 1.4908737653328912,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6707476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.4908737653328912
+                ],
+                "batch_tps": 1.4908737653328912,
+                "within_cap": true,
+                "mc_batch_tps": 1.4908737653328912
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.1707454666666668,
+                "expected_by_stream": [
+                  1.65
+                ],
+                "tps_by_stream": [
+                  1.4093584361234908
+                ],
+                "batch_tps": 1.4093584361234908,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.1707454666666668,
+                "expected_by_stream": [
+                  1.65
+                ],
+                "tps_by_stream": [
+                  1.4093584361234908
+                ],
+                "batch_tps": 1.4093584361234908,
+                "within_cap": true,
+                "mc_batch_tps": 1.4105827272902243
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.0707412,
+                "expected_by_stream": [
+                  2.19665
+                ],
+                "tps_by_stream": [
+                  1.0608037353967747
+                ],
+                "batch_tps": 1.0608037353967747,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.0707412,
+                "expected_by_stream": [
+                  2.19665
+                ],
+                "tps_by_stream": [
+                  1.0608037353967747
+                ],
+                "batch_tps": 1.0608037353967747,
+                "within_cap": false,
+                "mc_batch_tps": 1.0622605406540744
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 2.9707369333333333,
+                "expected_by_stream": [
+                  2.270871875
+                ],
+                "tps_by_stream": [
+                  0.7644136542416614
+                ],
+                "batch_tps": 0.7644136542416614,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 2.9707369333333333,
+                "expected_by_stream": [
+                  2.270871875
+                ],
+                "tps_by_stream": [
+                  0.7644136542416614
+                ],
+                "batch_tps": 0.7644136542416614,
+                "within_cap": false,
+                "mc_batch_tps": 0.7652646636230822
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6727476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.486441571846559
+                ],
+                "batch_tps": 1.486441571846559,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6727476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.486441571846559
+                ],
+                "batch_tps": 1.486441571846559,
+                "within_cap": true,
+                "mc_batch_tps": 1.486441571846559
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6727476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.486441571846559
+                ],
+                "batch_tps": 1.486441571846559,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6727476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.486441571846559
+                ],
+                "batch_tps": 1.486441571846559,
+                "within_cap": true,
+                "mc_batch_tps": 1.486441571846559
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6727476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.486441571846559
+                ],
+                "batch_tps": 1.486441571846559,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6727476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.486441571846559
+                ],
+                "batch_tps": 1.486441571846559,
+                "within_cap": true,
+                "mc_batch_tps": 1.486441571846559
+              }
+            }
+          },
+          "dynamic_scan": [
+            {
+              "depth": [
+                0
+              ],
+              "rows": 1,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.6727476,
+              "expected_by_stream": [
+                1
+              ],
+              "tps_by_stream": [
+                1.486441571846559
+              ],
+              "batch_tps": 1.486441571846559,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                1
+              ],
+              "rows": 2,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.1727454666666668,
+              "expected_by_stream": [
+                1.65
+              ],
+              "tps_by_stream": [
+                1.4069549163893589
+              ],
+              "batch_tps": 1.4069549163893589,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                2
+              ],
+              "rows": 3,
+              "union_keys": 560,
+              "miss_keys": 500,
+              "physical_GB": 3.7584185000000003,
+              "cycle_s": 1.6227433333333334,
+              "expected_by_stream": [
+                2.027
+              ],
+              "tps_by_stream": [
+                1.2491192897623982
+              ],
+              "batch_tps": 1.2491192897623982,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                3
+              ],
+              "rows": 4,
+              "union_keys": 720,
+              "miss_keys": 660,
+              "physical_GB": 4.961112420000001,
+              "cycle_s": 2.0727412,
+              "expected_by_stream": [
+                2.19665
+              ],
+              "tps_by_stream": [
+                1.0597801597227865
+              ],
+              "batch_tps": 1.0597801597227865,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                4
+              ],
+              "rows": 5,
+              "union_keys": 880,
+              "miss_keys": 820,
+              "physical_GB": 6.16380634,
+              "cycle_s": 2.5227390666666665,
+              "expected_by_stream": [
+                2.2560275
+              ],
+              "tps_by_stream": [
+                0.8942769903591035
+              ],
+              "batch_tps": 0.8942769903591035,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                5
+              ],
+              "rows": 6,
+              "union_keys": 1040,
+              "miss_keys": 980,
+              "physical_GB": 7.3665002600000005,
+              "cycle_s": 2.972736933333333,
+              "expected_by_stream": [
+                2.270871875
+              ],
+              "tps_by_stream": [
+                0.7638993714972515
+              ],
+              "batch_tps": 0.7638993714972515,
+              "within_cap": false
+            }
+          ]
+        },
+        "sustained": {
+          "beta_GBs": 2.2800000000000002,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7894344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2667295386761033
+                ],
+                "batch_tps": 1.2667295386761033,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7894344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2667295386761033
+                ],
+                "batch_tps": 1.2667295386761033,
+                "within_cap": true,
+                "mc_batch_tps": 1.2667295386761033
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.3949318333333334,
+                "expected_by_stream": [
+                  1.65
+                ],
+                "tps_by_stream": [
+                  1.1828534990538964
+                ],
+                "batch_tps": 1.1828534990538964,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.3949318333333334,
+                "expected_by_stream": [
+                  1.65
+                ],
+                "tps_by_stream": [
+                  1.1828534990538964
+                ],
+                "batch_tps": 1.1828534990538964,
+                "within_cap": false,
+                "mc_batch_tps": 1.1838810283561048
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.5059265,
+                "expected_by_stream": [
+                  2.19665
+                ],
+                "tps_by_stream": [
+                  0.8765819747706087
+                ],
+                "batch_tps": 0.8765819747706087,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.5059265,
+                "expected_by_stream": [
+                  2.19665
+                ],
+                "tps_by_stream": [
+                  0.8765819747706087
+                ],
+                "batch_tps": 0.8765819747706087,
+                "within_cap": false,
+                "mc_batch_tps": 0.8777857876783963
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 3.6169211666666667,
+                "expected_by_stream": [
+                  2.270871875
+                ],
+                "tps_by_stream": [
+                  0.6278466602833985
+                ],
+                "batch_tps": 0.6278466602833985,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 3.6169211666666667,
+                "expected_by_stream": [
+                  2.270871875
+                ],
+                "tps_by_stream": [
+                  0.6278466602833985
+                ],
+                "batch_tps": 0.6278466602833985,
+                "within_cap": false,
+                "mc_batch_tps": 0.6285456318350318
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true,
+                "mc_batch_tps": 1.2635284410775627
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true,
+                "mc_batch_tps": 1.2635284410775627
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true,
+                "mc_batch_tps": 1.2635284410775627
+              }
+            }
+          },
+          "dynamic_scan": [
+            {
+              "depth": [
+                0
+              ],
+              "rows": 1,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.7914344999999998,
+              "expected_by_stream": [
+                1
+              ],
+              "tps_by_stream": [
+                1.2635284410775627
+              ],
+              "batch_tps": 1.2635284410775627,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                1
+              ],
+              "rows": 2,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.3969318333333334,
+              "expected_by_stream": [
+                1.65
+              ],
+              "tps_by_stream": [
+                1.1811599969504596
+              ],
+              "batch_tps": 1.1811599969504596,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                2
+              ],
+              "rows": 3,
+              "union_keys": 560,
+              "miss_keys": 500,
+              "physical_GB": 3.7584185000000003,
+              "cycle_s": 1.9524291666666667,
+              "expected_by_stream": [
+                2.027
+              ],
+              "tps_by_stream": [
+                1.0381938738707979
+              ],
+              "batch_tps": 1.0381938738707979,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                3
+              ],
+              "rows": 4,
+              "union_keys": 720,
+              "miss_keys": 660,
+              "physical_GB": 4.961112420000001,
+              "cycle_s": 2.5079265,
+              "expected_by_stream": [
+                2.19665
+              ],
+              "tps_by_stream": [
+                0.875882925596105
+              ],
+              "batch_tps": 0.875882925596105,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                4
+              ],
+              "rows": 5,
+              "union_keys": 880,
+              "miss_keys": 820,
+              "physical_GB": 6.16380634,
+              "cycle_s": 3.063423833333333,
+              "expected_by_stream": [
+                2.2560275
+              ],
+              "tps_by_stream": [
+                0.736439886460373
+              ],
+              "batch_tps": 0.736439886460373,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                5
+              ],
+              "rows": 6,
+              "union_keys": 1040,
+              "miss_keys": 980,
+              "physical_GB": 7.3665002600000005,
+              "cycle_s": 3.6189211666666665,
+              "expected_by_stream": [
+                2.270871875
+              ],
+              "tps_by_stream": [
+                0.6274996802684336
+              ],
+              "batch_tps": 0.6274996802684336,
+              "within_cap": false
+            }
+          ]
+        }
+      }
+    },
+    "nonunimodal": {
+      "inputs": [
+        {
+          "add": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "conf": [
+            0.65,
+            0.95,
+            0.95,
+            0.95,
+            0.95
+          ],
+          "offset": 0,
+          "shape": "nested",
+          "true": [
+            0.65,
+            0.95,
+            0.95,
+            0.95,
+            0.95
+          ],
+          "actual_add": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "empirical_outputs_by_depth": [
+        [
+          1.0,
+          1.6507333333333334,
+          2.2686,
+          2.8552,
+          3.413466666666667,
+          3.9448
+        ]
+      ],
+      "bandwidth": {
+        "short": {
+          "beta_GBs": 2.85,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6707476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.4908737653328912
+                ],
+                "batch_tps": 1.4908737653328912,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6707476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.4908737653328912
+                ],
+                "batch_tps": 1.4908737653328912,
+                "within_cap": true,
+                "mc_batch_tps": 1.4908737653328912
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.1707454666666668,
+                "expected_by_stream": [
+                  1.65
+                ],
+                "tps_by_stream": [
+                  1.4093584361234908
+                ],
+                "batch_tps": 1.4093584361234908,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.1707454666666668,
+                "expected_by_stream": [
+                  1.65
+                ],
+                "tps_by_stream": [
+                  1.4093584361234908
+                ],
+                "batch_tps": 1.4093584361234908,
+                "within_cap": true,
+                "mc_batch_tps": 1.4099848176506569
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2267454666666668,
+                "expected_by_stream": [
+                  2.854125
+                ],
+                "tps_by_stream": [
+                  2.326582879295471
+                ],
+                "batch_tps": 2.326582879295471,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2267454666666668,
+                "expected_by_stream": [
+                  2.854125
+                ],
+                "tps_by_stream": [
+                  2.326582879295471
+                ],
+                "batch_tps": 2.326582879295471,
+                "within_cap": true,
+                "mc_batch_tps": 2.327459181698219
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2827454666666667,
+                "expected_by_stream": [
+                  3.9408478124999995
+                ],
+                "tps_by_stream": [
+                  3.0721978092354196
+                ],
+                "batch_tps": 3.0721978092354196,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2827454666666667,
+                "expected_by_stream": [
+                  3.9408478124999995
+                ],
+                "tps_by_stream": [
+                  3.0721978092354196
+                ],
+                "batch_tps": 3.0721978092354196,
+                "within_cap": true,
+                "mc_batch_tps": 3.075278847214272
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2847454666666667,
+                "expected_by_stream": [
+                  3.9408478124999995
+                ],
+                "tps_by_stream": [
+                  3.0674152310688565
+                ],
+                "batch_tps": 3.0674152310688565,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2847454666666667,
+                "expected_by_stream": [
+                  3.9408478124999995
+                ],
+                "tps_by_stream": [
+                  3.0674152310688565
+                ],
+                "batch_tps": 3.0674152310688565,
+                "within_cap": true,
+                "mc_batch_tps": 3.0704914727077974
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2847454666666667,
+                "expected_by_stream": [
+                  3.9408478124999995
+                ],
+                "tps_by_stream": [
+                  3.0674152310688565
+                ],
+                "batch_tps": 3.0674152310688565,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2847454666666667,
+                "expected_by_stream": [
+                  3.9408478124999995
+                ],
+                "tps_by_stream": [
+                  3.0674152310688565
+                ],
+                "batch_tps": 3.0674152310688565,
+                "within_cap": true,
+                "mc_batch_tps": 3.0704914727077974
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2847454666666667,
+                "expected_by_stream": [
+                  3.9408478124999995
+                ],
+                "tps_by_stream": [
+                  3.0674152310688565
+                ],
+                "batch_tps": 3.0674152310688565,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2847454666666667,
+                "expected_by_stream": [
+                  3.9408478124999995
+                ],
+                "tps_by_stream": [
+                  3.0674152310688565
+                ],
+                "batch_tps": 3.0674152310688565,
+                "within_cap": true,
+                "mc_batch_tps": 3.0704914727077974
+              }
+            }
+          },
+          "dynamic_scan": [
+            {
+              "depth": [
+                0
+              ],
+              "rows": 1,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.6727476,
+              "expected_by_stream": [
+                1
+              ],
+              "tps_by_stream": [
+                1.486441571846559
+              ],
+              "batch_tps": 1.486441571846559,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                1
+              ],
+              "rows": 2,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.1727454666666668,
+              "expected_by_stream": [
+                1.65
+              ],
+              "tps_by_stream": [
+                1.4069549163893589
+              ],
+              "batch_tps": 1.4069549163893589,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                2
+              ],
+              "rows": 3,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.2007454666666668,
+              "expected_by_stream": [
+                2.2675
+              ],
+              "tps_by_stream": [
+                1.8884102109456224
+              ],
+              "batch_tps": 1.8884102109456224,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                3
+              ],
+              "rows": 4,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.2287454666666668,
+              "expected_by_stream": [
+                2.854125
+              ],
+              "tps_by_stream": [
+                2.322795955245843
+              ],
+              "batch_tps": 2.322795955245843,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                4
+              ],
+              "rows": 5,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.2567454666666669,
+              "expected_by_stream": [
+                3.4114187499999997
+              ],
+              "tps_by_stream": [
+                2.71448661680737
+              ],
+              "batch_tps": 2.71448661680737,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                5
+              ],
+              "rows": 6,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.2847454666666667,
+              "expected_by_stream": [
+                3.9408478124999995
+              ],
+              "tps_by_stream": [
+                3.0674152310688565
+              ],
+              "batch_tps": 3.0674152310688565,
+              "within_cap": true
+            }
+          ]
+        },
+        "sustained": {
+          "beta_GBs": 2.2800000000000002,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7894344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2667295386761033
+                ],
+                "batch_tps": 1.2667295386761033,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7894344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2667295386761033
+                ],
+                "batch_tps": 1.2667295386761033,
+                "within_cap": true,
+                "mc_batch_tps": 1.2667295386761033
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.3949318333333334,
+                "expected_by_stream": [
+                  1.65
+                ],
+                "tps_by_stream": [
+                  1.1828534990538964
+                ],
+                "batch_tps": 1.1828534990538964,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.3949318333333334,
+                "expected_by_stream": [
+                  1.65
+                ],
+                "tps_by_stream": [
+                  1.1828534990538964
+                ],
+                "batch_tps": 1.1828534990538964,
+                "within_cap": false,
+                "mc_batch_tps": 1.1833792117201427
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.4509318333333334,
+                "expected_by_stream": [
+                  2.854125
+                ],
+                "tps_by_stream": [
+                  1.9670979259191017
+                ],
+                "batch_tps": 1.9670979259191017,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.4509318333333334,
+                "expected_by_stream": [
+                  2.854125
+                ],
+                "tps_by_stream": [
+                  1.9670979259191017
+                ],
+                "batch_tps": 1.9670979259191017,
+                "within_cap": false,
+                "mc_batch_tps": 1.9678388290927058
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.5069318333333335,
+                "expected_by_stream": [
+                  3.9408478124999995
+                ],
+                "tps_by_stream": [
+                  2.615146700951193
+                ],
+                "batch_tps": 2.615146700951193,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.5069318333333335,
+                "expected_by_stream": [
+                  3.9408478124999995
+                ],
+                "tps_by_stream": [
+                  2.615146700951193
+                ],
+                "batch_tps": 2.615146700951193,
+                "within_cap": false,
+                "mc_batch_tps": 2.6177693726690356
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true,
+                "mc_batch_tps": 1.2635284410775627
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true,
+                "mc_batch_tps": 1.2635284410775627
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true,
+                "mc_batch_tps": 1.2635284410775627
+              }
+            }
+          },
+          "dynamic_scan": [
+            {
+              "depth": [
+                0
+              ],
+              "rows": 1,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.7914344999999998,
+              "expected_by_stream": [
+                1
+              ],
+              "tps_by_stream": [
+                1.2635284410775627
+              ],
+              "batch_tps": 1.2635284410775627,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                1
+              ],
+              "rows": 2,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.3969318333333334,
+              "expected_by_stream": [
+                1.65
+              ],
+              "tps_by_stream": [
+                1.1811599969504596
+              ],
+              "batch_tps": 1.1811599969504596,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                2
+              ],
+              "rows": 3,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.4249318333333334,
+              "expected_by_stream": [
+                2.2675
+              ],
+              "tps_by_stream": [
+                1.5913041922122357
+              ],
+              "batch_tps": 1.5913041922122357,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                3
+              ],
+              "rows": 4,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.4529318333333334,
+              "expected_by_stream": [
+                2.854125
+              ],
+              "tps_by_stream": [
+                1.964390162373986
+              ],
+              "batch_tps": 1.964390162373986,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                4
+              ],
+              "rows": 5,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.4809318333333334,
+              "expected_by_stream": [
+                3.4114187499999997
+              ],
+              "tps_by_stream": [
+                2.3035623066602993
+              ],
+              "batch_tps": 2.3035623066602993,
+              "within_cap": false
+            },
+            {
+              "depth": [
+                5
+              ],
+              "rows": 6,
+              "union_keys": 400,
+              "miss_keys": 340,
+              "physical_GB": 2.55572458,
+              "cycle_s": 1.5089318333333335,
+              "expected_by_stream": [
+                3.9408478124999995
+              ],
+              "tps_by_stream": [
+                2.611680478497427
+              ],
+              "batch_tps": 2.611680478497427,
+              "within_cap": false
+            }
+          ]
+        }
+      }
+    },
+    "confidence_trap_batch": {
+      "inputs": [
+        {
+          "add": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ],
+          "conf": [
+            0.97,
+            0.96,
+            0.92,
+            0.88,
+            0.8
+          ],
+          "offset": 0,
+          "shape": "disjoint",
+          "true": [
+            0.97,
+            0.96,
+            0.92,
+            0.88,
+            0.8
+          ],
+          "actual_add": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        {
+          "add": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ],
+          "conf": [
+            0.78,
+            0.76,
+            0.7,
+            0.58,
+            0.4
+          ],
+          "offset": 0,
+          "shape": "nested",
+          "true": [
+            0.78,
+            0.76,
+            0.7,
+            0.58,
+            0.4
+          ],
+          "actual_add": [
+            0,
+            0,
+            1,
+            1,
+            1
+          ]
+        }
+      ],
+      "empirical_outputs_by_depth": [
+        [
+          1.0,
+          1.9679666666666666,
+          2.8969,
+          3.7535333333333334,
+          4.507466666666667,
+          5.1138
+        ],
+        [
+          1.0,
+          1.7802333333333333,
+          2.3747333333333334,
+          2.7888333333333333,
+          3.0321,
+          3.129366666666667
+        ]
+      ],
+      "bandwidth": {
+        "short": {
+          "beta_GBs": 2.85,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0,
+                  0
+                ],
+                "rows": 2,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7407476,
+                "expected_by_stream": [
+                  1,
+                  1
+                ],
+                "tps_by_stream": [
+                  1.3499874991157583,
+                  1.3499874991157583
+                ],
+                "batch_tps": 2.6999749982315167,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0,
+                  0
+                ],
+                "rows": 2,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7407476,
+                "expected_by_stream": [
+                  1,
+                  1
+                ],
+                "tps_by_stream": [
+                  1.3499874991157583,
+                  1.3499874991157583
+                ],
+                "batch_tps": 2.6999749982315167,
+                "within_cap": true,
+                "mc_batch_tps": 2.6999749982315167
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1,
+                  1
+                ],
+                "rows": 4,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2687454666666669,
+                "expected_by_stream": [
+                  1.97,
+                  1.78
+                ],
+                "tps_by_stream": [
+                  1.5527149075659092,
+                  1.4029606779021921
+                ],
+                "batch_tps": 2.9556755854681014,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1,
+                  1
+                ],
+                "rows": 4,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.2687454666666669,
+                "expected_by_stream": [
+                  1.97,
+                  1.78
+                ],
+                "tps_by_stream": [
+                  1.5527149075659092,
+                  1.4029606779021921
+                ],
+                "batch_tps": 2.9556755854681014,
+                "within_cap": true,
+                "mc_batch_tps": 2.9542568611870763
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3,
+                  3
+                ],
+                "rows": 8,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.2247412,
+                "expected_by_stream": [
+                  3.757904,
+                  2.78776
+                ],
+                "tps_by_stream": [
+                  1.6891420898754426,
+                  1.2530715932262144
+                ],
+                "batch_tps": 2.942213683101657,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3,
+                  3
+                ],
+                "rows": 8,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.2247412,
+                "expected_by_stream": [
+                  3.757904,
+                  2.78776
+                ],
+                "tps_by_stream": [
+                  1.6891420898754426,
+                  1.2530715932262144
+                ],
+                "batch_tps": 2.942213683101657,
+                "within_cap": false,
+                "mc_batch_tps": 2.9407315631439137
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5,
+                  5
+                ],
+                "rows": 12,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 3.180736933333333,
+                "expected_by_stream": [
+                  5.114923136,
+                  3.12470752
+                ],
+                "tps_by_stream": [
+                  1.6080937352589195,
+                  0.9823847697852159
+                ],
+                "batch_tps": 2.590478505044135,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5,
+                  5
+                ],
+                "rows": 12,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 3.180736933333333,
+                "expected_by_stream": [
+                  5.114923136,
+                  3.12470752
+                ],
+                "tps_by_stream": [
+                  1.6080937352589195,
+                  0.9823847697852159
+                ],
+                "batch_tps": 2.590478505044135,
+                "within_cap": false,
+                "mc_batch_tps": 2.591590200459626
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  3,
+                  1
+                ],
+                "rows": 6,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.1707411999999997,
+                "expected_by_stream": [
+                  3.757904,
+                  1.78
+                ],
+                "tps_by_stream": [
+                  1.7311616879985512,
+                  0.8199964141280408
+                ],
+                "batch_tps": 2.551158102126592,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3,
+                  1
+                ],
+                "rows": 6,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.1707411999999997,
+                "expected_by_stream": [
+                  3.757904,
+                  1.78
+                ],
+                "tps_by_stream": [
+                  1.7311616879985512,
+                  0.8199964141280408
+                ],
+                "batch_tps": 2.551158102126592,
+                "within_cap": false,
+                "mc_batch_tps": 2.5492521479145775
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  0,
+                  4
+                ],
+                "rows": 6,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0102470666666667,
+                "expected_by_stream": [
+                  1,
+                  3.0284368
+                ],
+                "tps_by_stream": [
+                  0.9898568706559305,
+                  2.9977189738272605
+                ],
+                "batch_tps": 3.9875758444831906,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0,
+                  4
+                ],
+                "rows": 6,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0102470666666667,
+                "expected_by_stream": [
+                  1,
+                  3.0284368
+                ],
+                "tps_by_stream": [
+                  0.9898568706559305,
+                  2.9977189738272605
+                ],
+                "batch_tps": 3.9875758444831906,
+                "within_cap": true,
+                "mc_batch_tps": 3.9912018881717772
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  0,
+                  4
+                ],
+                "rows": 6,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0102470666666667,
+                "expected_by_stream": [
+                  1,
+                  3.0284368
+                ],
+                "tps_by_stream": [
+                  0.9898568706559305,
+                  2.9977189738272605
+                ],
+                "batch_tps": 3.9875758444831906,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0,
+                  4
+                ],
+                "rows": 6,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0102470666666667,
+                "expected_by_stream": [
+                  1,
+                  3.0284368
+                ],
+                "tps_by_stream": [
+                  0.9898568706559305,
+                  2.9977189738272605
+                ],
+                "batch_tps": 3.9875758444831906,
+                "within_cap": true,
+                "mc_batch_tps": 3.9912018881717772
+              }
+            }
+          }
+        },
+        "sustained": {
+          "beta_GBs": 2.2800000000000002,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0,
+                  0
+                ],
+                "rows": 2,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.8594344999999999,
+                "expected_by_stream": [
+                  1,
+                  1
+                ],
+                "tps_by_stream": [
+                  1.163555803263658,
+                  1.163555803263658
+                ],
+                "batch_tps": 2.327111606527316,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0,
+                  0
+                ],
+                "rows": 2,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.8594344999999999,
+                "expected_by_stream": [
+                  1,
+                  1
+                ],
+                "tps_by_stream": [
+                  1.163555803263658,
+                  1.163555803263658
+                ],
+                "batch_tps": 2.327111606527316,
+                "within_cap": true,
+                "mc_batch_tps": 2.327111606527316
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1,
+                  1
+                ],
+                "rows": 4,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.4929318333333335,
+                "expected_by_stream": [
+                  1.97,
+                  1.78
+                ],
+                "tps_by_stream": [
+                  1.3195512052291736,
+                  1.1922848453339743
+                ],
+                "batch_tps": 2.511836050563148,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1,
+                  1
+                ],
+                "rows": 4,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.4929318333333335,
+                "expected_by_stream": [
+                  1.97,
+                  1.78
+                ],
+                "tps_by_stream": [
+                  1.3195512052291736,
+                  1.1922848453339743
+                ],
+                "batch_tps": 2.511836050563148,
+                "within_cap": false,
+                "mc_batch_tps": 2.510630369258877
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3,
+                  3
+                ],
+                "rows": 8,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.6599265,
+                "expected_by_stream": [
+                  3.757904,
+                  2.78776
+                ],
+                "tps_by_stream": [
+                  1.4127849021392132,
+                  1.0480590347139291
+                ],
+                "batch_tps": 2.4608439368531423,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3,
+                  3
+                ],
+                "rows": 8,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.6599265,
+                "expected_by_stream": [
+                  3.757904,
+                  2.78776
+                ],
+                "tps_by_stream": [
+                  1.4127849021392132,
+                  1.0480590347139291
+                ],
+                "batch_tps": 2.4608439368531423,
+                "within_cap": false,
+                "mc_batch_tps": 2.4596043036026245
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5,
+                  5
+                ],
+                "rows": 12,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 3.8269211666666667,
+                "expected_by_stream": [
+                  5.114923136,
+                  3.12470752
+                ],
+                "tps_by_stream": [
+                  1.336563496669886,
+                  0.8165068952077968
+                ],
+                "batch_tps": 2.153070391877683,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5,
+                  5
+                ],
+                "rows": 12,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 3.8269211666666667,
+                "expected_by_stream": [
+                  5.114923136,
+                  3.12470752
+                ],
+                "tps_by_stream": [
+                  1.336563496669886,
+                  0.8165068952077968
+                ],
+                "batch_tps": 2.153070391877683,
+                "within_cap": false,
+                "mc_batch_tps": 2.1539943750256683
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  3,
+                  1
+                ],
+                "rows": 6,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.6059265,
+                "expected_by_stream": [
+                  3.757904,
+                  1.78
+                ],
+                "tps_by_stream": [
+                  1.4420606260383784,
+                  0.6830584055229494
+                ],
+                "batch_tps": 2.125119031561328,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3,
+                  1
+                ],
+                "rows": 6,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.6059265,
+                "expected_by_stream": [
+                  3.757904,
+                  1.78
+                ],
+                "tps_by_stream": [
+                  1.4420606260383784,
+                  0.6830584055229494
+                ],
+                "batch_tps": 2.125119031561328,
+                "within_cap": false,
+                "mc_batch_tps": 2.123531368465944
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  0,
+                  4
+                ],
+                "rows": 6,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.1553088333333335,
+                "expected_by_stream": [
+                  1,
+                  3.0284368
+                ],
+                "tps_by_stream": [
+                  0.8655694227791616,
+                  2.6213222928991713
+                ],
+                "batch_tps": 3.4868917156783326,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0,
+                  4
+                ],
+                "rows": 6,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.1553088333333335,
+                "expected_by_stream": [
+                  1,
+                  3.0284368
+                ],
+                "tps_by_stream": [
+                  0.8655694227791616,
+                  2.6213222928991713
+                ],
+                "batch_tps": 3.4868917156783326,
+                "within_cap": true,
+                "mc_batch_tps": 3.490062469587857
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  0,
+                  4
+                ],
+                "rows": 6,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.1553088333333335,
+                "expected_by_stream": [
+                  1,
+                  3.0284368
+                ],
+                "tps_by_stream": [
+                  0.8655694227791616,
+                  2.6213222928991713
+                ],
+                "batch_tps": 3.4868917156783326,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0,
+                  4
+                ],
+                "rows": 6,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.1553088333333335,
+                "expected_by_stream": [
+                  1,
+                  3.0284368
+                ],
+                "tps_by_stream": [
+                  0.8655694227791616,
+                  2.6213222928991713
+                ],
+                "batch_tps": 3.4868917156783326,
+                "within_cap": true,
+                "mc_batch_tps": 3.490062469587857
+              }
+            }
+          }
+        }
+      }
+    },
+    "confidence_shift": {
+      "inputs": [
+        {
+          "add": [
+            1,
+            1,
+            1,
+            2,
+            3
+          ],
+          "conf": [
+            0.92,
+            0.89,
+            0.8,
+            0.6,
+            0.35
+          ],
+          "offset": 0,
+          "shape": "nested",
+          "true": [
+            0.14,
+            0.45,
+            0.3,
+            0.25,
+            0.2
+          ],
+          "actual_add": [
+            1,
+            1,
+            1,
+            2,
+            3
+          ]
+        }
+      ],
+      "empirical_outputs_by_depth": [
+        [
+          1.0,
+          1.1397666666666666,
+          1.2027333333333334,
+          1.2212666666666667,
+          1.2259,
+          1.2268
+        ]
+      ],
+      "bandwidth": {
+        "short": {
+          "beta_GBs": 2.85,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6707476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.4908737653328912
+                ],
+                "batch_tps": 1.4908737653328912,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6707476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.4908737653328912
+                ],
+                "batch_tps": 1.4908737653328912,
+                "within_cap": true,
+                "mc_batch_tps": 1.4908737653328912
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.8542470666666668,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  2.2475933192161577
+                ],
+                "batch_tps": 2.2475933192161577,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.8542470666666668,
+                "expected_by_stream": [
+                  1.1400000000000001
+                ],
+                "tps_by_stream": [
+                  1.3345085332845938
+                ],
+                "batch_tps": 1.3345085332845938,
+                "within_cap": true,
+                "mc_batch_tps": 1.334235388263161
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9102470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7284822157442084
+                ],
+                "batch_tps": 3.7284822157442084,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9102470666666668,
+                "expected_by_stream": [
+                  1.2219
+                ],
+                "tps_by_stream": [
+                  1.3423827933602788
+                ],
+                "batch_tps": 1.3423827933602788,
+                "within_cap": true,
+                "mc_batch_tps": 1.3416870115703383
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 360,
+                "miss_keys": 300,
+                "physical_GB": 2.2550511,
+                "cycle_s": 1.177246,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  3.3335618893587236
+                ],
+                "batch_tps": 3.3335618893587236,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 360,
+                "miss_keys": 300,
+                "physical_GB": 2.2550511,
+                "cycle_s": 1.177246,
+                "expected_by_stream": [
+                  1.22757
+                ],
+                "tps_by_stream": [
+                  1.0427472253038024
+                ],
+                "batch_tps": 1.0427472253038024,
+                "within_cap": true,
+                "mc_batch_tps": 1.0420931564006162
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9122470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7203079341225247
+                ],
+                "batch_tps": 3.7203079341225247,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9122470666666668,
+                "expected_by_stream": [
+                  1.2219
+                ],
+                "tps_by_stream": [
+                  1.3394397687293191
+                ],
+                "batch_tps": 1.3394397687293191,
+                "within_cap": true,
+                "mc_batch_tps": 1.3387455123633905
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9122470666666668,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.7203079341225247
+                ],
+                "batch_tps": 3.7203079341225247,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9122470666666668,
+                "expected_by_stream": [
+                  1.2219
+                ],
+                "tps_by_stream": [
+                  1.3394397687293191
+                ],
+                "batch_tps": 1.3394397687293191,
+                "within_cap": true,
+                "mc_batch_tps": 1.3387455123633905
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6727476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.486441571846559
+                ],
+                "batch_tps": 1.486441571846559,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6727476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.486441571846559
+                ],
+                "batch_tps": 1.486441571846559,
+                "within_cap": true,
+                "mc_batch_tps": 1.486441571846559
+              }
+            }
+          },
+          "dynamic_scan": [
+            {
+              "depth": [
+                0
+              ],
+              "rows": 1,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.6727476,
+              "expected_by_stream": [
+                1
+              ],
+              "tps_by_stream": [
+                1.486441571846559
+              ],
+              "batch_tps": 1.486441571846559,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                1
+              ],
+              "rows": 2,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 0.8562470666666668,
+              "expected_by_stream": [
+                1.92
+              ],
+              "tps_by_stream": [
+                2.24234344822281
+              ],
+              "batch_tps": 2.24234344822281,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                2
+              ],
+              "rows": 3,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 0.8842470666666669,
+              "expected_by_stream": [
+                2.7388000000000003
+              ],
+              "tps_by_stream": [
+                3.0973243827931647
+              ],
+              "batch_tps": 3.0973243827931647,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                3
+              ],
+              "rows": 4,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 0.9122470666666668,
+              "expected_by_stream": [
+                3.39384
+              ],
+              "tps_by_stream": [
+                3.7203079341225247
+              ],
+              "batch_tps": 3.7203079341225247,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                4
+              ],
+              "rows": 5,
+              "union_keys": 320,
+              "miss_keys": 260,
+              "physical_GB": 1.95437762,
+              "cycle_s": 1.0457465333333333,
+              "expected_by_stream": [
+                3.7868640000000005
+              ],
+              "tps_by_stream": [
+                3.6212063624340334
+              ],
+              "batch_tps": 3.6212063624340334,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                5
+              ],
+              "rows": 6,
+              "union_keys": 360,
+              "miss_keys": 300,
+              "physical_GB": 2.2550511,
+              "cycle_s": 1.179246,
+              "expected_by_stream": [
+                3.9244224
+              ],
+              "tps_by_stream": [
+                3.3279081718318317
+              ],
+              "batch_tps": 3.3279081718318317,
+              "within_cap": true
+            }
+          ]
+        },
+        "sustained": {
+          "beta_GBs": 2.2800000000000002,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7894344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2667295386761033
+                ],
+                "batch_tps": 1.2667295386761033,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7894344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2667295386761033
+                ],
+                "batch_tps": 1.2667295386761033,
+                "within_cap": true,
+                "mc_batch_tps": 1.2667295386761033
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9993088333333333,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  1.9213279578401938
+                ],
+                "batch_tps": 1.9213279578401938,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 0.9993088333333333,
+                "expected_by_stream": [
+                  1.1400000000000001
+                ],
+                "tps_by_stream": [
+                  1.1407884749676154
+                ],
+                "batch_tps": 1.1407884749676154,
+                "within_cap": true,
+                "mc_batch_tps": 1.1405549802505164
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0553088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.2159685324343443
+                ],
+                "batch_tps": 3.2159685324343443,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0553088333333334,
+                "expected_by_stream": [
+                  1.2219
+                ],
+                "tps_by_stream": [
+                  1.1578601082495124
+                ],
+                "batch_tps": 1.1578601082495124,
+                "within_cap": true,
+                "mc_batch_tps": 1.1572599679746198
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 360,
+                "miss_keys": 300,
+                "physical_GB": 2.2550511,
+                "cycle_s": 1.3750575000000003,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  2.854006032475005
+                ],
+                "batch_tps": 2.854006032475005,
+                "within_cap": false
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 360,
+                "miss_keys": 300,
+                "physical_GB": 2.2550511,
+                "cycle_s": 1.3750575000000003,
+                "expected_by_stream": [
+                  1.22757
+                ],
+                "tps_by_stream": [
+                  0.8927408490190409
+                ],
+                "batch_tps": 0.8927408490190409,
+                "within_cap": false,
+                "mc_batch_tps": 0.8921808724362433
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0573088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.209885222750275
+                ],
+                "batch_tps": 3.209885222750275,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0573088333333334,
+                "expected_by_stream": [
+                  1.2219
+                ],
+                "tps_by_stream": [
+                  1.1556699059703937
+                ],
+                "batch_tps": 1.1556699059703937,
+                "within_cap": true,
+                "mc_batch_tps": 1.1550709009177862
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0573088333333334,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.209885222750275
+                ],
+                "batch_tps": 3.209885222750275,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 280,
+                "miss_keys": 220,
+                "physical_GB": 1.65370414,
+                "cycle_s": 1.0573088333333334,
+                "expected_by_stream": [
+                  1.2219
+                ],
+                "tps_by_stream": [
+                  1.1556699059703937
+                ],
+                "batch_tps": 1.1556699059703937,
+                "within_cap": true,
+                "mc_batch_tps": 1.1550709009177862
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true,
+                "mc_batch_tps": 1.2635284410775627
+              }
+            }
+          },
+          "dynamic_scan": [
+            {
+              "depth": [
+                0
+              ],
+              "rows": 1,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.7914344999999998,
+              "expected_by_stream": [
+                1
+              ],
+              "tps_by_stream": [
+                1.2635284410775627
+              ],
+              "batch_tps": 1.2635284410775627,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                1
+              ],
+              "rows": 2,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 1.0013088333333333,
+              "expected_by_stream": [
+                1.92
+              ],
+              "tps_by_stream": [
+                1.9174903247466275
+              ],
+              "batch_tps": 1.9174903247466275,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                2
+              ],
+              "rows": 3,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 1.0293088333333333,
+              "expected_by_stream": [
+                2.7388000000000003
+              ],
+              "tps_by_stream": [
+                2.660814627550235
+              ],
+              "batch_tps": 2.660814627550235,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                3
+              ],
+              "rows": 4,
+              "union_keys": 280,
+              "miss_keys": 220,
+              "physical_GB": 1.65370414,
+              "cycle_s": 1.0573088333333334,
+              "expected_by_stream": [
+                3.39384
+              ],
+              "tps_by_stream": [
+                3.209885222750275
+              ],
+              "batch_tps": 3.209885222750275,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                4
+              ],
+              "rows": 5,
+              "union_keys": 320,
+              "miss_keys": 260,
+              "physical_GB": 1.95437762,
+              "cycle_s": 1.2171831666666668,
+              "expected_by_stream": [
+                3.7868640000000005
+              ],
+              "tps_by_stream": [
+                3.111170203224686
+              ],
+              "batch_tps": 3.111170203224686,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                5
+              ],
+              "rows": 6,
+              "union_keys": 360,
+              "miss_keys": 300,
+              "physical_GB": 2.2550511,
+              "cycle_s": 1.3770575000000003,
+              "expected_by_stream": [
+                3.9244224
+              ],
+              "tps_by_stream": [
+                2.849860953518643
+              ],
+              "batch_tps": 2.849860953518643,
+              "within_cap": false
+            }
+          ]
+        }
+      }
+    },
+    "union_shift": {
+      "inputs": [
+        {
+          "add": [
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "conf": [
+            0.92,
+            0.89,
+            0.8,
+            0.6,
+            0.35
+          ],
+          "offset": 0,
+          "shape": "disjoint",
+          "true": [
+            0.92,
+            0.89,
+            0.8,
+            0.6,
+            0.35
+          ],
+          "actual_add": [
+            4,
+            4,
+            4,
+            4,
+            4
+          ]
+        }
+      ],
+      "empirical_outputs_by_depth": [
+        [
+          1.0,
+          1.9203666666666668,
+          2.740466666666667,
+          3.395166666666667,
+          3.7875,
+          3.9232
+        ]
+      ],
+      "bandwidth": {
+        "short": {
+          "beta_GBs": 2.85,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6707476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.4908737653328912
+                ],
+                "batch_tps": 1.4908737653328912,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.6707476,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.4908737653328912
+                ],
+                "batch_tps": 1.4908737653328912,
+                "within_cap": true,
+                "mc_batch_tps": 1.4908737653328912
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7487476000000001,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  2.5642820090508467
+                ],
+                "batch_tps": 2.5642820090508467,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.1707454666666668,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  1.639980725670971
+                ],
+                "batch_tps": 1.639980725670971,
+                "within_cap": true,
+                "mc_batch_tps": 1.6402939164345542
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.8047476,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  4.217272595780342
+                ],
+                "batch_tps": 4.217272595780342,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.0707412,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  1.6389493771602168
+                ],
+                "batch_tps": 1.6389493771602168,
+                "within_cap": false,
+                "mc_batch_tps": 1.6395900495275155
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.8607476000000001,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  4.559318434347072
+                ],
+                "batch_tps": 4.559318434347072,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 2.9707369333333333,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  1.3210265627918047
+                ],
+                "batch_tps": 1.3210265627918047,
+                "within_cap": false,
+                "mc_batch_tps": 1.3206150823990832
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.8627476000000001,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  4.548749135900233
+                ],
+                "batch_tps": 4.548749135900233,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 2.972736933333333,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  1.3201378016316907
+                ],
+                "batch_tps": 1.3201378016316907,
+                "within_cap": false,
+                "mc_batch_tps": 1.319726598075031
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.8627476000000001,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  4.548749135900233
+                ],
+                "batch_tps": 4.548749135900233,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 2.972736933333333,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  1.3201378016316907
+                ],
+                "batch_tps": 1.3201378016316907,
+                "within_cap": false,
+                "mc_batch_tps": 1.319726598075031
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7507476000000001,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  2.557450733109236
+                ],
+                "batch_tps": 2.557450733109236,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.1727454666666668,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  1.6371839027076176
+                ],
+                "batch_tps": 1.6371839027076176,
+                "within_cap": true,
+                "mc_batch_tps": 1.6374965593557045
+              }
+            }
+          },
+          "dynamic_scan": [
+            {
+              "depth": [
+                0
+              ],
+              "rows": 1,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.6727476,
+              "expected_by_stream": [
+                1
+              ],
+              "tps_by_stream": [
+                1.486441571846559
+              ],
+              "batch_tps": 1.486441571846559,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                1
+              ],
+              "rows": 2,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.7507476000000001,
+              "expected_by_stream": [
+                1.92
+              ],
+              "tps_by_stream": [
+                2.557450733109236
+              ],
+              "batch_tps": 2.557450733109236,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                2
+              ],
+              "rows": 3,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.7787476000000001,
+              "expected_by_stream": [
+                2.7388000000000003
+              ],
+              "tps_by_stream": [
+                3.5169289767313567
+              ],
+              "batch_tps": 3.5169289767313567,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                3
+              ],
+              "rows": 4,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.8067476,
+              "expected_by_stream": [
+                3.39384
+              ],
+              "tps_by_stream": [
+                4.206817596978286
+              ],
+              "batch_tps": 4.206817596978286,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                4
+              ],
+              "rows": 5,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.8347476,
+              "expected_by_stream": [
+                3.7868640000000005
+              ],
+              "tps_by_stream": [
+                4.536537751051935
+              ],
+              "batch_tps": 4.536537751051935,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                5
+              ],
+              "rows": 6,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.8627476000000001,
+              "expected_by_stream": [
+                3.9244224
+              ],
+              "tps_by_stream": [
+                4.548749135900233
+              ],
+              "batch_tps": 4.548749135900233,
+              "within_cap": true
+            }
+          ]
+        },
+        "sustained": {
+          "beta_GBs": 2.2800000000000002,
+          "policies": {
+            "fixed0": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7894344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2667295386761033
+                ],
+                "batch_tps": 1.2667295386761033,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7894344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2667295386761033
+                ],
+                "batch_tps": 1.2667295386761033,
+                "within_cap": true,
+                "mc_batch_tps": 1.2667295386761033
+              }
+            },
+            "fixed1": {
+              "predicted": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.8674344999999999,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  2.2134236072003133
+                ],
+                "batch_tps": 2.2134236072003133,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  1
+                ],
+                "rows": 2,
+                "union_keys": 400,
+                "miss_keys": 340,
+                "physical_GB": 2.55572458,
+                "cycle_s": 1.3949318333333334,
+                "expected_by_stream": [
+                  1.92
+                ],
+                "tps_by_stream": [
+                  1.3764113443536248
+                ],
+                "batch_tps": 1.3764113443536248,
+                "within_cap": false,
+                "mc_batch_tps": 1.376674200686748
+              }
+            },
+            "fixed3": {
+              "predicted": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.9234344999999998,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  3.675236305336221
+                ],
+                "batch_tps": 3.675236305336221,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  3
+                ],
+                "rows": 4,
+                "union_keys": 720,
+                "miss_keys": 660,
+                "physical_GB": 4.961112420000001,
+                "cycle_s": 2.5059265,
+                "expected_by_stream": [
+                  3.39384
+                ],
+                "tps_by_stream": [
+                  1.3543254361211312
+                ],
+                "batch_tps": 1.3543254361211312,
+                "within_cap": false,
+                "mc_batch_tps": 1.3548548477645561
+              }
+            },
+            "fixed5": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.9794344999999999,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  4.006824754488433
+                ],
+                "batch_tps": 4.006824754488433,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 3.6169211666666667,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  1.085017399927664
+                ],
+                "batch_tps": 1.085017399927664,
+                "within_cap": false,
+                "mc_batch_tps": 1.0846794329265401
+              }
+            },
+            "confidence_same_rows": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.9814344999999999,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  3.9986595131921696
+                ],
+                "batch_tps": 3.9986595131921696,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 3.6189211666666665,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  1.0844177640970074
+                ],
+                "batch_tps": 1.0844177640970074,
+                "within_cap": false,
+                "mc_batch_tps": 1.084079983873647
+              }
+            },
+            "ssd_union": {
+              "predicted": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.9814344999999999,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  3.9986595131921696
+                ],
+                "batch_tps": 3.9986595131921696,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  5
+                ],
+                "rows": 6,
+                "union_keys": 1040,
+                "miss_keys": 980,
+                "physical_GB": 7.3665002600000005,
+                "cycle_s": 3.6189211666666665,
+                "expected_by_stream": [
+                  3.9244224
+                ],
+                "tps_by_stream": [
+                  1.0844177640970074
+                ],
+                "batch_tps": 1.0844177640970074,
+                "within_cap": false,
+                "mc_batch_tps": 1.084079983873647
+              }
+            },
+            "oracle": {
+              "predicted": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true
+              },
+              "synthetic_truth": {
+                "depth": [
+                  0
+                ],
+                "rows": 1,
+                "union_keys": 240,
+                "miss_keys": 180,
+                "physical_GB": 1.35303066,
+                "cycle_s": 0.7914344999999998,
+                "expected_by_stream": [
+                  1
+                ],
+                "tps_by_stream": [
+                  1.2635284410775627
+                ],
+                "batch_tps": 1.2635284410775627,
+                "within_cap": true,
+                "mc_batch_tps": 1.2635284410775627
+              }
+            }
+          },
+          "dynamic_scan": [
+            {
+              "depth": [
+                0
+              ],
+              "rows": 1,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.7914344999999998,
+              "expected_by_stream": [
+                1
+              ],
+              "tps_by_stream": [
+                1.2635284410775627
+              ],
+              "batch_tps": 1.2635284410775627,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                1
+              ],
+              "rows": 2,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.8694344999999999,
+              "expected_by_stream": [
+                1.92
+              ],
+              "tps_by_stream": [
+                2.2083319675030153
+              ],
+              "batch_tps": 2.2083319675030153,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                2
+              ],
+              "rows": 3,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.8974344999999999,
+              "expected_by_stream": [
+                2.7388000000000003
+              ],
+              "tps_by_stream": [
+                3.051810466390584
+              ],
+              "batch_tps": 3.051810466390584,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                3
+              ],
+              "rows": 4,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.9254344999999998,
+              "expected_by_stream": [
+                3.39384
+              ],
+              "tps_by_stream": [
+                3.6672935793943284
+              ],
+              "batch_tps": 3.6672935793943284,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                4
+              ],
+              "rows": 5,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.9534344999999999,
+              "expected_by_stream": [
+                3.7868640000000005
+              ],
+              "tps_by_stream": [
+                3.9718134806323886
+              ],
+              "batch_tps": 3.9718134806323886,
+              "within_cap": true
+            },
+            {
+              "depth": [
+                5
+              ],
+              "rows": 6,
+              "union_keys": 240,
+              "miss_keys": 180,
+              "physical_GB": 1.35303066,
+              "cycle_s": 0.9814344999999999,
+              "expected_by_stream": [
+                3.9244224
+              ],
+              "tps_by_stream": [
+                3.9986595131921696
+              ],
+              "batch_tps": 3.9986595131921696,
+              "within_cap": true
+            }
+          ]
+        }
+      }
+    }
+  },
+  "selection_bias_toy": {
+    "target_A": 0.5,
+    "fixed_depth_A": 0.5,
+    "token_dependent_depth_A": 0.75
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "cross_checks": {
+    "perturbation_checks": 120,
+    "rank_matches": 720,
+    "upper_bound_checks": 3480
+  },
+  "economy": {
+    "box_bytes_to_dense_k_bytes_by_m": {
+      "8": 0.941176,
+      "32": 0.235294,
+      "64": 0.117647
+    },
+    "causal_dot_mac_three": 52776558133248,
+    "causal_pairs_per_source": 4294967296,
+    "causal_pairs_three": 12884901888,
+    "full_rectangle_pairs_three": 25769803776,
+    "iid_example_p_0_9_all_16_reject": 0.185302,
+    "minimum_effective_rejection_for_speedup": {
+      "1": 0.300735,
+      "2": 0.708898,
+      "3/2": 0.572844
+    },
+    "n": 131072
+  },
+  "high_dimensional": {
+    "bad_true_max": 0,
+    "ball_upper": 2048,
+    "block_size": 16,
+    "box_upper": 2048,
+    "chord_lower_bound_on_upper": 1024,
+    "clustered_counts": {
+      "block_pruned": 1024,
+      "full": 512,
+      "key_pruned": 0
+    },
+    "d": 128,
+    "dispersed_counts": {
+      "block_pruned": 0,
+      "full": 1536,
+      "key_pruned": 0
+    },
+    "heads": 32,
+    "k": 512,
+    "n_nonseed_blocks": 64,
+    "orthogonal_omitted_positive_ge_one_norm_allowance_min": 128,
+    "same_127_coordinates_and_norm_scores": [
+      126,
+      128
+    ],
+    "same_summary_mutant_max": 128,
+    "signed_correct_upper": 128,
+    "signed_max_endpoint_wrong_upper": 0,
+    "threshold": 126
+  },
+  "rounding_and_ties": {
+    "before_output_rounding": [
+      "1023/8",
+      "128"
+    ],
+    "bf16_scores": [
+      128.0,
+      128.0
+    ],
+    "tie_and_causal_counts": {
+      "block_pruned": 22,
+      "full": 13,
+      "key_pruned": 0
+    },
+    "tie_and_causal_visible": 35,
+    "tie_winner_by_absolute_id": 0
+  }
+}

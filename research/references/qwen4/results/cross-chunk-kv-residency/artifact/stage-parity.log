@@ -1,0 +1,18 @@
+kv_host_dma_parity: device 0 NVIDIA GeForce RTX 4070 Laptop GPU (sm_89)
+int8 p0=0 T=999 array=0 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=0 T=999 array=1 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=0 T=999 array=2 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=0 T=999 array=3 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=999 T=1 array=0 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=999 T=1 array=1 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=999 T=1 array=2 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=999 T=1 array=3 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=1000 T=2045 array=0 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=1000 T=2045 array=1 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=1000 T=2045 array=2 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=1000 T=2045 array=3 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=3045 T=1003 array=0 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=3045 T=1003 array=1 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=3045 T=1003 array=2 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+int8 p0=3045 T=1003 array=3 differences: stage=0 host=0 read-back=0 zero=0 slots=0 [ok]
+INT8 staging comparison: 9601152 valid bytes, 0 failed array checks

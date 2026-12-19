@@ -1,0 +1,13 @@
+{
+  "pipeline": 1024,
+  "split_brute": 300,
+  "layer_conditions": 240,
+  "variable_brute_paths": 1608,
+  "fixed_consistency": 5,
+  "top6_routes": 92,
+  "grid": 1440,
+  "ablation": 672,
+  "variable": 180,
+  "stress": 120,
+  "decode": 1620
+}

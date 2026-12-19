@@ -1,0 +1,500 @@
+{
+ "files": [
+  {
+   "url": "https://hf-mirror.com/unsloth/DeepSeek-V4.1-Flash-1214-GGUF/resolve/d84dcdef7b153330554f89c54070152486b12b8f/UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00001-of-00005.gguf",
+   "size": 5782365,
+   "commit": "d84dcdef7b153330554f89c54070152486b12b8f"
+  },
+  {
+   "url": "https://hf-mirror.com/unsloth/DeepSeek-V4.1-Flash-1214-GGUF/resolve/d84dcdef7b153330554f89c54070152486b12b8f/UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00002-of-00005.gguf",
+   "size": 49707334240,
+   "commit": "d84dcdef7b153330554f89c54070152486b12b8f"
+  },
+  {
+   "url": "https://hf-mirror.com/unsloth/DeepSeek-V4.1-Flash-1214-GGUF/resolve/d84dcdef7b153330554f89c54070152486b12b8f/UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00003-of-00005.gguf",
+   "size": 49292779104,
+   "commit": "d84dcdef7b153330554f89c54070152486b12b8f"
+  },
+  {
+   "url": "https://hf-mirror.com/unsloth/DeepSeek-V4.1-Flash-1214-GGUF/resolve/d84dcdef7b153330554f89c54070152486b12b8f/UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00004-of-00005.gguf",
+   "size": 40803169120,
+   "commit": "d84dcdef7b153330554f89c54070152486b12b8f"
+  },
+  {
+   "url": "https://hf-mirror.com/unsloth/DeepSeek-V4.1-Flash-1214-GGUF/resolve/d84dcdef7b153330554f89c54070152486b12b8f/UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00005-of-00005.gguf",
+   "size": 110595290592,
+   "commit": "d84dcdef7b153330554f89c54070152486b12b8f"
+  }
+ ],
+ "disk": 250404355421,
+ "overhead": 5855293,
+ "bytes": {
+  "output": 542976000,
+  "dense": 337822720,
+  "token": 703283200,
+  "attention": 4358079488,
+  "experts": 132214947840,
+  "shared": 1331527680,
+  "router": 314572800,
+  "ple": 110595290400
+ },
+ "parameters": {
+  "output": 661913600,
+  "dense": 334516280,
+  "token": 661913600,
+  "attention": 5146431544,
+  "experts": 543581798400,
+  "shared": 1415577600,
+  "router": 78643200,
+  "ple": 196613849600
+ },
+ "token": 2065858560,
+ "q": {
+  "19": 45,
+  "16": 51,
+  "22": 10,
+  "17": 14
+ },
+ "layers": [
+  {
+   "down": 2304000,
+   "down_q": "IQ1_S",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 0,
+   "expert": 6912000,
+   "token": 41472000
+  },
+  {
+   "down": 2304000,
+   "down_q": "IQ1_S",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 1,
+   "expert": 6912000,
+   "token": 41472000
+  },
+  {
+   "down": 2304000,
+   "down_q": "IQ1_S",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 2,
+   "expert": 6912000,
+   "token": 41472000
+  },
+  {
+   "down": 2304000,
+   "down_q": "IQ1_S",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 3,
+   "expert": 6912000,
+   "token": 41472000
+  },
+  {
+   "down": 2304000,
+   "down_q": "IQ1_S",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 4,
+   "expert": 6912000,
+   "token": 41472000
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 5,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 6,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 7,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 8,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 9,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 10,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 11,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 12,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 13,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 14,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 15,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 16,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 17,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 18,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2304000,
+   "gate_q": "IQ1_S",
+   "up": 2304000,
+   "up_q": "IQ1_S",
+   "layer": 19,
+   "expert": 7649280,
+   "token": 45895680
+  },
+  {
+   "down": 3778560,
+   "down_q": "IQ2_S",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 20,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3778560,
+   "down_q": "IQ2_S",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 21,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3778560,
+   "down_q": "IQ2_S",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 22,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3778560,
+   "down_q": "IQ2_S",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 23,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3778560,
+   "down_q": "IQ2_S",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 24,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3778560,
+   "down_q": "IQ2_S",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 25,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3778560,
+   "down_q": "IQ2_S",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 26,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3778560,
+   "down_q": "IQ2_S",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 27,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3778560,
+   "down_q": "IQ2_S",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 28,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3778560,
+   "down_q": "IQ2_S",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 29,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 30,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 31,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 32,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 33,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 34,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 35,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 36,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 37,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3409920,
+   "gate_q": "IQ2_XS",
+   "up": 3409920,
+   "up_q": "IQ2_XS",
+   "layer": 38,
+   "expert": 10229760,
+   "token": 61378560
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3409920,
+   "gate_q": "IQ2_XS",
+   "up": 3409920,
+   "up_q": "IQ2_XS",
+   "layer": 39,
+   "expert": 10229760,
+   "token": 61378560
+  }
+ ]
+}

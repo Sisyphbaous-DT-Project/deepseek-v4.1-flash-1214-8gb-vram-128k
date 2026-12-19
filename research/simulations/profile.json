@@ -1,0 +1,13 @@
+{
+ "layout":"u", "layers":40, "experts":384, "topk":6, "hidden":5120, "intermediate":2304,
+ "expert_bpw":0, "ple_row":0, "dense_scale":1, "cpu_cores":8, "ram_GBs":42, "ram_free":17.5, "host_margin":2.5, "host_misc":1.9,
+ "gpu_free":5.7, "gpu_margin":0.75, "gpu_misc":0.68, "gpu_GBs":155, "h2d":12.4, "d2h":11.5,
+ "cpu_dot":{"IQ1_S":73.28,"IQ2_XXS":101.07,"other":65}, "cpu_eff":0.79,"cpu_batch_gain":1.12,"cpu_dense":50,"cpu_dense_batch":125,"cpu_attn":100,
+ "gpu_dot":190, "gpu_dot8":850, "gpu_dot64":1900, "gpu_dense":240, "gpu_dense_batch":1800, "gpu_attn":1200,
+ "ssd_random":2.85, "ssd_seq":3.15, "ssd_4k":0.117,"latency_ms":0.152,"qd":8,"amp":1.002,"sustained":0.80,
+ "ngl":21, "gpu_cache":0, "ram_cache":8,"cache_eff":0.93,"zipf":0.60, "retain":0.08,"hot_fraction":0.8,"hit_override":null,
+ "gpu_share":0,"gpu_prefill_share":0, "overlap":0.62,"pp_overlap":0.72,"sync_ms":0.32,"extra_ms":8,
+ "prefetch_recall":0,"prefetch_precision":0.75,"ple_reuse":0.15,"ple_amp":1.0,
+ "context":8192,"prompt":4096,"past":0,"output":128,"batch":512,"ubatch":512,"superbatch":0,
+ "kv":"f16","sparse":true,"concat":1.0,"graph_scale":1.0,"cold_init_s":6,"spec_len":0,"accept":0.75,"spec_union":0,"draft_s":0.05
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "type": "file",
+    "oid": "3768ef3ac80828a8322574f0d0e239a1ac8f337c",
+    "size": 5782365,
+    "lfs": {
+      "oid": "db57d7c49eae10aeb69c8b15ebfe103716b22e8bebe247de19456f3396f8c6e8",
+      "size": 5782365,
+      "pointerSize": 132
+    },
+    "xetHash": "cb384946fd222a4e6c7e91aab996b5684f9cbb8cba046fde502d0b0a7e013f80",
+    "path": "UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf"
+  },
+  {
+    "type": "file",
+    "oid": "c166bba048dcc4ea177e607c1a1e880e11012bb5",
+    "size": 49120285760,
+    "lfs": {
+      "oid": "ca57e3c3ff9bb4181b349c55e8da6ccba8ee25fa8ae5366801a3c35d227a95c5",
+      "size": 49120285760,
+      "pointerSize": 136
+    },
+    "xetHash": "49435779dc0c55bf708c77a9aeb210b6600912f96217411b5779a7e5a869d71f",
+    "path": "UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00002-of-00005.gguf"
+  },
+  {
+    "type": "file",
+    "oid": "115e0d9b977dfc4c8c1afea1690ab48acde93e81",
+    "size": 48899707968,
+    "lfs": {
+      "oid": "dc2afbeda2a6ffc1fa8a214efd8517c7f0a709885e1ae9cd8357dc29183231ce",
+      "size": 48899707968,
+      "pointerSize": 136
+    },
+    "xetHash": "8cc6649b5232f923c31218cccd9ae6e13c59bac5843ba32b689b1fa6add4e7e5",
+    "path": "UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00003-of-00005.gguf"
+  },
+  {
+    "type": "file",
+    "oid": "d23006a5ed7ddfd5ae67e02ed7fb751300c3e0df",
+    "size": 24358546240,
+    "lfs": {
+      "oid": "389ee98fcaa99d103585c9bd869b8fbf9469b968697466a9b74333a79948481c",
+      "size": 24358546240,
+      "pointerSize": 136
+    },
+    "xetHash": "e256ef85021f835d18fbb1cd638fd3d6ed6b7bca3e882701da354d4082063acf",
+    "path": "UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00004-of-00005.gguf"
+  },
+  {
+    "type": "file",
+    "oid": "e5b5afb0ec3e3a41fab735765947b4d476529366",
+    "size": 110595290592,
+    "lfs": {
+      "oid": "64315411878314acf0910127e2c8693ad854d37517953218bf9570ac8bff5371",
+      "size": 110595290592,
+      "pointerSize": 137
+    },
+    "xetHash": "70f01822e164a0b58d22279b5285e4ff472de313f0459b8fa88b41366246c044",
+    "path": "UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00005-of-00005.gguf"
+  }
+]

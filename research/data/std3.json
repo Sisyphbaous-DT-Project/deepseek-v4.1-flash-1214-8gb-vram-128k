@@ -1,0 +1,32 @@
+{
+ "size": 64513919616,
+ "base": 192,
+ "metadata": {
+  "split.no": 2,
+  "split.tensors.count": 1043,
+  "split.count": 7
+ },
+ "hashes": {
+  "split.no": "455f21fac995e12873081a5280ba7bffdd44ee6a261f70f2911aa4444071b60a",
+  "split.tensors.count": "6d7cb3412cc00275a40cc4e0f1121ef485c078bda6835df2e7ea3f65d1b1f25d",
+  "split.count": "6f71032d81601564c41aa453e399575bc8e200f8f17f2c1310bc7f6443c2e00d"
+ },
+ "tensors": [
+  {
+   "name": "per_layer_token_embd.weight",
+   "shape": [
+    256,
+    768022850
+   ],
+   "q": 10,
+   "offset": 0,
+   "span": 64513919424,
+   "absolute": 192
+  }
+ ],
+ "header_sha256": "84c309e30a8421a3c685ff077f84815536dc17284ef50b798d223c2f9e746b6f",
+ "url": "https://hf-mirror.com/AtomicChat/DeepSeek-V4.1-Flash-1214-GGUF/resolve/main/IQ2_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XXS-00003-of-00007.gguf",
+ "repo_sha": "d6f1c90d41741bb69a589f4106b6f2ceb169d9f6",
+ "received": 131072,
+ "commit": "d6f1c90d41741bb69a589f4106b6f2ceb169d9f6"
+}

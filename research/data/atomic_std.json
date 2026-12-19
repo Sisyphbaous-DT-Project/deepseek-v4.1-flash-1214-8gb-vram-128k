@@ -1,0 +1,303 @@
+{
+ "id": "AtomicChat/DeepSeek-V4.1-Flash-1214-GGUF",
+ "sha": "d6f1c90d41741bb69a589f4106b6f2ceb169d9f6",
+ "siblings": [
+  {
+   "rfilename": ".gitattributes"
+  },
+  {
+   "rfilename": "AD-IQ1_M/DeepSeek-V4.1-Flash-1214-AD-IQ1_M-00001-of-00007.gguf"
+  },
+  {
+   "rfilename": "AD-IQ1_M/DeepSeek-V4.1-Flash-1214-AD-IQ1_M-00002-of-00007.gguf"
+  },
+  {
+   "rfilename": "AD-IQ1_M/DeepSeek-V4.1-Flash-1214-AD-IQ1_M-00003-of-00007.gguf"
+  },
+  {
+   "rfilename": "AD-IQ1_M/DeepSeek-V4.1-Flash-1214-AD-IQ1_M-00004-of-00007.gguf"
+  },
+  {
+   "rfilename": "AD-IQ1_M/DeepSeek-V4.1-Flash-1214-AD-IQ1_M-00005-of-00007.gguf"
+  },
+  {
+   "rfilename": "AD-IQ1_M/DeepSeek-V4.1-Flash-1214-AD-IQ1_M-00006-of-00007.gguf"
+  },
+  {
+   "rfilename": "AD-IQ1_M/DeepSeek-V4.1-Flash-1214-AD-IQ1_M-00007-of-00007.gguf"
+  },
+  {
+   "rfilename": "AD-IQ2_XS/DeepSeek-V4.1-Flash-1214-AD-IQ2_XS-00001-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-IQ2_XS/DeepSeek-V4.1-Flash-1214-AD-IQ2_XS-00002-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-IQ2_XS/DeepSeek-V4.1-Flash-1214-AD-IQ2_XS-00003-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-IQ2_XS/DeepSeek-V4.1-Flash-1214-AD-IQ2_XS-00004-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-IQ2_XS/DeepSeek-V4.1-Flash-1214-AD-IQ2_XS-00005-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-IQ2_XS/DeepSeek-V4.1-Flash-1214-AD-IQ2_XS-00006-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-IQ2_XS/DeepSeek-V4.1-Flash-1214-AD-IQ2_XS-00007-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-IQ2_XS/DeepSeek-V4.1-Flash-1214-AD-IQ2_XS-00008-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-MXFP4/DeepSeek-V4.1-Flash-1214-AD-MXFP4-00001-of-00010.gguf"
+  },
+  {
+   "rfilename": "AD-MXFP4/DeepSeek-V4.1-Flash-1214-AD-MXFP4-00002-of-00010.gguf"
+  },
+  {
+   "rfilename": "AD-MXFP4/DeepSeek-V4.1-Flash-1214-AD-MXFP4-00003-of-00010.gguf"
+  },
+  {
+   "rfilename": "AD-MXFP4/DeepSeek-V4.1-Flash-1214-AD-MXFP4-00004-of-00010.gguf"
+  },
+  {
+   "rfilename": "AD-MXFP4/DeepSeek-V4.1-Flash-1214-AD-MXFP4-00005-of-00010.gguf"
+  },
+  {
+   "rfilename": "AD-MXFP4/DeepSeek-V4.1-Flash-1214-AD-MXFP4-00006-of-00010.gguf"
+  },
+  {
+   "rfilename": "AD-MXFP4/DeepSeek-V4.1-Flash-1214-AD-MXFP4-00007-of-00010.gguf"
+  },
+  {
+   "rfilename": "AD-MXFP4/DeepSeek-V4.1-Flash-1214-AD-MXFP4-00008-of-00010.gguf"
+  },
+  {
+   "rfilename": "AD-MXFP4/DeepSeek-V4.1-Flash-1214-AD-MXFP4-00009-of-00010.gguf"
+  },
+  {
+   "rfilename": "AD-MXFP4/DeepSeek-V4.1-Flash-1214-AD-MXFP4-00010-of-00010.gguf"
+  },
+  {
+   "rfilename": "AD-Q2_K/DeepSeek-V4.1-Flash-1214-AD-Q2_K-00001-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-Q2_K/DeepSeek-V4.1-Flash-1214-AD-Q2_K-00002-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-Q2_K/DeepSeek-V4.1-Flash-1214-AD-Q2_K-00003-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-Q2_K/DeepSeek-V4.1-Flash-1214-AD-Q2_K-00004-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-Q2_K/DeepSeek-V4.1-Flash-1214-AD-Q2_K-00005-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-Q2_K/DeepSeek-V4.1-Flash-1214-AD-Q2_K-00006-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-Q2_K/DeepSeek-V4.1-Flash-1214-AD-Q2_K-00007-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-Q2_K/DeepSeek-V4.1-Flash-1214-AD-Q2_K-00008-of-00008.gguf"
+  },
+  {
+   "rfilename": "AD-Q3_K/DeepSeek-V4.1-Flash-1214-AD-Q3_K-00001-of-00009.gguf"
+  },
+  {
+   "rfilename": "AD-Q3_K/DeepSeek-V4.1-Flash-1214-AD-Q3_K-00002-of-00009.gguf"
+  },
+  {
+   "rfilename": "AD-Q3_K/DeepSeek-V4.1-Flash-1214-AD-Q3_K-00003-of-00009.gguf"
+  },
+  {
+   "rfilename": "AD-Q3_K/DeepSeek-V4.1-Flash-1214-AD-Q3_K-00004-of-00009.gguf"
+  },
+  {
+   "rfilename": "AD-Q3_K/DeepSeek-V4.1-Flash-1214-AD-Q3_K-00005-of-00009.gguf"
+  },
+  {
+   "rfilename": "AD-Q3_K/DeepSeek-V4.1-Flash-1214-AD-Q3_K-00006-of-00009.gguf"
+  },
+  {
+   "rfilename": "AD-Q3_K/DeepSeek-V4.1-Flash-1214-AD-Q3_K-00007-of-00009.gguf"
+  },
+  {
+   "rfilename": "AD-Q3_K/DeepSeek-V4.1-Flash-1214-AD-Q3_K-00008-of-00009.gguf"
+  },
+  {
+   "rfilename": "AD-Q3_K/DeepSeek-V4.1-Flash-1214-AD-Q3_K-00009-of-00009.gguf"
+  },
+  {
+   "rfilename": "DeepSeek-V4.1-Flash-1214-DSpark.gguf"
+  },
+  {
+   "rfilename": "IQ2_S/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_S-00001-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_S/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_S-00002-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_S/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_S-00003-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_S/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_S-00004-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_S/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_S-00005-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_S/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_S-00006-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_S/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_S-00007-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_S/allocation.json"
+  },
+  {
+   "rfilename": "IQ2_S/metrics.json"
+  },
+  {
+   "rfilename": "IQ2_XS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XS-00001-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XS-00002-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XS-00003-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XS-00004-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XS-00005-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XS-00006-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XS-00007-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XS/allocation.json"
+  },
+  {
+   "rfilename": "IQ2_XS/metrics.json"
+  },
+  {
+   "rfilename": "IQ2_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XXS-00001-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XXS-00002-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XXS-00003-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XXS-00004-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XXS-00005-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XXS-00006-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XXS-00007-of-00007.gguf"
+  },
+  {
+   "rfilename": "IQ2_XXS/allocation.json"
+  },
+  {
+   "rfilename": "IQ2_XXS/metrics.json"
+  },
+  {
+   "rfilename": "IQ3_M/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_M-00001-of-00009.gguf"
+  },
+  {
+   "rfilename": "IQ3_M/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_M-00002-of-00009.gguf"
+  },
+  {
+   "rfilename": "IQ3_M/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_M-00003-of-00009.gguf"
+  },
+  {
+   "rfilename": "IQ3_M/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_M-00004-of-00009.gguf"
+  },
+  {
+   "rfilename": "IQ3_M/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_M-00005-of-00009.gguf"
+  },
+  {
+   "rfilename": "IQ3_M/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_M-00006-of-00009.gguf"
+  },
+  {
+   "rfilename": "IQ3_M/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_M-00007-of-00009.gguf"
+  },
+  {
+   "rfilename": "IQ3_M/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_M-00008-of-00009.gguf"
+  },
+  {
+   "rfilename": "IQ3_M/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_M-00009-of-00009.gguf"
+  },
+  {
+   "rfilename": "IQ3_M/allocation.json"
+  },
+  {
+   "rfilename": "IQ3_M/metrics.json"
+  },
+  {
+   "rfilename": "IQ3_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_XXS-00001-of-00008.gguf"
+  },
+  {
+   "rfilename": "IQ3_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_XXS-00002-of-00008.gguf"
+  },
+  {
+   "rfilename": "IQ3_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_XXS-00003-of-00008.gguf"
+  },
+  {
+   "rfilename": "IQ3_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_XXS-00004-of-00008.gguf"
+  },
+  {
+   "rfilename": "IQ3_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_XXS-00005-of-00008.gguf"
+  },
+  {
+   "rfilename": "IQ3_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_XXS-00006-of-00008.gguf"
+  },
+  {
+   "rfilename": "IQ3_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_XXS-00007-of-00008.gguf"
+  },
+  {
+   "rfilename": "IQ3_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ3_XXS-00008-of-00008.gguf"
+  },
+  {
+   "rfilename": "IQ3_XXS/allocation.json"
+  },
+  {
+   "rfilename": "IQ3_XXS/metrics.json"
+  },
+  {
+   "rfilename": "LICENSE"
+  },
+  {
+   "rfilename": "README.md"
+  },
+  {
+   "rfilename": "SHA256SUMS"
+  },
+  {
+   "rfilename": "assets/size-quality.png"
+  },
+  {
+   "rfilename": "chat_template.jinja"
+  },
+  {
+   "rfilename": "metrics.json"
+  },
+  {
+   "rfilename": "mmproj-DeepSeek-V4.1-Flash-1214-BF16.gguf"
+  }
+ ]
+}

@@ -4,6 +4,7 @@
   "files": 3329,
   "changed": [
     "engine/common/CMakeLists.txt",
+    "engine/common/json-schema-to-grammar.cpp",
     "engine/common/speculative-suffix.h",
     "engine/common/speculative.cpp",
     "engine/common/speculative.h",
@@ -56,6 +57,7 @@
     "engine/tests/ssd/test-ssd-cpu-sink.cpp",
     "engine/tests/ssd/test-ssd-host-arbiter.cpp",
     "engine/tests/ssd/test-ssd-runtime-policy.cpp",
+    "engine/tests/test-grammar-integration.cpp",
     "engine/tests/test-spec-adapt.cpp",
     "engine/tests/test-speculative-suffix.cpp",
     "engine/tools/server/server-context.cpp"
@@ -78,6 +80,6 @@
     "engine/tests/ssd/test-dsv41-tail-plan.cpp",
     "engine/tests/ssd/test-ssd-iq1s-gemm.cpp"
   ],
-  "patch_sha256": "f2be7dee95bb00cfd61f4b890466ce94f0f7651c1f1fed202005b8c37b61bd54",
-  "content_sha256": "7be6378c972f930caeb5a7e7894033fa8682376e5710c290de65cecc3cd066c8"
+  "patch_sha256": "80f6f8f0dc3366d3e1c8ae207c3e810a126c5332ab43046dcfb41933ed5e2723",
+  "content_sha256": "e2bc1df61976db71eb037ef548198ab16b22f0dc4f4a754349f63d1547ead614"
 }

@@ -1,0 +1,16 @@
+# validate case path live max_abs_logit_fp64 max_abs_out_fp64 max_abs_logit_concat max_abs_out_concat bitwise_concat
+seed	0x7239d04b
+validate	sparse64k	concat	640	6.77024538e-07	3.01657973e-08	0	0	1
+validate	sparse64k	direct	640	6.77024538e-07	3.01657973e-08	0	0	1
+validate	sparse64k	gather	640	6.77024538e-07	3.01657973e-08	0	0	1
+checksum	sparse64k	8.40093493974
+validate	sparse128k	concat	640	7.47850447e-07	3.3449133e-08	0	0	1
+validate	sparse128k	direct	640	7.47850447e-07	3.3449133e-08	0	0	1
+validate	sparse128k	gather	640	7.47850447e-07	3.3449133e-08	0	0	1
+checksum	sparse128k	7.67060855683
+validate	dense640_h1	concat	640	2.25376772e-07	4.41837696e-09	0	0	1
+validate	dense640_h1	direct	640	2.25376772e-07	4.41837696e-09	0	0	1
+validate	dense640_h1	gather	640	2.25376772e-07	4.41837696e-09	0	0	1
+validate	dense640_h1	reused_concat	640	2.25376772e-07	4.41837696e-09	0	0	1
+checksum	dense640_h1	3.63575979182
+usage	user_s	1.767787	sys_s	0.208446	cpu_s	1.976233	maxrss_KiB	271340

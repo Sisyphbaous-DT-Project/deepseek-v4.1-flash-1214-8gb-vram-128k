@@ -1,0 +1,509 @@
+{
+ "files": [
+  {
+   "url": "https://hf-mirror.com/AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF/resolve/main/IQ2_XXS-Engram-Q3_K/DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ2_XXS-Engram-Q3_K-00001-of-00007.gguf",
+   "size": 5779232,
+   "commit": "9fbb67c11e44cbc58506c69854b294bb7b890d38"
+  },
+  {
+   "url": "https://hf-mirror.com/AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF/resolve/9fbb67c11e44cbc58506c69854b294bb7b890d38/IQ2_XXS-Engram-Q3_K/DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ2_XXS-Engram-Q3_K-00002-of-00007.gguf",
+   "size": 455086304,
+   "commit": "9fbb67c11e44cbc58506c69854b294bb7b890d38"
+  },
+  {
+   "url": "https://hf-mirror.com/AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF/resolve/9fbb67c11e44cbc58506c69854b294bb7b890d38/IQ2_XXS-Engram-Q3_K/DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ2_XXS-Engram-Q3_K-00003-of-00007.gguf",
+   "size": 84482513692,
+   "commit": "9fbb67c11e44cbc58506c69854b294bb7b890d38"
+  },
+  {
+   "url": "https://hf-mirror.com/AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF/resolve/9fbb67c11e44cbc58506c69854b294bb7b890d38/IQ2_XXS-Engram-Q3_K/DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ2_XXS-Engram-Q3_K-00004-of-00007.gguf",
+   "size": 37857465952,
+   "commit": "9fbb67c11e44cbc58506c69854b294bb7b890d38"
+  },
+  {
+   "url": "https://hf-mirror.com/AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF/resolve/9fbb67c11e44cbc58506c69854b294bb7b890d38/IQ2_XXS-Engram-Q3_K/DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ2_XXS-Engram-Q3_K-00005-of-00007.gguf",
+   "size": 37282531776,
+   "commit": "9fbb67c11e44cbc58506c69854b294bb7b890d38"
+  },
+  {
+   "url": "https://hf-mirror.com/AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF/resolve/9fbb67c11e44cbc58506c69854b294bb7b890d38/IQ2_XXS-Engram-Q3_K/DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ2_XXS-Engram-Q3_K-00006-of-00007.gguf",
+   "size": 36755743168,
+   "commit": "9fbb67c11e44cbc58506c69854b294bb7b890d38"
+  },
+  {
+   "url": "https://hf-mirror.com/AtomicChat/DeepSeek-V4.1-Flash-1214-GSQ-RCO-GGUF/resolve/9fbb67c11e44cbc58506c69854b294bb7b890d38/IQ2_XXS-Engram-Q3_K/DeepSeek-V4.1-Flash-1214-GSQ-RCO-IQ2_XXS-Engram-Q3_K-00007-of-00007.gguf",
+   "size": 26039645760,
+   "commit": "9fbb67c11e44cbc58506c69854b294bb7b890d38"
+  }
+ ],
+ "disk": 222878765884,
+ "overhead": 5845216,
+ "bytes": {
+  "output": 455065600,
+  "dense": 296043520,
+  "ple": 84482513500,
+  "token": 455065600,
+  "attention": 3823059968,
+  "experts": 132073390080,
+  "shared": 973209600,
+  "router": 314572800
+ },
+ "parameters": {
+  "output": 661913600,
+  "dense": 334516280,
+  "ple": 196613849600,
+  "token": 661913600,
+  "attention": 5146431544,
+  "experts": 543581798400,
+  "shared": 1415577600,
+  "router": 78643200
+ },
+ "token": 2063646720,
+ "q": {
+  "29": 60,
+  "16": 42,
+  "17": 18
+ },
+ "layers": [
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 0,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 1,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 2,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 3,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 4,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 5,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 6,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 7,
+   "expert": 8202240,
+   "token": 49213440
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 8,
+   "expert": 8202240,
+   "token": 49213440
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 9,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 10,
+   "expert": 9123840,
+   "token": 54743040
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 11,
+   "expert": 8663040,
+   "token": 51978240
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 12,
+   "expert": 8663040,
+   "token": 51978240
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 13,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 14,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 15,
+   "expert": 8663040,
+   "token": 51978240
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 16,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3409920,
+   "gate_q": "IQ2_XS",
+   "up": 3409920,
+   "up_q": "IQ2_XS",
+   "layer": 17,
+   "expert": 9400320,
+   "token": 56401920
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 18,
+   "expert": 9123840,
+   "token": 54743040
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3409920,
+   "gate_q": "IQ2_XS",
+   "up": 3409920,
+   "up_q": "IQ2_XS",
+   "layer": 19,
+   "expert": 9400320,
+   "token": 56401920
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 20,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 21,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 22,
+   "expert": 9123840,
+   "token": 54743040
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 23,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 24,
+   "expert": 8663040,
+   "token": 51978240
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 25,
+   "expert": 9123840,
+   "token": 54743040
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 26,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3409920,
+   "gate_q": "IQ2_XS",
+   "up": 3409920,
+   "up_q": "IQ2_XS",
+   "layer": 27,
+   "expert": 9400320,
+   "token": 56401920
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 28,
+   "expert": 9123840,
+   "token": 54743040
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 29,
+   "expert": 8663040,
+   "token": 51978240
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 2580480,
+   "gate_q": "IQ1_M",
+   "up": 2580480,
+   "up_q": "IQ1_M",
+   "layer": 30,
+   "expert": 7741440,
+   "token": 46448640
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 31,
+   "expert": 8663040,
+   "token": 51978240
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 32,
+   "expert": 8663040,
+   "token": 51978240
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 33,
+   "expert": 9492480,
+   "token": 56954880
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3409920,
+   "gate_q": "IQ2_XS",
+   "up": 3409920,
+   "up_q": "IQ2_XS",
+   "layer": 34,
+   "expert": 9400320,
+   "token": 56401920
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3409920,
+   "gate_q": "IQ2_XS",
+   "up": 3409920,
+   "up_q": "IQ2_XS",
+   "layer": 35,
+   "expert": 9400320,
+   "token": 56401920
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 36,
+   "expert": 8663040,
+   "token": 51978240
+  },
+  {
+   "down": 2580480,
+   "down_q": "IQ1_M",
+   "gate": 3041280,
+   "gate_q": "IQ2_XXS",
+   "up": 3041280,
+   "up_q": "IQ2_XXS",
+   "layer": 37,
+   "expert": 8663040,
+   "token": 51978240
+  },
+  {
+   "down": 3041280,
+   "down_q": "IQ2_XXS",
+   "gate": 3409920,
+   "gate_q": "IQ2_XS",
+   "up": 3409920,
+   "up_q": "IQ2_XS",
+   "layer": 38,
+   "expert": 9861120,
+   "token": 59166720
+  },
+  {
+   "down": 3409920,
+   "down_q": "IQ2_XS",
+   "gate": 3409920,
+   "gate_q": "IQ2_XS",
+   "up": 3409920,
+   "up_q": "IQ2_XS",
+   "layer": 39,
+   "expert": 10229760,
+   "token": 61378560
+  }
+ ]
+}

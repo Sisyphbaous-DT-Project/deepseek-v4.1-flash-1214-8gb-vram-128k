@@ -1,0 +1,123 @@
+{
+  "A": {
+    "ngl": 0,
+    "batch": 128,
+    "ubatch": 128,
+    "ram_cache": 6
+  },
+  "B": {},
+  "B-slow": {
+    "ssd_random": 2.1,
+    "zipf": 0.2,
+    "retain": 0,
+    "hot_fraction": 0.35,
+    "overlap": 0.3,
+    "pp_overlap": 0.35,
+    "cpu_eff": 0.52,
+    "cpu_dense": 35,
+    "cpu_dense_batch": 72,
+    "cpu_attn": 55,
+    "extra_ms": 23,
+    "sync_ms": 0.75,
+    "ram_cache": 5,
+    "ple_amp": 3
+  },
+  "B-fast": {
+    "ssd_random": 3.12,
+    "zipf": 0.95,
+    "retain": 0.25,
+    "hot_fraction": 0.88,
+    "overlap": 0.83,
+    "pp_overlap": 0.84,
+    "cpu_eff": 1.06,
+    "cpu_dense": 57,
+    "cpu_dense_batch": 165,
+    "cpu_attn": 170,
+    "extra_ms": 4,
+    "sync_ms": 0.18,
+    "ram_cache": 9.0
+  },
+  "B-9P": {
+    "ssd_random": 0.743,
+    "ssd_4k": 0.113
+  },
+  "B-ext4": {
+    "ssd_random": 3.048,
+    "ssd_4k": 0.128
+  },
+  "B-layer": {
+    "superbatch": 4096
+  },
+  "G-layer": {
+    "ngl": 18,
+    "ram_cache": 9,
+    "gpu_cache": 0.5,
+    "gpu_prefill_share": 0.63,
+    "gpu_share": 0.15,
+    "batch": 1024,
+    "ubatch": 1024,
+    "superbatch": 4096
+  },
+  "B-GPU": {
+    "gpu_prefill_share": 0.65,
+    "gpu_cache": 0.4
+  },
+  "B-onlyIO": {
+    "overlap": 0,
+    "pp_overlap": 0
+  },
+  "B-no-cache": {
+    "ram_cache": 0
+  },
+  "B-M": {
+    "layout": "m"
+  },
+  "B-Atomic": {
+    "layout": "a"
+  },
+  "B-PLE": {
+    "ple_row": 84
+  },
+  "G": {
+    "ngl": 18,
+    "ram_cache": 9,
+    "gpu_cache": 0.5,
+    "gpu_prefill_share": 0.63,
+    "gpu_share": 0.15,
+    "batch": 1024,
+    "ubatch": 1024
+  },
+  "X": {
+    "ngl": 18,
+    "ram_cache": 12,
+    "gpu_cache": 0.5,
+    "gpu_prefill_share": 0.9,
+    "gpu_share": 0.3,
+    "batch": 1024,
+    "ubatch": 1024,
+    "superbatch": 4096,
+    "pp_overlap": 0.83,
+    "overlap": 0.77,
+    "ram_free": 23
+  },
+  "C": {
+    "ngl": 18,
+    "ram_cache": 12,
+    "gpu_cache": 0.5,
+    "gpu_prefill_share": 0.9,
+    "gpu_share": 0.3,
+    "batch": 1024,
+    "ubatch": 1024,
+    "superbatch": 4096,
+    "pp_overlap": 0.83,
+    "overlap": 0.77,
+    "ram_free": 23,
+    "expert_bpw": 1.125,
+    "topk": 4,
+    "ple_row": 84,
+    "cpu_eff": 0.45,
+    "gpu_dot": 105,
+    "gpu_dot8": 420,
+    "gpu_dot64": 900
+  }
+}

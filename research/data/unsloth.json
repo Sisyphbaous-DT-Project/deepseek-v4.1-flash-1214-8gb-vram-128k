@@ -1,0 +1,300 @@
+{
+ "id": "unsloth/DeepSeek-V4.1-Flash-1214-GGUF",
+ "sha": "d84dcdef7b153330554f89c54070152486b12b8f",
+ "siblings": [
+  {
+   "rfilename": ".gitattributes"
+  },
+  {
+   "rfilename": "BF16/DeepSeek-V4.1-Flash-1214-BF16-00001-of-00009.gguf"
+  },
+  {
+   "rfilename": "BF16/DeepSeek-V4.1-Flash-1214-BF16-00002-of-00009.gguf"
+  },
+  {
+   "rfilename": "BF16/DeepSeek-V4.1-Flash-1214-BF16-00003-of-00009.gguf"
+  },
+  {
+   "rfilename": "BF16/DeepSeek-V4.1-Flash-1214-BF16-00004-of-00009.gguf"
+  },
+  {
+   "rfilename": "BF16/DeepSeek-V4.1-Flash-1214-BF16-00005-of-00009.gguf"
+  },
+  {
+   "rfilename": "BF16/DeepSeek-V4.1-Flash-1214-BF16-00006-of-00009.gguf"
+  },
+  {
+   "rfilename": "BF16/DeepSeek-V4.1-Flash-1214-BF16-00007-of-00009.gguf"
+  },
+  {
+   "rfilename": "BF16/DeepSeek-V4.1-Flash-1214-BF16-00008-of-00009.gguf"
+  },
+  {
+   "rfilename": "BF16/DeepSeek-V4.1-Flash-1214-BF16-00009-of-00009.gguf"
+  },
+  {
+   "rfilename": "Q8_0/DeepSeek-V4.1-Flash-1214-Q8_0-00001-of-00009.gguf"
+  },
+  {
+   "rfilename": "Q8_0/DeepSeek-V4.1-Flash-1214-Q8_0-00002-of-00009.gguf"
+  },
+  {
+   "rfilename": "Q8_0/DeepSeek-V4.1-Flash-1214-Q8_0-00003-of-00009.gguf"
+  },
+  {
+   "rfilename": "Q8_0/DeepSeek-V4.1-Flash-1214-Q8_0-00004-of-00009.gguf"
+  },
+  {
+   "rfilename": "Q8_0/DeepSeek-V4.1-Flash-1214-Q8_0-00005-of-00009.gguf"
+  },
+  {
+   "rfilename": "Q8_0/DeepSeek-V4.1-Flash-1214-Q8_0-00006-of-00009.gguf"
+  },
+  {
+   "rfilename": "Q8_0/DeepSeek-V4.1-Flash-1214-Q8_0-00007-of-00009.gguf"
+  },
+  {
+   "rfilename": "Q8_0/DeepSeek-V4.1-Flash-1214-Q8_0-00008-of-00009.gguf"
+  },
+  {
+   "rfilename": "Q8_0/DeepSeek-V4.1-Flash-1214-Q8_0-00009-of-00009.gguf"
+  },
+  {
+   "rfilename": "README.md"
+  },
+  {
+   "rfilename": "UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00001-of-00005.gguf"
+  },
+  {
+   "rfilename": "UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00002-of-00005.gguf"
+  },
+  {
+   "rfilename": "UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00003-of-00005.gguf"
+  },
+  {
+   "rfilename": "UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00004-of-00005.gguf"
+  },
+  {
+   "rfilename": "UD-IQ1_M/DeepSeek-V4.1-Flash-1214-UD-IQ1_M-00005-of-00005.gguf"
+  },
+  {
+   "rfilename": "UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00001-of-00005.gguf"
+  },
+  {
+   "rfilename": "UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00002-of-00005.gguf"
+  },
+  {
+   "rfilename": "UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00003-of-00005.gguf"
+  },
+  {
+   "rfilename": "UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00004-of-00005.gguf"
+  },
+  {
+   "rfilename": "UD-IQ1_S/DeepSeek-V4.1-Flash-1214-UD-IQ1_S-00005-of-00005.gguf"
+  },
+  {
+   "rfilename": "UD-IQ2_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-00001-of-00006.gguf"
+  },
+  {
+   "rfilename": "UD-IQ2_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-00002-of-00006.gguf"
+  },
+  {
+   "rfilename": "UD-IQ2_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-00003-of-00006.gguf"
+  },
+  {
+   "rfilename": "UD-IQ2_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-00004-of-00006.gguf"
+  },
+  {
+   "rfilename": "UD-IQ2_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-00005-of-00006.gguf"
+  },
+  {
+   "rfilename": "UD-IQ2_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ2_XXS-00006-of-00006.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_S/DeepSeek-V4.1-Flash-1214-UD-IQ3_S-00001-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_S/DeepSeek-V4.1-Flash-1214-UD-IQ3_S-00002-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_S/DeepSeek-V4.1-Flash-1214-UD-IQ3_S-00003-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_S/DeepSeek-V4.1-Flash-1214-UD-IQ3_S-00004-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_S/DeepSeek-V4.1-Flash-1214-UD-IQ3_S-00005-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_S/DeepSeek-V4.1-Flash-1214-UD-IQ3_S-00006-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_S/DeepSeek-V4.1-Flash-1214-UD-IQ3_S-00007-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_S/DeepSeek-V4.1-Flash-1214-UD-IQ3_S-00008-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ3_XXS-00001-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ3_XXS-00002-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ3_XXS-00003-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ3_XXS-00004-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ3_XXS-00005-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ3_XXS-00006-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-IQ3_XXS/DeepSeek-V4.1-Flash-1214-UD-IQ3_XXS-00007-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-Q2_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q2_K_XL-00001-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-Q2_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q2_K_XL-00002-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-Q2_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q2_K_XL-00003-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-Q2_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q2_K_XL-00004-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-Q2_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q2_K_XL-00005-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-Q2_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q2_K_XL-00006-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-Q2_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q2_K_XL-00007-of-00007.gguf"
+  },
+  {
+   "rfilename": "UD-Q3_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q3_K_XL-00001-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-Q3_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q3_K_XL-00002-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-Q3_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q3_K_XL-00003-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-Q3_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q3_K_XL-00004-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-Q3_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q3_K_XL-00005-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-Q3_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q3_K_XL-00006-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-Q3_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q3_K_XL-00007-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-Q3_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q3_K_XL-00008-of-00008.gguf"
+  },
+  {
+   "rfilename": "UD-Q4_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q4_K_XL-00001-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q4_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q4_K_XL-00002-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q4_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q4_K_XL-00003-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q4_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q4_K_XL-00004-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q4_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q4_K_XL-00005-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q4_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q4_K_XL-00006-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q4_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q4_K_XL-00007-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q4_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q4_K_XL-00008-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q4_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q4_K_XL-00009-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q8_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q8_K_XL-00001-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q8_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q8_K_XL-00002-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q8_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q8_K_XL-00003-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q8_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q8_K_XL-00004-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q8_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q8_K_XL-00005-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q8_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q8_K_XL-00006-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q8_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q8_K_XL-00007-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q8_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q8_K_XL-00008-of-00009.gguf"
+  },
+  {
+   "rfilename": "UD-Q8_K_XL/DeepSeek-V4.1-Flash-1214-UD-Q8_K_XL-00009-of-00009.gguf"
+  },
+  {
+   "rfilename": "dspark-DeepSeek-V4.1-Flash-1214-Q8_0.gguf"
+  },
+  {
+   "rfilename": "dspark/README.md"
+  },
+  {
+   "rfilename": "dspark/dspark-DeepSeek-V4.1-Flash-1214-BF16.gguf"
+  },
+  {
+   "rfilename": "engram/DeepSeek-V4.1-Flash-1214-engram-BF16.gguf_file"
+  },
+  {
+   "rfilename": "engram/DeepSeek-V4.1-Flash-1214-engram-IQ4_NL.gguf_file"
+  },
+  {
+   "rfilename": "engram/DeepSeek-V4.1-Flash-1214-engram-MXFP8.gguf_file"
+  },
+  {
+   "rfilename": "engram/DeepSeek-V4.1-Flash-1214-engram-Q5_K.gguf_file"
+  },
+  {
+   "rfilename": "engram/DeepSeek-V4.1-Flash-1214-engram-Q6_K.gguf_file"
+  },
+  {
+   "rfilename": "engram/DeepSeek-V4.1-Flash-1214-engram-Q8_0.gguf_file"
+  },
+  {
+   "rfilename": "engram/README.md"
+  },
+  {
+   "rfilename": "engram/set_split.py"
+  },
+  {
+   "rfilename": "imatrix_unsloth.gguf_file"
+  },
+  {
+   "rfilename": "mmproj-BF16.gguf"
+  },
+  {
+   "rfilename": "mmproj-F16.gguf"
+  }
+ ]
+}

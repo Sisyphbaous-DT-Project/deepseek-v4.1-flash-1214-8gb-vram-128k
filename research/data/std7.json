@@ -1,0 +1,417 @@
+{
+ "size": 6015173792,
+ "base": 2464,
+ "metadata": {
+  "split.no": 6,
+  "split.tensors.count": 1043,
+  "split.count": 7
+ },
+ "hashes": {
+  "split.no": "f64169334e55cee003ca35ac99a3f17917d779b2e97faab2cb8730e3e7960553",
+  "split.tensors.count": "6d7cb3412cc00275a40cc4e0f1121ef485c078bda6835df2e7ea3f65d1b1f25d",
+  "split.count": "6f71032d81601564c41aa453e399575bc8e200f8f17f2c1310bc7f6443c2e00d"
+ },
+ "tensors": [
+  {
+   "name": "blk.38.ffn_gate_exps.weight",
+   "shape": [
+    5120,
+    2304,
+    384
+   ],
+   "q": 16,
+   "offset": 0,
+   "span": 1167851520,
+   "absolute": 2464
+  },
+  {
+   "name": "blk.38.ffn_gate_inp.weight",
+   "shape": [
+    5120,
+    384
+   ],
+   "q": 0,
+   "offset": 1167851520,
+   "span": 7864320,
+   "absolute": 1167853984
+  },
+  {
+   "name": "blk.38.ffn_gate_shexp.weight",
+   "shape": [
+    5120,
+    2304
+   ],
+   "q": 14,
+   "offset": 1175715840,
+   "span": 9676800,
+   "absolute": 1175718304
+  },
+  {
+   "name": "blk.38.ffn_norm.weight",
+   "shape": [
+    5120
+   ],
+   "q": 0,
+   "offset": 1185392640,
+   "span": 20480,
+   "absolute": 1185395104
+  },
+  {
+   "name": "blk.38.ffn_up_exps.weight",
+   "shape": [
+    5120,
+    2304,
+    384
+   ],
+   "q": 16,
+   "offset": 1185413120,
+   "span": 1167851520,
+   "absolute": 1185415584
+  },
+  {
+   "name": "blk.38.ffn_up_shexp.weight",
+   "shape": [
+    5120,
+    2304
+   ],
+   "q": 14,
+   "offset": 2353264640,
+   "span": 9676800,
+   "absolute": 2353267104
+  },
+  {
+   "name": "blk.38.hc_attn_base.weight",
+   "shape": [
+    24
+   ],
+   "q": 0,
+   "offset": 2362941440,
+   "span": 96,
+   "absolute": 2362943904
+  },
+  {
+   "name": "blk.38.hc_attn_fn.weight",
+   "shape": [
+    20480,
+    24
+   ],
+   "q": 0,
+   "offset": 2362941536,
+   "span": 1966080,
+   "absolute": 2362944000
+  },
+  {
+   "name": "blk.38.hc_attn_scale.weight",
+   "shape": [
+    3
+   ],
+   "q": 0,
+   "offset": 2364907616,
+   "span": 32,
+   "absolute": 2364910080
+  },
+  {
+   "name": "blk.38.hc_ffn_base.weight",
+   "shape": [
+    24
+   ],
+   "q": 0,
+   "offset": 2364907648,
+   "span": 96,
+   "absolute": 2364910112
+  },
+  {
+   "name": "blk.38.hc_ffn_fn.weight",
+   "shape": [
+    20480,
+    24
+   ],
+   "q": 0,
+   "offset": 2364907744,
+   "span": 1966080,
+   "absolute": 2364910208
+  },
+  {
+   "name": "blk.38.hc_ffn_scale.weight",
+   "shape": [
+    3
+   ],
+   "q": 0,
+   "offset": 2366873824,
+   "span": 32,
+   "absolute": 2366876288
+  },
+  {
+   "name": "blk.39.attn_kv.weight",
+   "shape": [
+    5120,
+    512
+   ],
+   "q": 14,
+   "offset": 2366873856,
+   "span": 2150400,
+   "absolute": 2366876320
+  },
+  {
+   "name": "blk.39.attn_kv_a_norm.weight",
+   "shape": [
+    512
+   ],
+   "q": 0,
+   "offset": 2369024256,
+   "span": 2048,
+   "absolute": 2369026720
+  },
+  {
+   "name": "blk.39.attn_norm.weight",
+   "shape": [
+    5120
+   ],
+   "q": 0,
+   "offset": 2369026304,
+   "span": 20480,
+   "absolute": 2369028768
+  },
+  {
+   "name": "blk.39.attn_output_a.weight",
+   "shape": [
+    4096,
+    8192
+   ],
+   "q": 14,
+   "offset": 2369046784,
+   "span": 27525120,
+   "absolute": 2369049248
+  },
+  {
+   "name": "blk.39.attn_output_b.weight",
+   "shape": [
+    8192,
+    5120
+   ],
+   "q": 14,
+   "offset": 2396571904,
+   "span": 34406400,
+   "absolute": 2396574368
+  },
+  {
+   "name": "blk.39.attn_q_a.weight",
+   "shape": [
+    5120,
+    1280
+   ],
+   "q": 14,
+   "offset": 2430978304,
+   "span": 5376000,
+   "absolute": 2430980768
+  },
+  {
+   "name": "blk.39.attn_q_a_norm.weight",
+   "shape": [
+    1280
+   ],
+   "q": 0,
+   "offset": 2436354304,
+   "span": 5120,
+   "absolute": 2436356768
+  },
+  {
+   "name": "blk.39.attn_q_b.weight",
+   "shape": [
+    1280,
+    32768
+   ],
+   "q": 14,
+   "offset": 2436359424,
+   "span": 34406400,
+   "absolute": 2436361888
+  },
+  {
+   "name": "blk.39.attn_sinks.weight",
+   "shape": [
+    64
+   ],
+   "q": 0,
+   "offset": 2470765824,
+   "span": 256,
+   "absolute": 2470768288
+  },
+  {
+   "name": "blk.39.exp_probs_b.bias",
+   "shape": [
+    384
+   ],
+   "q": 0,
+   "offset": 2470766080,
+   "span": 1536,
+   "absolute": 2470768544
+  },
+  {
+   "name": "blk.39.exp_probs_b_vl.bias",
+   "shape": [
+    384
+   ],
+   "q": 0,
+   "offset": 2470767616,
+   "span": 1536,
+   "absolute": 2470770080
+  },
+  {
+   "name": "blk.39.ffn_down_exps.weight",
+   "shape": [
+    2304,
+    5120,
+    384
+   ],
+   "q": 16,
+   "offset": 2470769152,
+   "span": 1167851520,
+   "absolute": 2470771616
+  },
+  {
+   "name": "blk.39.ffn_down_shexp.weight",
+   "shape": [
+    2304,
+    5120
+   ],
+   "q": 14,
+   "offset": 3638620672,
+   "span": 9676800,
+   "absolute": 3638623136
+  },
+  {
+   "name": "blk.39.ffn_gate_exps.weight",
+   "shape": [
+    5120,
+    2304,
+    384
+   ],
+   "q": 16,
+   "offset": 3648297472,
+   "span": 1167851520,
+   "absolute": 3648299936
+  },
+  {
+   "name": "blk.39.ffn_gate_inp.weight",
+   "shape": [
+    5120,
+    384
+   ],
+   "q": 0,
+   "offset": 4816148992,
+   "span": 7864320,
+   "absolute": 4816151456
+  },
+  {
+   "name": "blk.39.ffn_gate_shexp.weight",
+   "shape": [
+    5120,
+    2304
+   ],
+   "q": 14,
+   "offset": 4824013312,
+   "span": 9676800,
+   "absolute": 4824015776
+  },
+  {
+   "name": "blk.39.ffn_norm.weight",
+   "shape": [
+    5120
+   ],
+   "q": 0,
+   "offset": 4833690112,
+   "span": 20480,
+   "absolute": 4833692576
+  },
+  {
+   "name": "blk.39.ffn_up_exps.weight",
+   "shape": [
+    5120,
+    2304,
+    384
+   ],
+   "q": 16,
+   "offset": 4833710592,
+   "span": 1167851520,
+   "absolute": 4833713056
+  },
+  {
+   "name": "blk.39.ffn_up_shexp.weight",
+   "shape": [
+    5120,
+    2304
+   ],
+   "q": 14,
+   "offset": 6001562112,
+   "span": 9676800,
+   "absolute": 6001564576
+  },
+  {
+   "name": "blk.39.hc_attn_base.weight",
+   "shape": [
+    24
+   ],
+   "q": 0,
+   "offset": 6011238912,
+   "span": 96,
+   "absolute": 6011241376
+  },
+  {
+   "name": "blk.39.hc_attn_fn.weight",
+   "shape": [
+    20480,
+    24
+   ],
+   "q": 0,
+   "offset": 6011239008,
+   "span": 1966080,
+   "absolute": 6011241472
+  },
+  {
+   "name": "blk.39.hc_attn_scale.weight",
+   "shape": [
+    3
+   ],
+   "q": 0,
+   "offset": 6013205088,
+   "span": 32,
+   "absolute": 6013207552
+  },
+  {
+   "name": "blk.39.hc_ffn_base.weight",
+   "shape": [
+    24
+   ],
+   "q": 0,
+   "offset": 6013205120,
+   "span": 96,
+   "absolute": 6013207584
+  },
+  {
+   "name": "blk.39.hc_ffn_fn.weight",
+   "shape": [
+    20480,
+    24
+   ],
+   "q": 0,
+   "offset": 6013205216,
+   "span": 1966080,
+   "absolute": 6013207680
+  },
+  {
+   "name": "blk.39.hc_ffn_scale.weight",
+   "shape": [
+    3
+   ],
+   "q": 0,
+   "offset": 6015171296,
+   "span": 32,
+   "absolute": 6015173760
+  }
+ ],
+ "header_sha256": "25f4b189dc3a51fb68df58f15be7fd8e9e63311dd76623b71c391dc4b0e9d428",
+ "url": "https://hf-mirror.com/AtomicChat/DeepSeek-V4.1-Flash-1214-GGUF/resolve/d6f1c90d41741bb69a589f4106b6f2ceb169d9f6/IQ2_XXS/DeepSeek-V4.1-Flash-1214-Atomic-IQ2_XXS-00007-of-00007.gguf",
+ "repo_sha": "d6f1c90d41741bb69a589f4106b6f2ceb169d9f6",
+ "received": 131072,
+ "commit": "d6f1c90d41741bb69a589f4106b6f2ceb169d9f6"
+}

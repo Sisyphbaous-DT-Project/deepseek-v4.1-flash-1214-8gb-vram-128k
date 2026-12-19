@@ -1,0 +1,56 @@
+# DeepSeek-V4.1-Flash-1214 / 1017：drafter 与 DSpark 量化查新
+
+2026-12-15 公开资料快照。证据分三档：**文件记录**＝公开树或清单列出非零权重对象（不校验实际权重字节）；**作者报告**＝模型卡、转换日志、PR 或论文明确描述；**未找到**＝仅限本轮可查范围。实现另标主线/公开补丁/仅转换；第三方运行结果仅作引用。出处与复查边界见 [evidence.md](evidence.md)、[search.md](search.md)。
+
+## 1. 结论：按目标和算法分开
+
+| 草稿路线 | 1214 | 1017 |
+|---|---|---|
+| **原生 DSpark／同版拆出** | **已发布权重，有实现。** 官方 `mtp.*` 三阶段；另有 GGUF BF16/Q8_0 类、Lucebox Q2_K+Q4_K、Maya 私有布局等。Basalt 有 1214 配对的作者报告。 | **已发布权重，有实现。** 官方同版 DSpark；另有 Unsloth、Lucebox、Maya、mxxm-t 等拆出或转换。TokenSpeed 有明确 1017 CI 配方。 |
+| **DFlash（Z Lab）** | **未找到指定 1214 的公开权重或可核对的专用推理实现。** | **未找到指定 1017 的公开权重或可核对的专用推理实现。** AngelSpec 确实训练、评估过 **无日期 V4.1-Flash** 的 DFlash 和限窗 DFlash†；其正式列表未给这两条基线的下载仓。 |
+| **DFlash2（Inco / Z Lab）** | **未找到该版公开配对权重与实现。** | **未找到该版公开配对权重与实现。** ASpec 论文同时出现 `1017` 与 `DFlash2`，其 DFlash2 实验对象实际是 GLM-5.3-NVFP4。 |
+| **EAGLE 1/2/3（含 EAGLE3.1 搜索）** | **未找到该版公开配对权重与实现。** | **未找到该版公开配对权重与实现。** `EAGLE3-DeepSeek-R1-Distill-LLaMA-8B` 对应 LLaMA 蒸馏模型，不能用于 V4.1。 |
+| **独立传统 MTP / NextN** | **未找到独立的传统 MTP 权重及配对实现。** | 同左。若“独立”意指**单独一个文件**，两版均有 DSpark sidecar；它依赖目标模型，不是传统 MTP，也不是独立生成的小 LM。 |
+| **DFly2（Tencent / AngelSlim）** | **候选权重来自无日期 V4.1；未见 1214 专训发布或明确配对运行记录。** 架构有共性，兼容性、接受率仍待证。 | **有真实公开权重和 1017 专门适配源码。** 权重训练目标是无日期 V4.1；1017 的 vLLM Hopper/Blackwell 路径为公开未合并 PR，均有作者运行记录。未见专训 1017 的另一个发布。 |
+| **ASpec / 其他** | 未见 ASpec 1214 发布；普通查表式投机不需要权重。 | **ASpec 确有 1017 的重训 DSpark 和托管实现**，论文及作者 API 公告支持；未见可取得的 1017 草稿权重或对应公开推理源码。也未确认另一独立小 LM、Medusa、Hydra、DSpine、LiLiCorr、VSpark 或 DLite 有精确 1017 配对发布。 |
+
+原文入口：[DeepSeek 1214 卡](https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/README.md)、[1017 卡](https://ai.gitcode.com/hf_mirrors/deepseek-ai/DeepSeek-V4.1-Flash-1017)、[V4.1 技术报告](https://arxiv.org/abs/2609.19969)、[DSpark 论文](https://arxiv.org/abs/2607.05147)、[vLLM V4.1 配方](https://recipes.vllm.ai/deepseek-ai/DeepSeek-V4.1-Flash)。
+
+## 2. 两个真正的非原配线索
+
+### DFly2：有工件，1017 有实验实现
+
+- [AngelSlim 原卡](https://hf-mirror.com/AngelSlim/DS-V4.1-Flash-DFly2-B6/raw/main/README.md)明确标注训练目标 `deepseek-ai/DeepSeek-V4.1-Flash`（**无 1017 或 1214 后缀**）。[ModelScope 树](https://www.modelscope.cn/api/v1/models/AngelSlim/DS-V4.1-Flash-DFly2-B6/repo/files?Revision=master&Recursive=false)列出四个 safetensors 分片（合计 **8,847,525,344 B**）、权重索引和配置；[AngelSpec](https://github.com/Tencent/AngelSpec)公开训练实现，[原论文](https://arxiv.org/abs/2611.34776)给出对照。原卡写 FP4 路由专家、BF16 其余；兼容时以 [配置](https://hf-mirror.com/AngelSlim/DS-V4.1-Flash-DFly2-B6/raw/main/config.json)及专用加载器为准，不能把整份草稿简称“纯 BF16”。
+- [vLLM #70137](https://github.com/vllm-project/vllm/pull/70137)是 **open/draft**：把该独立 checkpoint 接到 **1017**，复用 `dfly` 方法、SM90 的 FP8 MLA cache 与 index top-k，支持 decoder replay 行映射。作者在 8×H20 报告相对禁用投机的吞吐为 c=1 **1.76×**、c=4 **1.43×**。堆叠的 [#71558](https://github.com/vllm-project/vllm/pull/71558)仍 **open**；针对 SM100 加 288 B NVFP4 KV 解码、头数补齐以及 BF16 drafter attention 初始化，2×B300 TP2+EP 实报 1017，CodeSpan 64K 在 c=1 的接受长度 3.61（含目标补发 token，T=1、关闭思考）。[主线 vLLM DFly 文档](https://docs.vllm.ai/en/latest/features/speculative_decoding/dfly/)列的是 HY4/HY4 Flash，不能凭 `dfly` 枚举视为 1017/1214 已入正式版。
+- [mxxm-t GGUF 卡](https://hf-mirror.com/mxxm-t/DeepSeek-V4.1-Flash-DFly2-GGUF/raw/main/README.md)列出 MXFP4+Q8_0（8.10 GB）及 MXFP4+BF16（8.85 GB），明确以 1017 主 GGUF 为候选，转换器分支已具名；**卡明确说对应 GGUF 加载未完成**。另有 [oMLX #5724](https://github.com/jundot/omlx/pull/5724) 的未合并 draft PR，加载的是 AngelSlim 原格式，在未明确目标修订的 V4.1 oQ4 上有作者结果。[Project Maya #1321](https://github.com/mw00/project-maya/issues/1321) 是对 1017 抓取目标状态后的离线接受模拟，和估算 tok/s；不是 `maya-ds4` 已经实时接入的证据。
+- DFly2 与 DFlash2 是不同算法。DFly2 的 `DFlyDeepseekV41DraftModel` 共享目标 embedding、LM head 和 **28/32/36 层**的稀疏位置与 KV；每步用 anchor 前一行的 top-512 和 128-token 近窗及块内上下文，块宽 6＝1 anchor+5 proposal，使用 hidden/attentive correction。原版 DSpark 则取 **37/38/39 层 attention 输入**；无法仅凭同词表、同 GGUF 或改名互换。迁到 1214 要重新确认相同修订下的 target hook、索引/KV 编码、紧凑回放映射和实际接受率。
+
+### DFlash 基线与 ASpec：确有研究结果，发布层级不同
+
+- DFlash 原版是块扩散、按目标 tap 条件化；DFlash2 又加入短动态卷积与路径 selector。[Z Lab 支持清单](https://github.com/z-lab/dflash)、[原论文](https://arxiv.org/abs/2602.06036)、[Inco 发布文](https://inco.ai/blog/dflash2/)未列两版 V4.1。DeepSeek 自己的 [DeepSpec](https://github.com/deepseek-ai/DeepSpec)确实发了 DFlash、EAGLE3 和 DSpark，但发布表的目标是 Qwen3 4B/8B/14B、Gemma 4 12B。AngelSpec 的 [Released Models / Benchmark](https://github.com/Tencent/AngelSpec)支持「无日期 V4.1 有实训 DFlash 基线、未找到该基线公开权重」这个更窄的判断。[Inco Splash #619](https://github.com/incoai/splash/pull/619)同一帖中 1017 使用 Unsloth DSpark，DFlash2 对应 Qwen3.8-Flash-Next。EAGLE 各代使用目标特征（EAGLE3 融合多层，部分头有草稿到目标词表映射）和相应树形验证；[SafeAILab 代码及发布表](https://github.com/SafeAILab/EAGLE)支持通用方案，无法替代目标专用工件。
+- [ASpec 论文 §1、§4.1](https://arxiv.org/html/2611.05345v1)明确用 **1017 的 DSpark**（6 个验证位置，草稿 5 个），重训约 449M 参数，保持路由专家/目标 embedding 与 LM head 等冻结。其 DFlash2 基于 GLM-5.3-NVFP4。[作者公告](https://www.subconscious.dev/blog/adversarial-speculative-reasoning)只明确 ASpec 通过 Subconscious API 提供；未找到权重/代码发布地址。另有 [MiaAI-Lab 1214 GB10](https://github.com/MiaAI-Lab/DeepSeek-V4.1-Flash-1214-4x-DGX-Sparks)基于原生 DSpark 的 copy drafts、coupled sampling 等运行时方案，没有新权重。Suffix/Prompt Lookup、n-gram 是无权重对照；Engram 是目标模型的条件记忆表。
+
+## 3. DSpark 的公开派生量化（除 MicaQuant）
+
+| 家族 | 1214 / 1017 文件与大小 | 格式和实用比较 |
+|---|---|---|
+| **Lucebox，两版都有** | 各自的 `DSpark-draft-MXFP4-Q8.gguf` **7.966 GB / 7.42 GiB**；`DSpark-draft-Q2K-Q4K.gguf` **4.923 GB / 4.59 GiB**。两版每档字节数相同，LFS SHA 不同。 | 前者专家保留原 FP4 数值重包为 MXFP4、dense Q8_0；后者专家 Q2_K、dense Q4_K，比前者省 **3.043 GB（38.2%）**。Lucebox 自有 draft ABI；[gufo](https://github.com/gufo-org/gufo/blob/main/docs/models/deepseek-v4.1-flash.md)明确配 1017，[Abyss 1214 β](https://github.com/zephel01/Abyss/blob/b69a647e8642e1c2ffadac2d34029c190a7698a6/docs/deepseek41/README.md#L39)配低比特 1214；其余可读性不能从 `.gguf` 推出。强文件证据见 E2。 |
+| **Unsloth／Xylolabs／ggml-org，llama.cpp 系** | Unsloth 两版各有 `dspark-…-Q8_0.gguf`，以及 BF16 编码档（1214 固定 `.gitattributes` 列 `dspark/` 下的 BF16；此次未查得 Unsloth BF16 的大小/OID）。Xylolabs 1214 `Q8_0` **7.906 GB**；ggml-org 1214 `MXFP4` **7.906 GB**、`BF16` **8.506 GB**。 | [Unsloth](https://unsloth.ai/docs/models/deepseek-v4.1-flash)建议 checkpoint 同版；[Basalt #2668](https://github.com/jesdga95/basalt/issues/2668)后续实报 1214 Unsloth 根目录 Q8_0，早期空仓记录已过时。[ggml-org 转换日志](https://hf-mirror.com/ggml-org/DeepSeek-V4.1-Flash-1214-GGUF/raw/82dd7161eb985b16fb3035f434a359398c3888fa/convert.log)证实 BF16 输出 78 个 GGUF 张量，由此产出 MXFP4_MOE 配方，包含 Q8_0 dense；这些标签并非所有张量同精度。Xylolabs 与 ggml-org 有不同哈希；不要合并为同一文件。 |
+| **AtomicChat 1214** | 标准 GGUF、GSQ-RCO 和其调整版关联 `DeepSeek-V4.1-Flash-1214-DSpark.gguf`，GSQ-RCO 见 **8,506,279,680 B** 有 LFS 记录。 | 模型卡称同修订单独转换；Basalt #2668 将所用 AtomicChat sidecar 识别为 BF16 dense，`fc.weight` 不符合其当时内核，直接量化所有 dense 也会破坏 HC 的 F32 要求。帖子给出的本地再量化结果不计作公开工件。各 AtomicChat 仓若缺对象哈希，不判定同名文件内容完全相同。 |
+| **Project Maya，两版** | 1017 `dspark/dspark.bin`（Maya-S，约 8.0 GB）与 `dspark/dspark-xs2.bin`（Maya-XS，约 4.3 GB）；1214 固定树 `9dbf144…` 已列出 `dspark/dspark-xs2.bin`（**4,251,725,568 B**）和 JSON。 | XS 是 **IQ2_XXS 专家 / Q8_0 dense**，实为 Maya 的 `.bin`+JSON 布局，Maya-S 用原 FP4 专家。在固定 1214 树上，**旁件存在、同仓主权重缺 02/03** 两件事同时成立；Maya #1729 的 1214 实报来自另外的 EXL3 包。 |
+| **mxxm-t、Basalt 封装** | mxxm-t 固定树 `5169903…` 的 `DeepSeek-V4.1-Flash-DSpark-MXFP4.gguf` 标为 **1017，7.43 GiB**，尽管仓名有 `1214`。Basalt 1017/1214 packs、1017 STQ 包有 `dspark/gguf` 节。 | 前者面向 mx-llama.cpp/llmx；后者把已有 Q8_0 drafter 装包，常只驻留每级 32/128 专家，属于运行时裁驻留，不等于公开新低比特权重。WaveCut NInfer-all 文档引用 Unsloth 1214 Q8_0 作输入，同理不另计。 |
+| **内嵌 EXL3、MLX、hVQ** | EXL3：1017/1214 有 LibertAIDAI/Mia-AiLab 系列，1214 [nixlab](https://hf-mirror.com/nixlab/DeepSeek-V4.1-Flash-1214-EXL3-2.9bpw/raw/main/README.md)明确 `mtp.0–2` 为 4-bit + 保留 Markov/confidence。[MLX 1214 oQ2e-mtp](https://hf-mirror.com/mlx-community/DeepSeek-V4.1-Flash-1214-oQ2e-mtp/raw/main/README.md)与 [1017 oQ4e-mtp](https://hf-mirror.com/mlx-community/DeepSeek-V4.1-Flash-1017-oQ4e-mtp/raw/main/README.md)卡均报原生头 **8.047 GB**。Baekpica hVQ 两版均内嵌 draft towers。 | EXL3 对主干和草稿分开设 K；LibertAIDAI 卡说 4-bit 专家/6-bit dense，但 Maya 报告读取 4-bit dense，需按实际包索引/manifest 复核。`oQ2e/oQ4e` 与 hVQ 的主干 bits 不代表草稿 bits：MLX 卡称保留原头；1214 hVQ 沿用其 VQ 阶段草稿，40 个 transport parts 不是标准 GGUF shards；需 ds4-dfm-rs/YoungAi，1214 卡的速度图是 1017。 |
+| **仅量化 target，带原始头** | 例如 [NVIDIA 1017 NVFP4](https://hf-mirror.com/nvidia/DeepSeek-V4.1-Flash-1017-NVFP4/raw/main/README.md)对 40 层 target routed experts 作 W4A4，Engram 变 MXFP4，明确把 `MTP` 放在原精度保留项。 | SGLang 的 NVIDIA 卡有 4×GB300 的 DSpark5 验证；同卡 vLLM 文段没有跑投机。不要把这个仓记作 NVFP4 草稿。 |
+
+**理论对照优先级：** 有原生两版各自 DSpark 作为基线后，Lucebox 同版同 ABI 的 MXFP4/Q8_0 ↔ Q2_K/Q4_K 是最清晰的草稿量化变化；同一 llama.cpp 分支可对照 ggml-org 1214 BF16 ↔ MXFP4_MOE。Maya XS 与 Lucebox Q2K-Q4K 是有实际文件线索的不同低比特方向，布局、权重与运行时都不同，不做直接速度排名。hVQ、NVFP4 或整模 KLD/PPL 改善也不能替代草稿接受率数据。现有材料没有固定目标 revision、Engram、运行时、采样和负载的跨供应商 A/B。
+
+## 4. 兼容门槛
+
+1. **先锁身份与输入分布。** [1214 config](https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/config.json) 和 [1017 config](https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1017/raw/main/config.json)可见字段一致：`deepseek_v41`、40 层、hidden 5120、词表 129280；DSpark 三阶段，128 专家 top-3，`dspark_block_size=5`、noise ID 128799、tap `[37,38,39]`、Markov rank 256。`num_nextn_predict_layers=3` 和 `mtp.*` 为命名兼容；两个 [1214](https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/inference/README.md)／[1017](https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1017/raw/main/inference/README.md) 官方参考都直言有 DSpark forward，但示例生成是普通 AR。[1214 `generate.py`](https://hf-mirror.com/deepseek-ai/DeepSeek-V4.1-Flash-1214/raw/main/inference/generate.py)也逐位置取样。1214 对用户和工具结果中特殊字面串的编码规则有变；匹配同版 tokenizer 语义、chat/template、vision 和 Engram。即使 ABI 能载入，同体积与同维度也不证明跨版接受率。
+2. **分开检查加载器和算法。** vLLM 同 checkpoint DSpark 有 [模型定义 #56228](https://github.com/vllm-project/vllm/pull/56228)和配方（建议 v0.31.0+，架构 v0.30.0 落地；配方主性能验证基于早期 0909）；SGLang 有 [DSpark 专用补丁](https://github.com/sgl-project/sglang/pull/42987)和架构路径，[TokenSpeed](https://lightseek.org/tokenspeed/recipes/deepseek-v4-1-flash)明确测试 1017 同 checkpoint。HF safetensors 路径不会自动接收 GGUF sidecar。[llama.cpp #31086](https://github.com/ggml-org/llama.cpp/pull/31086)是主线上游目标支持；其 [dflash.cpp](https://github.com/ggml-org/llama.cpp/blob/master/src/models/dflash.cpp)以 `markov_w1.weight` 区分 DSpark、`selector_hidden.weight` 区分 DFlash2，并为 DSV4.1 走 `BACKBONE_DSV41`。因此 `general.architecture=dflash`、错把 draft 当目标时的 [LocalAI #13337](https://github.com/mudler/LocalAI/issues/13337) `ctx_other` 报错、或 DwarfStar 的 `--mtp-model`，都不能用来判定算法。Lucebox/Abyss 需要自身的 draft 布局，Abyss β 明示不读 Unsloth/AtomicChat/ggml-org 的该 sidecar 布局。InferSSD 也要看具体构建：研究目录的[固定提交审查](../../wave-01/deploy/InferSSD-Windows-部署审查.md)记录 `875de804…` 的 DSpark companion 入口门控为 `qwen4exp`，不能拿上游同名 flag 推定 DeepSeek DSpark 支持。
+3. **真正使用的合同是 tap/ID/形状/张量类型/状态。** 除了解析元数据，还需要正确的 tap 层编号和**层输入或输出**语义、词表与 mask/bos/eos 特殊 ID、共享 embedding/head（或明确映射）、RoPE/位置/上下文长度、草稿 KV/SWA 的提交边界及拒绝回滚、多模态行索引、HC/Markov/confidence 张量类型及目标 verifier 实施。DFlash2 另需 selector 和卷积描述；DFly2 另需目标稀疏索引及 MLA KV 格式。在文件未配对、目标层不成立或加载器只认其它格式时，不把“支持算法”记成“支持该模型”。
+4. **接受率与速度分别看。** 同一目标和正确验证下，降低 drafter 精度主要改变提议分布与速度；概率采样须按实际提议律验证，不能把不同目标量化、改造 verifier 或浮点/并行差异纳入同一个“无损”结论。可比口径需固定 target/draft revision、目标量化与 Engram、后端、上下文、温度、并发，区分每位置接受、每轮提交 token（是否含 bonus）、草拟/验证开销及盘读。已有 Maya #1321 的 1017 单卡作者数据出现接受率高但吞吐下降，说明草稿驻留挤占主模型专家缓存有实际代价。
+
+## 5. 搜索边界
+
+本轮仅访问公开目录、配置、文本代码/文档和论文。HF 主站在当前通道连接失败；镜像的 `raw` 文本可读，但 `/api/models` 的名称、关系和抽查树未返回可用正文，不能产生本轮全量计数。对关键正例用 ModelScope 目录和发布者文本清单；旧轮 `base_model` 枚举和固定 HF 元数据只用作已存发现证据，未复做其历史权重取头流程。未枚举私有/未索引仓、所有分支或名称无关联且无标签的发布；因此负结论始终是“在可核公开证据内未找到”。

@@ -1,0 +1,332 @@
+{
+  "scope": "Synthetic envelopes, hit rates, capacities and KV traffic; only routed layout bytes are from CSV.",
+  "layout_inventory": {
+    "u": {
+      "route_bytes": 115228016640,
+      "cold_decode_bytes": 1800437760
+    },
+    "m": {
+      "route_bytes": 132214947840,
+      "cold_decode_bytes": 2065858560
+    },
+    "q": {
+      "route_bytes": 156881387520,
+      "cold_decode_bytes": 2451271680
+    },
+    "a": {
+      "route_bytes": 175248506880,
+      "cold_decode_bytes": 2738257920
+    },
+    "std": {
+      "route_bytes": 141734707200,
+      "cold_decode_bytes": 2214604800
+    },
+    "gs": {
+      "route_bytes": 132073390080,
+      "cold_decode_bytes": 2063646720
+    }
+  },
+  "layer_ranges_stop_exclusive": [
+    [
+      0,
+      10
+    ],
+    [
+      10,
+      20
+    ],
+    [
+      20,
+      30
+    ],
+    [
+      30,
+      40
+    ]
+  ],
+  "m_minus_s_cold_bytes_per_group": [
+    22118400,
+    44236800,
+    132710400,
+    66355200
+  ],
+  "extra_route_disk_cap_bytes": 9000000000,
+  "mem_cap_bytes": 3200000000,
+  "all_s_cold_full6_high_old_baseline_MB": {
+    "short": 1808.43776,
+    "long": 1932.43776,
+    "tool": 1873.43776
+  },
+  "enumerated": 10368,
+  "policies": {
+    "joint": {
+      "resource": 4200,
+      "certified": 404,
+      "best": {
+        "m_groups": [
+          0,
+          1
+        ],
+        "hot_per_layer_by_group": [
+          4,
+          8,
+          4,
+          4
+        ],
+        "old_shared_high": true,
+        "old_index_high": false,
+        "last_group_top5": false,
+        "extra_route_inventory_bytes": 4246732800,
+        "memory_bytes": 3180499840,
+        "worst_ratio": 0.8317174278358129,
+        "scenarios": {
+          "short": {
+            "error_milli": 13,
+            "strict_cap_milli": 42,
+            "traffic_MB_per_step": 1481.0097408,
+            "traffic_ratio": 0.8189442697768045
+          },
+          "long": {
+            "error_milli": 61,
+            "strict_cap_milli": 66,
+            "traffic_MB_per_step": 1607.2421632,
+            "traffic_ratio": 0.8317174278358129
+          },
+          "tool": {
+            "error_milli": 45,
+            "strict_cap_milli": 54,
+            "traffic_MB_per_step": 1486.0668672,
+            "traffic_ratio": 0.793229910771095
+          }
+        }
+      }
+    },
+    "both_old_high_full6": {
+      "resource": 263,
+      "certified": 114,
+      "best": {
+        "m_groups": [
+          0,
+          1
+        ],
+        "hot_per_layer_by_group": [
+          4,
+          0,
+          4,
+          4
+        ],
+        "old_shared_high": true,
+        "old_index_high": true,
+        "last_group_top5": false,
+        "extra_route_inventory_bytes": 4246732800,
+        "memory_bytes": 3118557440,
+        "worst_ratio": 0.9190268692465258,
+        "scenarios": {
+          "short": {
+            "error_milli": 12,
+            "strict_cap_milli": 42,
+            "traffic_MB_per_step": 1662.0028928,
+            "traffic_ratio": 0.9190268692465258
+          },
+          "long": {
+            "error_milli": 44,
+            "strict_cap_milli": 66,
+            "traffic_MB_per_step": 1706.6752512,
+            "traffic_ratio": 0.8831721706783456
+          },
+          "tool": {
+            "error_milli": 36,
+            "strict_cap_milli": 54,
+            "traffic_MB_per_step": 1638.1643392,
+            "traffic_ratio": 0.8744162064930302
+          }
+        }
+      }
+    },
+    "last_group_top5": {
+      "resource": 2100,
+      "certified": 112,
+      "best": {
+        "m_groups": [
+          0,
+          1,
+          3
+        ],
+        "hot_per_layer_by_group": [
+          4,
+          4,
+          4,
+          4
+        ],
+        "old_shared_high": true,
+        "old_index_high": false,
+        "last_group_top5": true,
+        "extra_route_inventory_bytes": 8493465600,
+        "memory_bytes": 2918765440,
+        "worst_ratio": 0.8415618306930287,
+        "scenarios": {
+          "short": {
+            "error_milli": 12,
+            "strict_cap_milli": 42,
+            "traffic_MB_per_step": 1521.912192,
+            "traffic_ratio": 0.8415618306930287
+          },
+          "long": {
+            "error_milli": 62,
+            "strict_cap_milli": 66,
+            "traffic_MB_per_step": 1617.027712,
+            "traffic_ratio": 0.8367812643031773
+          },
+          "tool": {
+            "error_milli": 30,
+            "strict_cap_milli": 54,
+            "traffic_MB_per_step": 1506.450816,
+            "traffic_ratio": 0.8041104157097805
+          }
+        }
+      }
+    },
+    "no_hot_cache": {
+      "resource": 72,
+      "certified": 10,
+      "best": {
+        "m_groups": [
+          0,
+          1
+        ],
+        "hot_per_layer_by_group": [
+          0,
+          0,
+          0,
+          0
+        ],
+        "old_shared_high": true,
+        "old_index_high": true,
+        "last_group_top5": true,
+        "extra_route_inventory_bytes": 4246732800,
+        "memory_bytes": 2180000000,
+        "worst_ratio": 0.9901756421898938,
+        "scenarios": {
+          "short": {
+            "error_milli": 15,
+            "strict_cap_milli": 42,
+            "traffic_MB_per_step": 1789.4528,
+            "traffic_ratio": 0.9895020108405611
+          },
+          "long": {
+            "error_milli": 53,
+            "strict_cap_milli": 66,
+            "traffic_MB_per_step": 1913.4528,
+            "traffic_ratio": 0.9901756421898938
+          },
+          "tool": {
+            "error_milli": 46,
+            "strict_cap_milli": 54,
+            "traffic_MB_per_step": 1854.4528,
+            "traffic_ratio": 0.9898662446090549
+          }
+        }
+      }
+    },
+    "front_m_only": {
+      "resource": 472,
+      "certified": 121,
+      "best": {
+        "m_groups": [
+          0,
+          1
+        ],
+        "hot_per_layer_by_group": [
+          4,
+          8,
+          4,
+          4
+        ],
+        "old_shared_high": true,
+        "old_index_high": false,
+        "last_group_top5": false,
+        "extra_route_inventory_bytes": 4246732800,
+        "memory_bytes": 3180499840,
+        "worst_ratio": 0.8317174278358129,
+        "scenarios": {
+          "short": {
+            "error_milli": 13,
+            "strict_cap_milli": 42,
+            "traffic_MB_per_step": 1481.0097408,
+            "traffic_ratio": 0.8189442697768045
+          },
+          "long": {
+            "error_milli": 61,
+            "strict_cap_milli": 66,
+            "traffic_MB_per_step": 1607.2421632,
+            "traffic_ratio": 0.8317174278358129
+          },
+          "tool": {
+            "error_milli": 45,
+            "strict_cap_milli": 54,
+            "traffic_MB_per_step": 1486.0668672,
+            "traffic_ratio": 0.793229910771095
+          }
+        }
+      }
+    },
+    "back_m_only": {
+      "resource": 0,
+      "certified": 0,
+      "best": null
+    },
+    "cache_only_all_s": {
+      "resource": 31,
+      "certified": 0,
+      "best": null
+    },
+    "long_strict_35_milli": {
+      "resource": 4200,
+      "certified": 0,
+      "best": null
+    }
+  },
+  "counterexamples": {
+    "near_tie": {
+      "two_logits_each": [
+        0.0001,
+        -0.0001
+      ],
+      "swap_argmax": true,
+      "kl_nats": 1.9999999933333336e-08,
+      "teacher_forced_steps": 10000,
+      "mean_kl_nats": 1.9999999933333338e-12
+    },
+    "cache_bias": {
+      "scores": [
+        0.01,
+        0.0
+      ],
+      "bias": [
+        0.0,
+        0.02
+      ],
+      "expert_before": 0,
+      "expert_after": 1,
+      "output_absolute_change": 2
+    },
+    "omission": {
+      "retained_score": 0,
+      "omitted_score": 10,
+      "reference_mass_omitted": 0.9999546021312976,
+      "attention_output_absolute_change": 1.9999092042625952
+    },
+    "endpoint_cancellation": {
+      "all_m": 0,
+      "all_s": 0,
+      "hybrid_group_0_s": 1,
+      "hybrid_group_1_s": -1
+    },
+    "robust_gain_empty_a_b_ab": [
+      0,
+      0,
+      0,
+      1
+    ]
+  }
+}
